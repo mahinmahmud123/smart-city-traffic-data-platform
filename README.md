@@ -754,18 +754,5 @@ FastEmbed / `BAAI/bge-small-en-v1.5` (Xiao et al., 2023, C-Pack), Qdrant local m
 - `docs/DEPLOYMENT_GUIDE.md` — deployment topology, startup/shutdown commands,
   verified restart cycles, and status labels
 
-## 22. Generative-AI Disclosure
 
-Generative AI (an AI coding and documentation assistant) was used during this
-project for code assistance, PowerShell runbook drafting, test and documentation
-preparation, the final professionalization/cleanup audit, and the X01–X05
-extensions (graph builder, FastEmbed/Qdrant discovery code and local model
-placement, FastAPI service, dashboard pages 6–8, tests, evidence packaging and
-extension reports). AI assistance did
-not replace execution or independent verification: every recorded measurement,
-count, hash, and pass/fail statement in this README comes from commands actually
-run and artifacts preserved under `outputs/` or `evidence/`; no synthetic data
-or simulated evidence was created to fill a gap; all nine criteria are verified and the
-heavy Spark/Flink reruns blocked by the RAM guard are labelled **BLOCKED**. The student (ID `231091015`)
-remains responsible for reviewing, understanding, and confirming the final
-submission and any course-specific disclosure requirements.
+
