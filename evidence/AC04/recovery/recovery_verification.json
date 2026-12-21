@@ -1,0 +1,127 @@
+{
+  "backfill_event_time_range": [
+    "2014-04-22T05:00:00Z",
+    "2014-06-08T04:00:00Z"
+  ],
+  "backfill_window_lower_bound_utc": "2014-04-22T05:00:00Z",
+  "bootstrap": "localhost:29092",
+  "checkpoint_note": "State/offset restore is proven by the savepoint resume and post-resume backlog output.",
+  "current_offsets": {
+    "traffic.events.duplicate": {
+      "partitions": {
+        "0": 2,
+        "1": 0,
+        "2": 0
+      },
+      "total_end_offset": 2
+    },
+    "traffic.window.metrics": {
+      "partitions": {
+        "0": 4355,
+        "1": 4441,
+        "2": 4204
+      },
+      "total_end_offset": 13000
+    }
+  },
+  "duplicate_routing_confirmed": true,
+  "generated_at_utc": "2026-12-16T02:52:54.816921Z",
+  "metrics_growth_confirmed": true,
+  "new_distinct_window_rows_after_resume": 1000,
+  "new_duplicate_messages_after_resume": 1,
+  "new_metrics_messages_after_resume": 1000,
+  "new_window_rows_sample": [
+    {
+      "delivery_guarantee": "at_least_once_kafka_sink",
+      "engine_status": "live_flink",
+      "event_count": 1,
+      "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+      "late_event_count": null,
+      "product_version": "1.0.0",
+      "road_id": "I94-WB",
+      "source_label": "historical_source_replay",
+      "traffic_count_total": 1042,
+      "watermark_ms": 1400939939999,
+      "window_end_utc": "2014-04-22T05:05:00Z",
+      "window_start_utc": "2014-04-22T05:00:00Z"
+    },
+    {
+      "delivery_guarantee": "at_least_once_kafka_sink",
+      "engine_status": "live_flink",
+      "event_count": 1,
+      "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+      "late_event_count": null,
+      "product_version": "1.0.0",
+      "road_id": "I94-WB",
+      "source_label": "historical_source_replay",
+      "traffic_count_total": 634,
+      "watermark_ms": 1400939939999,
+      "window_end_utc": "2014-04-22T06:05:00Z",
+      "window_start_utc": "2014-04-22T06:00:00Z"
+    },
+    {
+      "delivery_guarantee": "at_least_once_kafka_sink",
+      "engine_status": "live_flink",
+      "event_count": 1,
+      "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+      "late_event_count": null,
+      "product_version": "1.0.0",
+      "road_id": "I94-WB",
+      "source_label": "historical_source_replay",
+      "traffic_count_total": 323,
+      "watermark_ms": 1400939939999,
+      "window_end_utc": "2014-04-22T07:05:00Z",
+      "window_start_utc": "2014-04-22T07:00:00Z"
+    },
+    {
+      "delivery_guarantee": "at_least_once_kafka_sink",
+      "engine_status": "live_flink",
+      "event_count": 1,
+      "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+      "late_event_count": null,
+      "product_version": "1.0.0",
+      "road_id": "I94-WB",
+      "source_label": "historical_source_replay",
+      "traffic_count_total": 232,
+      "watermark_ms": 1400939939999,
+      "window_end_utc": "2014-04-22T08:05:00Z",
+      "window_start_utc": "2014-04-22T08:00:00Z"
+    },
+    {
+      "delivery_guarantee": "at_least_once_kafka_sink",
+      "engine_status": "live_flink",
+      "event_count": 1,
+      "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+      "late_event_count": null,
+      "product_version": "1.0.0",
+      "road_id": "I94-WB",
+      "source_label": "historical_source_replay",
+      "traffic_count_total": 346,
+      "watermark_ms": 1400939939999,
+      "window_end_utc": "2014-04-22T09:05:00Z",
+      "window_start_utc": "2014-04-22T09:00:00Z"
+    }
+  ],
+  "new_window_rows_within_backfill_range": 999,
+  "passed": true,
+  "pre_resume_offsets": {
+    "traffic.events.duplicate": {
+      "partitions": {
+        "0": 1,
+        "1": 0,
+        "2": 0
+      },
+      "total_end_offset": 1
+    },
+    "traffic.window.metrics": {
+      "partitions": {
+        "0": 4074,
+        "1": 4051,
+        "2": 3875
+      },
+      "total_end_offset": 12000
+    }
+  },
+  "resent_event_id": "uci-silver-9ee20f860de19278da84",
+  "resent_event_routed_to_duplicate_topic_count": 1
+}

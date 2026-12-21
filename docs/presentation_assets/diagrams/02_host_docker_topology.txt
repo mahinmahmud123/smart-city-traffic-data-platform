@@ -1,0 +1,22 @@
+                        Windows 11 host (8 GB RAM)
+┌──────────────────────────────────────────────────────────────────────┐
+│  Streamlit dashboard (host .venv, ~300 MB)                           │
+│      reads outputs/reports, outputs/products, outputs/benchmarks     │
+│                                                                      │
+│  Docker Desktop VM (~4 GB RAM, 8 CPUs)                               │
+│  ┌──────────────────────── storage profile (always on) ───────────┐  │
+│  │  namenode:9870/9000   datanode1   datanode2   datanode3        │  │
+│  │  replication=3        /raw /silver /gold /benchmark            │  │
+│  └────────────────────────────────────────────────────────────────┘  │
+│                                                                      │
+│  ┌──────────────── batch profile (one at a time) ─────────────────┐  │
+│  │  spark-master:8080/7077  ──  spark-worker1 (2 cores, 1000m)    │  │
+│  │  driver: spark-submit client, 512m                             │  │
+│  └────────────────────────────────────────────────────────────────┘  │
+│                                                                      │
+│  ┌────────────── streaming profile (after batch stops) ───────────┐  │
+│  │  kafka:29092 (host) / kafka:9092 (containers), KRaft, 3 parts  │  │
+│  │  flink-jobmanager:8083  ──  flink-taskmanager (1 slot)         │  │
+│  │  checkpoints + savepoints on named volumes                     │  │
+│  └────────────────────────────────────────────────────────────────┘  │
+└──────────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,229 @@
+{
+  "acquisition_pattern": "file-based Parquet batch download",
+  "acquisition_status": "success",
+  "business_key": [
+    "tpep_pickup_datetime",
+    "tpep_dropoff_datetime",
+    "PULocationID",
+    "DOLocationID"
+  ],
+  "column_count": 19,
+  "coverage": {
+    "max_timestamp": "2024-02-01T00:01:15",
+    "min_timestamp": "2002-12-31T22:59:39",
+    "null_time_values": 0,
+    "spatial": "NYC taxi zones (PULocationID / DOLocationID)",
+    "time_column": "tpep_pickup_datetime"
+  },
+  "data_semantics": "One row is one completed taxi trip. This is urban taxi mobility, not a road-sensor vehicle count; it must not be joined to I-94 volumes as if equivalent.",
+  "distinct_business_records": null,
+  "distinct_business_records_status": "Deferred to the Spark batch verification; see outputs/reports/source_counts.json.",
+  "download_url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet",
+  "file": {
+    "file_name": "yellow_tripdata_2024-01.parquet",
+    "file_path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/raw/tlc/yellow_tripdata_2024-01.parquet",
+    "file_size_bytes": 49961641,
+    "label": "official_monthly_parquet",
+    "profiled_at_utc": "2026-12-16T12:44:29.990666Z",
+    "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510"
+  },
+  "known_limitations": [
+    "TLC states that trip data are supplied by technology providers and are not guaranteed accurate.",
+    "Location IDs reference the TLC taxi zone lookup, not the I-94 corridor.",
+    "The file is a single month (not a complete year)."
+  ],
+  "license": "NYC TLC Trip Record Data; NYC.gov terms of use. Not created by TLC; no accuracy warranty.",
+  "official_page": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "period": "2024-01",
+  "profiled_at_utc": "2026-12-16T12:44:29.990666Z",
+  "retrieved_at_utc": "2026-12-16T12:44:28.309555Z",
+  "row_count": 2964624,
+  "row_group_count": 3,
+  "sample_rows": [
+    {
+      "Airport_fee": 0.0,
+      "DOLocationID": 79,
+      "PULocationID": 186,
+      "RatecodeID": 1,
+      "VendorID": 2,
+      "congestion_surcharge": 2.5,
+      "extra": 1.0,
+      "fare_amount": 17.7,
+      "improvement_surcharge": 1.0,
+      "mta_tax": 0.5,
+      "passenger_count": 1,
+      "payment_type": 2,
+      "store_and_fwd_flag": "N",
+      "tip_amount": 0.0,
+      "tolls_amount": 0.0,
+      "total_amount": 22.7,
+      "tpep_dropoff_datetime": "2024-01-01 01:17:43",
+      "tpep_pickup_datetime": "2024-01-01 00:57:55",
+      "trip_distance": 1.72
+    },
+    {
+      "Airport_fee": 0.0,
+      "DOLocationID": 236,
+      "PULocationID": 140,
+      "RatecodeID": 1,
+      "VendorID": 1,
+      "congestion_surcharge": 2.5,
+      "extra": 3.5,
+      "fare_amount": 10.0,
+      "improvement_surcharge": 1.0,
+      "mta_tax": 0.5,
+      "passenger_count": 1,
+      "payment_type": 1,
+      "store_and_fwd_flag": "N",
+      "tip_amount": 3.75,
+      "tolls_amount": 0.0,
+      "total_amount": 18.75,
+      "tpep_dropoff_datetime": "2024-01-01 00:09:36",
+      "tpep_pickup_datetime": "2024-01-01 00:03:00",
+      "trip_distance": 1.8
+    },
+    {
+      "Airport_fee": 0.0,
+      "DOLocationID": 79,
+      "PULocationID": 236,
+      "RatecodeID": 1,
+      "VendorID": 1,
+      "congestion_surcharge": 2.5,
+      "extra": 3.5,
+      "fare_amount": 23.3,
+      "improvement_surcharge": 1.0,
+      "mta_tax": 0.5,
+      "passenger_count": 1,
+      "payment_type": 1,
+      "store_and_fwd_flag": "N",
+      "tip_amount": 3.0,
+      "tolls_amount": 0.0,
+      "total_amount": 31.3,
+      "tpep_dropoff_datetime": "2024-01-01 00:35:01",
+      "tpep_pickup_datetime": "2024-01-01 00:17:06",
+      "trip_distance": 4.7
+    },
+    {
+      "Airport_fee": 0.0,
+      "DOLocationID": 211,
+      "PULocationID": 79,
+      "RatecodeID": 1,
+      "VendorID": 1,
+      "congestion_surcharge": 2.5,
+      "extra": 3.5,
+      "fare_amount": 10.0,
+      "improvement_surcharge": 1.0,
+      "mta_tax": 0.5,
+      "passenger_count": 1,
+      "payment_type": 1,
+      "store_and_fwd_flag": "N",
+      "tip_amount": 2.0,
+      "tolls_amount": 0.0,
+      "total_amount": 17.0,
+      "tpep_dropoff_datetime": "2024-01-01 00:44:56",
+      "tpep_pickup_datetime": "2024-01-01 00:36:38",
+      "trip_distance": 1.4
+    },
+    {
+      "Airport_fee": 0.0,
+      "DOLocationID": 148,
+      "PULocationID": 211,
+      "RatecodeID": 1,
+      "VendorID": 1,
+      "congestion_surcharge": 2.5,
+      "extra": 3.5,
+      "fare_amount": 7.9,
+      "improvement_surcharge": 1.0,
+      "mta_tax": 0.5,
+      "passenger_count": 1,
+      "payment_type": 1,
+      "store_and_fwd_flag": "N",
+      "tip_amount": 3.2,
+      "tolls_amount": 0.0,
+      "total_amount": 16.1,
+      "tpep_dropoff_datetime": "2024-01-01 00:52:57",
+      "tpep_pickup_datetime": "2024-01-01 00:46:51",
+      "trip_distance": 0.8
+    }
+  ],
+  "schema": [
+    {
+      "name": "VendorID",
+      "type": "int32"
+    },
+    {
+      "name": "tpep_pickup_datetime",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "tpep_dropoff_datetime",
+      "type": "timestamp[us]"
+    },
+    {
+      "name": "passenger_count",
+      "type": "int64"
+    },
+    {
+      "name": "trip_distance",
+      "type": "double"
+    },
+    {
+      "name": "RatecodeID",
+      "type": "int64"
+    },
+    {
+      "name": "store_and_fwd_flag",
+      "type": "large_string"
+    },
+    {
+      "name": "PULocationID",
+      "type": "int32"
+    },
+    {
+      "name": "DOLocationID",
+      "type": "int32"
+    },
+    {
+      "name": "payment_type",
+      "type": "int64"
+    },
+    {
+      "name": "fare_amount",
+      "type": "double"
+    },
+    {
+      "name": "extra",
+      "type": "double"
+    },
+    {
+      "name": "mta_tax",
+      "type": "double"
+    },
+    {
+      "name": "tip_amount",
+      "type": "double"
+    },
+    {
+      "name": "tolls_amount",
+      "type": "double"
+    },
+    {
+      "name": "improvement_surcharge",
+      "type": "double"
+    },
+    {
+      "name": "total_amount",
+      "type": "double"
+    },
+    {
+      "name": "congestion_surcharge",
+      "type": "double"
+    },
+    {
+      "name": "Airport_fee",
+      "type": "double"
+    }
+  ],
+  "source_id": "nyc_tlc_trips",
+  "source_name": "NYC TLC Yellow Taxi Trip Records"
+}

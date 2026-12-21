@@ -1,0 +1,9 @@
+{
+  "index_name": "sctp_documents_v1",
+  "documents": 58,
+  "chunks": 658,
+  "embedded_chunks": 4,
+  "reused_chunks": 654,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "created_at_utc": "2026-12-18T01:13:25.477710Z"
+}

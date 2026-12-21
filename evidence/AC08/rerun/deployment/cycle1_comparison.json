@@ -1,0 +1,316 @@
+{
+  "after_captured_at_utc": "2026-12-17T04:39:09.655521Z",
+  "all_passed": true,
+  "before_captured_at_utc": "2026-12-16T12:37:42.036518Z",
+  "catalog": {
+    "after": {
+      "dataset_content_sha256": "0ccf7f7a246c630e9f9b50997dcfae51f483680da1fc4e2a097da3354efbdb96",
+      "file_count": 7,
+      "present": true,
+      "total_bytes": 139703
+    },
+    "before": {
+      "dataset_content_sha256": "0ccf7f7a246c630e9f9b50997dcfae51f483680da1fc4e2a097da3354efbdb96",
+      "file_count": 7,
+      "present": true,
+      "total_bytes": 139703
+    }
+  },
+  "catalog_unchanged": true,
+  "comparison_version": "1.0.0",
+  "docker_service_volumes_preserved": true,
+  "failures": [],
+  "full_mode": false,
+  "generated_at_utc": "2026-12-17T04:39:10.768983Z",
+  "hdfs": {
+    "bronze_checksums_unchanged": true,
+    "datanodes_after": {
+      "corrupt_blocks": null,
+      "hostnames": [
+        "datanode1",
+        "datanode2",
+        "datanode3"
+      ],
+      "live_datanodes": 3,
+      "missing_blocks": 0
+    },
+    "datanodes_before": {
+      "corrupt_blocks": null,
+      "hostnames": [
+        "datanode1",
+        "datanode2",
+        "datanode3"
+      ],
+      "live_datanodes": 3,
+      "missing_blocks": 0
+    },
+    "fsck_products_after": {
+      "average_block_replication": 3.0,
+      "corrupt_blocks": 0,
+      "missing_blocks": 0,
+      "status": "HEALTHY",
+      "total_files": 48
+    },
+    "fsck_products_before": {
+      "average_block_replication": 3.0,
+      "corrupt_blocks": 0,
+      "missing_blocks": 0,
+      "status": "HEALTHY",
+      "total_files": 48
+    },
+    "healthy_after": true
+  },
+  "manifests": {
+    "kitti_object_detection.manifest.json": {
+      "bytes_changed": true,
+      "bytes_sha256_after": "2a4f334689abac2978a22ac219b6cdd8c92af21635592b5753bbea58aef07fe2",
+      "bytes_sha256_before": "f1ec556ef3bb4b21162f43474047bea480abbd8a31f686f66a99421a6a960845",
+      "counts_after": {
+        "devkit_available": false,
+        "empty_label_files": 0,
+        "label_file_count": 7481,
+        "malformed_label_lines": 0,
+        "total_objects": 51865
+      },
+      "counts_before": {
+        "devkit_available": false,
+        "empty_label_files": 0,
+        "label_file_count": 7481,
+        "malformed_label_lines": 0,
+        "total_objects": 51865
+      },
+      "present_after": true,
+      "present_before": true,
+      "recorded_files_all_match_after": true,
+      "recorded_files_all_match_before": true,
+      "stable_document_sha256_after": "5b1a4063bfade4d5cd4eb210c884515965c44a7759494ea21534862b0ce5ca11",
+      "stable_document_sha256_before": "5b1a4063bfade4d5cd4eb210c884515965c44a7759494ea21534862b0ce5ca11",
+      "stable_fields_unchanged": true
+    },
+    "nyc_tlc_trips.manifest.json": {
+      "bytes_changed": true,
+      "bytes_sha256_after": "83bd09e9ec554a99e60708563f638bf039126cb9253be123e3cd8e83503cd5d5",
+      "bytes_sha256_before": "a511a92bcd5b1e9ebbd188a889425d7109aceb681c190b254982d1b8611bfb1a",
+      "counts_after": {
+        "distinct_business_records": null,
+        "row_count": 2964624
+      },
+      "counts_before": {
+        "distinct_business_records": null,
+        "row_count": 2964624
+      },
+      "present_after": true,
+      "present_before": true,
+      "recorded_files_all_match_after": true,
+      "recorded_files_all_match_before": true,
+      "stable_document_sha256_after": "964cb0fa0c2248916c043834139633f5e07cb7bd13ce81c2aa9b54688fb9e9f9",
+      "stable_document_sha256_before": "964cb0fa0c2248916c043834139633f5e07cb7bd13ce81c2aa9b54688fb9e9f9",
+      "stable_fields_unchanged": true
+    },
+    "open_meteo_archive.manifest.json": {
+      "bytes_changed": true,
+      "bytes_sha256_after": "b5b944a9e29cc8e82e0e5462901ab0bdd72768bae1361690a17ffb7174ce58dc",
+      "bytes_sha256_before": "14479a3a7d5065c92c991d40832f53b7f248cac67061f0b1188ea37a1bed03ec",
+      "counts_after": {
+        "row_count": 52560
+      },
+      "counts_before": {
+        "row_count": 52560
+      },
+      "present_after": true,
+      "present_before": true,
+      "recorded_files_all_match_after": true,
+      "recorded_files_all_match_before": true,
+      "stable_document_sha256_after": "cb2a745099ae5b1f42e96bafd3de98ca6816b813369cfab52e63da5a00410d83",
+      "stable_document_sha256_before": "cb2a745099ae5b1f42e96bafd3de98ca6816b813369cfab52e63da5a00410d83",
+      "stable_fields_unchanged": true
+    },
+    "uci_metro_traffic.manifest.json": {
+      "bytes_changed": true,
+      "bytes_sha256_after": "6efcbe49c499fb283de5e21286cddc81e218f37160893cf972f347e4ccd614ff",
+      "bytes_sha256_before": "def82dea933a952d67d47286076af183771c2568b721e6dbdf0b38b4e310d642",
+      "counts_after": {
+        "row_count": 48204
+      },
+      "counts_before": {
+        "row_count": 48204
+      },
+      "present_after": true,
+      "present_before": true,
+      "recorded_files_all_match_after": true,
+      "recorded_files_all_match_before": true,
+      "stable_document_sha256_after": "fbba06a52226f83f2959eaf6cec2fe06b3bef50468b4033c1f739932ff5b7103",
+      "stable_document_sha256_before": "fbba06a52226f83f2959eaf6cec2fe06b3bef50468b4033c1f739932ff5b7103",
+      "stable_fields_unchanged": true
+    }
+  },
+  "products": {
+    "road_image_manifest_v1": {
+      "business_rule_checks_after": {
+        "passed": 23,
+        "total": 23
+      },
+      "contract_validation_after": {
+        "passed": true,
+        "rows_checked": 7481,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256_after": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "dataset_content_sha256_before": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "dataset_content_sha256_equal": true,
+      "failed_checks_after": [],
+      "files_equal": true,
+      "metadata_equal": true,
+      "metadata_sha256_after": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+      "metadata_sha256_before": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+      "present_after": true,
+      "present_before": true,
+      "preserved": true,
+      "readback_verified_after": true,
+      "readback_verified_before": true,
+      "record_count_after": 7481,
+      "record_count_before": 7481,
+      "record_count_equal": true,
+      "schema_equal": true,
+      "single_parquet_sha256_after": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+      "single_parquet_sha256_before": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+      "single_parquet_sha256_equal": true
+    },
+    "traffic_features_v1": {
+      "business_rule_checks_after": {
+        "passed": 19,
+        "total": 19
+      },
+      "contract_validation_after": {
+        "passed": true,
+        "rows_checked": 40565,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256_after": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "dataset_content_sha256_before": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "dataset_content_sha256_equal": true,
+      "failed_checks_after": [],
+      "files_equal": true,
+      "metadata_equal": true,
+      "metadata_sha256_after": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+      "metadata_sha256_before": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+      "present_after": true,
+      "present_before": true,
+      "preserved": true,
+      "readback_verified_after": true,
+      "readback_verified_before": true,
+      "record_count_after": 40565,
+      "record_count_before": 40565,
+      "record_count_equal": true,
+      "schema_equal": true,
+      "single_parquet_sha256_after": null,
+      "single_parquet_sha256_before": null,
+      "single_parquet_sha256_equal": true
+    },
+    "traffic_hourly_v1": {
+      "business_rule_checks_after": {
+        "passed": 15,
+        "total": 15
+      },
+      "contract_validation_after": {
+        "passed": true,
+        "rows_checked": 40565,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256_after": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "dataset_content_sha256_before": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "dataset_content_sha256_equal": true,
+      "failed_checks_after": [],
+      "files_equal": true,
+      "metadata_equal": true,
+      "metadata_sha256_after": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+      "metadata_sha256_before": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+      "present_after": true,
+      "present_before": true,
+      "preserved": true,
+      "readback_verified_after": true,
+      "readback_verified_before": true,
+      "record_count_after": 40565,
+      "record_count_before": 40565,
+      "record_count_equal": true,
+      "schema_equal": true,
+      "single_parquet_sha256_after": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+      "single_parquet_sha256_before": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+      "single_parquet_sha256_equal": true
+    },
+    "traffic_window_metrics_v1": {
+      "business_rule_checks_after": {
+        "passed": 24,
+        "total": 24
+      },
+      "contract_validation_after": {
+        "passed": true,
+        "rows_checked": 13000,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256_after": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "dataset_content_sha256_before": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "dataset_content_sha256_equal": true,
+      "failed_checks_after": [],
+      "files_equal": true,
+      "metadata_equal": true,
+      "metadata_sha256_after": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+      "metadata_sha256_before": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+      "present_after": true,
+      "present_before": true,
+      "preserved": true,
+      "readback_verified_after": true,
+      "readback_verified_before": true,
+      "record_count_after": 13000,
+      "record_count_before": 13000,
+      "record_count_equal": true,
+      "schema_equal": true,
+      "single_parquet_sha256_after": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "single_parquet_sha256_before": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "single_parquet_sha256_equal": true
+    }
+  },
+  "source_file_count": 7,
+  "source_files_unchanged": true,
+  "source_hashes": [
+    {
+      "path": "data/raw/kitti/data_object_label_2.zip",
+      "sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+      "size_bytes": 5601213
+    },
+    {
+      "path": "data/raw/kitti/road_image_manifest_source.csv",
+      "sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+      "size_bytes": 2671242
+    },
+    {
+      "path": "data/raw/open_meteo/open_meteo_hourly.csv",
+      "sha256": "a685b120043ffa239a09dd05483ff3c4d159f5aadfbed3f26c5d33ec175741e2",
+      "size_bytes": 2508082
+    },
+    {
+      "path": "data/raw/open_meteo/open_meteo_response.json",
+      "sha256": "593e766db03ceaa2417ffd5008bfd90dc6faf366e740e4589135bd9d38c3fd58",
+      "size_bytes": 2716359
+    },
+    {
+      "path": "data/raw/tlc/yellow_tripdata_2024-01.parquet",
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "size_bytes": 49961641
+    },
+    {
+      "path": "data/raw/uci/Metro_Interstate_Traffic_Volume.csv",
+      "sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+      "size_bytes": 3237208
+    },
+    {
+      "path": "data/raw/uci/metro_interstate_traffic_volume.zip",
+      "sha256": "b99aeabcbd6cc86f642da3a79d90883425798f58abd3b3302da2fa19dda73768",
+      "size_bytes": 405547
+    }
+  ],
+  "source_inventory_unchanged": true,
+  "staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+  "staging_unchanged_and_expected": true,
+  "task": "T08 / AC08 before/after idempotency comparison"
+}

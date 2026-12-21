@@ -1,0 +1,46 @@
+{
+  "bootstrap": "localhost:29092",
+  "generated_at_utc": "2026-12-16T02:42:19.872385Z",
+  "topics": {
+    "traffic.events": {
+      "partitions": {
+        "0": 0,
+        "1": 0,
+        "2": 12008
+      },
+      "total_end_offset": 12008
+    },
+    "traffic.events.duplicate": {
+      "partitions": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "total_end_offset": 0
+    },
+    "traffic.events.invalid": {
+      "partitions": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "total_end_offset": 0
+    },
+    "traffic.events.late": {
+      "partitions": {
+        "0": 0,
+        "1": 0,
+        "2": 0
+      },
+      "total_end_offset": 0
+    },
+    "traffic.window.metrics": {
+      "partitions": {
+        "0": 723,
+        "1": 850,
+        "2": 684
+      },
+      "total_end_offset": 2257
+    }
+  }
+}

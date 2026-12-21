@@ -1,0 +1,95 @@
+{
+  "edges": [
+    {
+      "from": "uci_metro_traffic",
+      "operation": "schema validation, type cast, UTC derivation, quarantine, deduplicate",
+      "to": "uci_traffic_clean"
+    },
+    {
+      "from": "uci_traffic_clean",
+      "operation": "group by road and UTC hour; sum hourly volume",
+      "to": "traffic_hourly_v1"
+    },
+    {
+      "from": "traffic_hourly_v1",
+      "operation": "time features, prior-hour lag, chronological 80/20 split",
+      "to": "traffic_features_v1"
+    },
+    {
+      "from": "nyc_tlc_trips",
+      "operation": "schema validation, period/range checks, composite-key deduplication",
+      "to": "tlc_trips_clean"
+    },
+    {
+      "from": "tlc_trips_clean",
+      "operation": "daily zone aggregation",
+      "to": "tlc_daily_zone_v1"
+    },
+    {
+      "from": "open_meteo_archive",
+      "operation": "type standardization and timezone conversion; no traffic join",
+      "to": "weather_hourly_clean"
+    }
+  ],
+  "generated_at_utc": "2026-12-16T00:51:36.544006Z",
+  "nodes": [
+    {
+      "id": "uci_metro_traffic",
+      "layer": "source",
+      "path": "hdfs://namenode:9000/raw/uci/Metro_Interstate_Traffic_Volume.csv",
+      "rows": 48204,
+      "sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+      "type": "csv_zip"
+    },
+    {
+      "id": "open_meteo_archive",
+      "layer": "source",
+      "path": "hdfs://namenode:9000/raw/open_meteo/open_meteo_hourly.csv",
+      "rows": 52560,
+      "type": "api_json"
+    },
+    {
+      "id": "nyc_tlc_trips",
+      "layer": "source",
+      "path": "hdfs://namenode:9000/raw/tlc/yellow_tripdata_2024-01.parquet",
+      "rows": 2964624,
+      "type": "parquet"
+    },
+    {
+      "id": "uci_traffic_clean",
+      "layer": "silver",
+      "path": "hdfs://namenode:9000/silver/uci_traffic_clean",
+      "rows": 40565
+    },
+    {
+      "id": "weather_hourly_clean",
+      "layer": "silver",
+      "path": "hdfs://namenode:9000/silver/weather_hourly_clean",
+      "rows": 52560
+    },
+    {
+      "id": "tlc_trips_clean",
+      "layer": "silver",
+      "path": "hdfs://namenode:9000/silver/tlc_trips_clean",
+      "rows": 2926120
+    },
+    {
+      "id": "traffic_hourly",
+      "layer": "staging",
+      "path": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+      "rows": 40565
+    },
+    {
+      "id": "traffic_features",
+      "layer": "staging",
+      "path": "hdfs://namenode:9000/gold/products/traffic_features_v1",
+      "rows": 40565
+    },
+    {
+      "id": "tlc_daily_zone",
+      "layer": "staging",
+      "path": "hdfs://namenode:9000/gold/products/tlc_daily_zone_v1",
+      "rows": 6947
+    }
+  ]
+}

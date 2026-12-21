@@ -1,0 +1,302 @@
+{
+  "business_key": [
+    "road_id",
+    "window_start_utc"
+  ],
+  "consumer_read_instructions": {
+    "consumer_notes": [
+      "Product version: 1.0.0; contract: contracts/traffic_hourly_v1.schema.json.",
+      "Read all Parquet part files as one dataset; do not rely on row order.",
+      "Validate against the contract and use the recorded business key for deduplication/joins.",
+      "window_start_utc is the UTC hour start; traffic_unit is vehicles_per_hour.",
+      "average_speed_kmh is always null and must not be treated as zero speed."
+    ],
+    "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+    "hdfs_path": "/gold/products/traffic_hourly_v1",
+    "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+    "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/traffic_hourly_v1 /tmp/traffic_hourly_v1 && docker cp sctp-student-namenode-1:/tmp/traffic_hourly_v1 ./traffic_hourly_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./traffic_hourly_v1').schema)\"",
+    "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/traffic_hourly_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+  },
+  "contract": "contracts/traffic_hourly_v1.schema.json",
+  "contract_title": "traffic_hourly_v1",
+  "created_at_source": "spark_batch_summary.finished_at_utc",
+  "created_at_utc": "2026-12-16T00:51:36.724377Z",
+  "engine": "PySpark batch (Spark 4.3.0)",
+  "grain": "one row per road_id and UTC hour (direction partition westbound)",
+  "known_limitations": [
+    "Covers one westbound I-94 segment (I94-WB) in Minnesota; not a city-wide road network.",
+    "average_speed_kmh is null for every row because the UCI source does not publish speed.",
+    "Local source timestamps are interpreted as fixed UTC-06:00 (CST) without daylight-saving adjustment; this interpretation is recorded in source_timezone.",
+    "Traffic volume is not joined to weather in this product; the UCI road and Open-Meteo grid point are different observation semantics."
+  ],
+  "layer": "gold",
+  "lineage": [
+    {
+      "from": "uci_traffic_clean",
+      "operation": "group by road and UTC hour; sum hourly volume",
+      "to": "traffic_hourly_v1"
+    }
+  ],
+  "official_t07_product": true,
+  "product_name": "traffic_hourly_v1",
+  "publication": {
+    "action": "verified_existing_batch_output_preserved_untouched",
+    "archive_path": null,
+    "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+    "run_id": "publish-20261216T035224Z-6c6802dc"
+  },
+  "published_at_utc": "2026-12-16T03:54:03.800248Z",
+  "quality_validation": {
+    "business_rule_checks_passed": 15,
+    "business_rule_checks_total": 15,
+    "contract_validation": {
+      "contract": "traffic_hourly_v1",
+      "contract_file": "traffic_hourly_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "rows_checked": 40565,
+      "rows_failed": 0
+    },
+    "failed_checks": [],
+    "independent_hdfs_readback": true,
+    "observed_metrics": {
+      "average_speed_kmh_non_null_rows": 0,
+      "directions": [
+        "westbound"
+      ],
+      "distinct_business_keys": 40565,
+      "max_traffic_volume_total": 7280,
+      "max_window_start_utc": "2018-10-01T05:00:00Z",
+      "min_observation_count": 1,
+      "min_traffic_volume_total": 0,
+      "min_window_start_utc": "2012-10-02T15:00:00Z",
+      "roads": [
+        "I94-WB"
+      ],
+      "row_count": 40565
+    },
+    "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+    "status": "passed"
+  },
+  "record_count": 40565,
+  "schema": {
+    "additional_properties_allowed": false,
+    "columns": [
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "road_id",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "road_name",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "district",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "format": "date-time"
+        },
+        "contract_type": "string",
+        "name": "window_start_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "timestamp[ns]",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 0
+        },
+        "contract_type": "integer",
+        "name": "traffic_volume_total",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 1
+        },
+        "contract_type": "integer",
+        "name": "observation_count",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 0
+        },
+        "contract_type": [
+          "number",
+          "null"
+        ],
+        "name": "average_speed_kmh",
+        "nullable_in_contract": true,
+        "parquet_field_nullable": true,
+        "parquet_type": "double",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "const": "vehicles_per_hour"
+        },
+        "contract_type": "string",
+        "name": "traffic_unit",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "const": "uci_metro_traffic"
+        },
+        "contract_type": "string",
+        "name": "source_id",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "source_license",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "source_timezone",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "contract_type": "string",
+        "name": "product_version",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "enum": [
+            "westbound",
+            "eastbound",
+            "unknown"
+          ]
+        },
+        "contract_type": "string",
+        "name": "direction",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "dictionary<values=string, indices=int32, ordered=0>",
+        "required_by_contract": true
+      }
+    ],
+    "required_fields": [
+      "road_id",
+      "road_name",
+      "district",
+      "direction",
+      "window_start_utc",
+      "traffic_volume_total",
+      "observation_count",
+      "average_speed_kmh",
+      "traffic_unit",
+      "source_id",
+      "source_license",
+      "source_timezone",
+      "product_version"
+    ]
+  },
+  "source_provenance": {
+    "batch_summary_file": "outputs/reports/spark_batch_summary.json",
+    "lineage_file": "outputs/reports/lineage.json",
+    "official_source_page": "https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+    "producer_job": "spark_traffic_pipeline",
+    "source_id": "uci_metro_traffic",
+    "source_license": "CC BY 4.0",
+    "source_name": "UCI Metro Interstate Traffic Volume",
+    "source_rows_accepted": 40565,
+    "spark_application_id": "app-20261216003712-0005",
+    "spark_version": "4.3.0",
+    "transformation": "Group accepted UCI observations by road and UTC hour; sum hourly traffic volume and observation_count.",
+    "upstream_edge": "uci_traffic_clean -> traffic_hourly_v1",
+    "upstream_silver_path": "hdfs://namenode:9000/silver/uci_traffic_clean"
+  },
+  "status": "published_and_verified",
+  "storage": {
+    "compression": "snappy",
+    "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+    "file_count": 2,
+    "files": [
+      {
+        "relative_path": "_SUCCESS",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "relative_path": "direction=westbound/part-00000-51cd3343-a212-4134-9149-a2aa64530ff2.c000.snappy.parquet",
+        "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+        "size_bytes": 389879
+      }
+    ],
+    "format": "Parquet",
+    "hdfs_path": "/gold/products/traffic_hourly_v1",
+    "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+    "parquet_file_count": 1,
+    "partitioning": "direction=westbound",
+    "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+    "sha256_definition": "SHA-256 of the single Parquet data file bytes",
+    "total_bytes": 389879
+  },
+  "student_id": "231091015",
+  "task": "T07 / AC07",
+  "units": {
+    "average_speed_kmh": "km/h (null in every row; source has no speed)",
+    "observation_count": "count of accepted UCI observations contributing to the hour",
+    "traffic_volume_total": "vehicles per hour (sum of accepted UCI observations in that hour)",
+    "window_start_utc": "UTC hour start"
+  },
+  "version": "1.0.0"
+}

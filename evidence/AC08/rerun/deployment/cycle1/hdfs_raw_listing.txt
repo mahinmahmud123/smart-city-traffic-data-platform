@@ -1,0 +1,24 @@
+Found 6 items
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:34 /benchmark
+drwxr-xr-x   - root supergroup          0 2026-12-15 02:43 /bronze
+drwxr-xr-x   - root supergroup          0 2026-12-16 02:16 /gold
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:50 /opt
+drwxr-xr-x   - root supergroup          0 2026-12-15 02:45 /raw
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:42 /silver
+Found 5 items
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:45 /raw/kitti
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:44 /raw/open_meteo
+drwxr-xr-x   - root supergroup          0 2026-12-16 12:52 /raw/smoke
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:45 /raw/tlc
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:44 /raw/uci
+Found 4 items
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:26 /silver/_smoke
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:43 /silver/tlc_trips_clean
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:38 /silver/uci_traffic_clean
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /silver/weather_hourly_clean
+Found 5 items
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:51 /gold/analytics
+drwxr-xr-x   - root supergroup          0 2026-12-16 03:49 /gold/products
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:43 /gold/quality
+drwxr-xr-x   - root supergroup          0 2026-12-16 02:16 /gold/staging
+drwxr-xr-x   - root supergroup          0 2026-12-15 04:44 /gold/t03_analytics

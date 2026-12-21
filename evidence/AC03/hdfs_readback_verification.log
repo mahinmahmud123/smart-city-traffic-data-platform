@@ -1,0 +1,1080 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/16 00:58:33 INFO SparkContext: Running Spark version 4.3.0
+26/12/16 00:58:33 INFO SparkContext: OS info Linux, 6.18.58.1-microsoft-standard-WSL2, amd64
+26/12/16 00:58:33 INFO SparkContext: Java version 17.0.21.1+2-1-22.04.1-Ubuntu
+26/12/16 00:58:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/16 00:58:34 INFO ResourceUtils: ==============================================================
+26/12/16 00:58:34 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/16 00:58:34 INFO ResourceUtils: ==============================================================
+26/12/16 00:58:34 INFO SparkContext: Submitted application: sctp-batch-output-verification
+26/12/16 00:58:34 INFO SecurityManager: Changing view acls to: root
+26/12/16 00:58:34 INFO SecurityManager: Changing modify acls to: root
+26/12/16 00:58:34 INFO SecurityManager: Changing view acls groups to: root
+26/12/16 00:58:34 INFO SecurityManager: Changing modify acls groups to: root
+26/12/16 00:58:34 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/16 00:58:36 INFO Utils: Successfully started service 'sparkDriver' on port 35109.
+26/12/16 00:58:36 INFO SparkEnv: Registering MapOutputTracker
+26/12/16 00:58:37 INFO SparkEnv: Registering BlockManagerMaster
+26/12/16 00:58:37 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/16 00:58:37 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/16 00:58:37 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/16 00:58:37 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-b297c053-44c5-49c3-9809-c7c6856ad1a3
+26/12/16 00:58:37 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/16 00:58:39 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/16 00:58:39 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/16 00:58:40 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 750, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/16 00:58:40 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/16 00:58:40 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/16 00:58:40 INFO SecurityManager: Changing view acls to: root
+26/12/16 00:58:40 INFO SecurityManager: Changing modify acls to: root
+26/12/16 00:58:40 INFO SecurityManager: Changing view acls groups to: root
+26/12/16 00:58:40 INFO SecurityManager: Changing modify acls groups to: root
+26/12/16 00:58:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY; RPC SSL disabled
+26/12/16 00:58:40 INFO StreamingShuffleManager: Using StreamingShuffleManager
+26/12/16 00:58:41 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/16 00:58:41 INFO TransportClientFactory: Successfully created connection to spark-master/172.18.0.6:7077 after 165 ms (0 ms spent in bootstraps)
+26/12/16 00:58:44 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261216005843-0006
+26/12/16 00:58:44 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43775.
+26/12/16 00:58:44 INFO NettyBlockTransferService: Server created on spark-master:43775
+26/12/16 00:58:44 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/16 00:58:44 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 43775, None)
+26/12/16 00:58:44 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:43775 with 117.0 MiB RAM, BlockManagerId(driver, spark-master, 43775, None)
+26/12/16 00:58:44 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 43775, None)
+26/12/16 00:58:44 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 43775, None)
+26/12/16 00:58:44 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261216005843-0006/0 on worker-20261215034811-172.18.0.7-36409 (172.18.0.7:36409) with 2 core(s)
+26/12/16 00:58:44 INFO StandaloneSchedulerBackend: Granted executor ID app-20261216005843-0006/0 on hostPort 172.18.0.7:36409 with 2 core(s), 750.0 MiB RAM
+26/12/16 00:58:47 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/16 00:58:47 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261216005843-0006/0 is now RUNNING
+26/12/16 00:59:03 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.18.0.7:56718) with ID 0, ResourceProfileId 0
+26/12/16 00:59:04 INFO BlockManagerMasterEndpoint: Registering block manager 172.18.0.7:38489 with 255.0 MiB RAM, BlockManagerId(0, 172.18.0.7, 38489, None)
+26/12/16 00:59:10 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/12/16 00:59:10 INFO SharedState: Warehouse path is 'file:/opt/spark/spark-warehouse'.
+26/12/16 00:59:17 INFO InMemoryFileIndex: It took 221 ms to list leaf files for 1 paths.
+26/12/16 00:59:19 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 00:59:19 INFO DAGScheduler: Got job 0 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 00:59:19 INFO DAGScheduler: Final stage: ResultStage 0 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 00:59:19 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:19 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:19 INFO DAGScheduler: Missing parents found for ResultStage 0: List()
+26/12/16 00:59:19 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[1] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 00:59:19 INFO MemoryStore: MemoryStore started with capacity 117.0 MiB
+26/12/16 00:59:20 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 118.4 KiB, free 116.8 MiB)
+26/12/16 00:59:21 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.8 MiB)
+26/12/16 00:59:21 INFO SparkContext: Created broadcast 0 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:21 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[1] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:21 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/12/16 00:59:22 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9927 bytes) 
+26/12/16 00:59:30 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 8923 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:30 INFO TaskSchedulerImpl: Removed TaskSet 0.0 whose tasks have all completed, from pool 
+26/12/16 00:59:30 INFO DAGScheduler: ResultStage 0 (parquet at NativeMethodAccessorImpl.java:0) finished in 11042 ms
+26/12/16 00:59:30 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:30 INFO TaskSchedulerImpl: Canceling stage 0
+26/12/16 00:59:30 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/12/16 00:59:30 INFO DAGScheduler: Job 0 finished: parquet at NativeMethodAccessorImpl.java:0, took 11571.627881 ms
+26/12/16 00:59:37 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/16 00:59:37 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 00:59:37 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 00:59:41 INFO CodeGenerator: Code generated in 1789.246868 ms
+26/12/16 00:59:41 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 216.2 KiB, free 116.8 MiB)
+26/12/16 00:59:41 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.7 MiB)
+26/12/16 00:59:41 INFO SparkContext: Created broadcast 1 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 00:59:41 INFO FileSourceScanExec: Planning scan with bin packing, max size: 17571066 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 00:59:42 INFO DAGScheduler: Registering RDD 5 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 0
+26/12/16 00:59:42 INFO DAGScheduler: Got map stage job 1 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 2 output partitions
+26/12/16 00:59:42 INFO DAGScheduler: Final stage: ShuffleMapStage 1 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 00:59:42 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:42 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:42 INFO DAGScheduler: Missing parents found for ShuffleMapStage 1: List()
+26/12/16 00:59:42 INFO DAGScheduler: Submitting ShuffleMapStage 1 (MapPartitionsRDD[5] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 00:59:42 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 20.9 KiB, free 116.7 MiB)
+26/12/16 00:59:42 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 9.4 KiB, free 116.7 MiB)
+26/12/16 00:59:42 INFO SparkContext: Created broadcast 2 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:42 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 1 (MapPartitionsRDD[5] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1))
+26/12/16 00:59:42 INFO TaskSchedulerImpl: Adding task set 1.0 with 2 tasks resource profile 0
+26/12/16 00:59:42 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (172.18.0.7,executor 0, partition 0, ANY, 10963 bytes) 
+26/12/16 00:59:42 INFO TaskSetManager: Starting task 1.0 in stage 1.0 (TID 2) (172.18.0.7,executor 0, partition 1, ANY, 10963 bytes) 
+26/12/16 00:59:45 INFO TaskSetManager: Finished task 1.0 in stage 1.0 (TID 2) in 3235 ms on 172.18.0.7 (executor 0) (1/2)
+26/12/16 00:59:45 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 3247 ms on 172.18.0.7 (executor 0) (2/2)
+26/12/16 00:59:45 INFO TaskSchedulerImpl: Removed TaskSet 1.0 whose tasks have all completed, from pool 
+26/12/16 00:59:45 INFO DAGScheduler: ShuffleMapStage 1 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 3422 ms
+26/12/16 00:59:45 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 00:59:45 INFO DAGScheduler: running: HashSet()
+26/12/16 00:59:45 INFO DAGScheduler: waiting: HashSet()
+26/12/16 00:59:45 INFO DAGScheduler: failed: HashSet()
+26/12/16 00:59:45 INFO CodeGenerator: Code generated in 176.252877 ms
+26/12/16 00:59:46 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 00:59:46 INFO DAGScheduler: Got job 2 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 00:59:46 INFO DAGScheduler: Final stage: ResultStage 3 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 00:59:46 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 2)
+26/12/16 00:59:46 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:46 INFO DAGScheduler: Missing parents found for ResultStage 3: List()
+26/12/16 00:59:46 INFO DAGScheduler: Submitting ResultStage 3 (MapPartitionsRDD[8] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 00:59:46 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 14.1 KiB, free 116.7 MiB)
+26/12/16 00:59:46 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.7 MiB)
+26/12/16 00:59:46 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:46 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 3 (MapPartitionsRDD[8] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:46 INFO TaskSchedulerImpl: Adding task set 3.0 with 1 tasks resource profile 0
+26/12/16 00:59:46 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 3) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 00:59:46 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.18.0.7:56718
+26/12/16 00:59:47 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 3) in 810 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:47 INFO TaskSchedulerImpl: Removed TaskSet 3.0 whose tasks have all completed, from pool 
+26/12/16 00:59:47 INFO DAGScheduler: ResultStage 3 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 890 ms
+26/12/16 00:59:47 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:47 INFO TaskSchedulerImpl: Canceling stage 3
+26/12/16 00:59:47 INFO TaskSchedulerImpl: Killing all running tasks in stage 3: Stage finished
+26/12/16 00:59:47 INFO DAGScheduler: Job 2 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 1008.005417 ms
+26/12/16 00:59:47 INFO DAGScheduler: Asked to cleanup jobs for query execution 0
+{"columns": ["holiday", "temp", "rain_1h", "snow_1h", "clouds_all", "weather_main", "weather_description", "date_time", "traffic_volume", "source_local_timestamp", "event_time_utc", "traffic_volume_value", "temperature_kelvin", "rain_1h_mm", "snow_1h_mm", "cloud_cover_pct", "road_id", "road_name", "district", "source_id", "source_timezone", "traffic_unit", "invalid_reason", "direction"], "expected_rows": 40565, "name": "silver.uci_traffic_clean", "passed": true, "path": "/silver/uci_traffic_clean", "readable": true, "rows": 40565}
+26/12/16 00:59:47 INFO InMemoryFileIndex: It took 109 ms to list leaf files for 1 paths.
+26/12/16 00:59:48 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 00:59:48 INFO DAGScheduler: Got job 3 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 00:59:48 INFO DAGScheduler: Final stage: ResultStage 4 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 00:59:48 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:48 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:48 INFO DAGScheduler: Missing parents found for ResultStage 4: List()
+26/12/16 00:59:48 INFO DAGScheduler: Submitting ResultStage 4 (MapPartitionsRDD[10] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 00:59:48 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 118.4 KiB, free 116.6 MiB)
+26/12/16 00:59:48 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.5 MiB)
+26/12/16 00:59:48 INFO SparkContext: Created broadcast 4 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:48 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 4 (MapPartitionsRDD[10] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:48 INFO TaskSchedulerImpl: Adding task set 4.0 with 1 tasks resource profile 0
+26/12/16 00:59:48 INFO TaskSetManager: Starting task 0.0 in stage 4.0 (TID 4) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9920 bytes) 
+26/12/16 00:59:48 INFO TaskSetManager: Finished task 0.0 in stage 4.0 (TID 4) in 222 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:48 INFO TaskSchedulerImpl: Removed TaskSet 4.0 whose tasks have all completed, from pool 
+26/12/16 00:59:48 INFO DAGScheduler: ResultStage 4 (parquet at NativeMethodAccessorImpl.java:0) finished in 316 ms
+26/12/16 00:59:48 INFO DAGScheduler: Job 3 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:48 INFO TaskSchedulerImpl: Canceling stage 4
+26/12/16 00:59:48 INFO TaskSchedulerImpl: Killing all running tasks in stage 4: Stage finished
+26/12/16 00:59:48 INFO DAGScheduler: Job 3 finished: parquet at NativeMethodAccessorImpl.java:0, took 327.660296 ms
+26/12/16 00:59:48 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/16 00:59:48 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 00:59:48 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 00:59:48 INFO CodeGenerator: Code generated in 183.336742 ms
+26/12/16 00:59:48 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 216.2 KiB, free 116.3 MiB)
+26/12/16 00:59:48 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.3 MiB)
+26/12/16 00:59:48 INFO SparkContext: Created broadcast 5 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 00:59:48 INFO FileSourceScanExec: Planning scan with bin packing, max size: 15137680 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 00:59:49 INFO DAGScheduler: Registering RDD 14 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 1
+26/12/16 00:59:49 INFO DAGScheduler: Got map stage job 4 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 2 output partitions
+26/12/16 00:59:49 INFO DAGScheduler: Final stage: ShuffleMapStage 5 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 00:59:49 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:49 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:49 INFO DAGScheduler: Missing parents found for ShuffleMapStage 5: List()
+26/12/16 00:59:49 INFO DAGScheduler: Submitting ShuffleMapStage 5 (MapPartitionsRDD[14] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 00:59:49 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 20.8 KiB, free 116.3 MiB)
+26/12/16 00:59:49 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 9.3 KiB, free 116.3 MiB)
+26/12/16 00:59:49 INFO SparkContext: Created broadcast 6 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:49 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 5 (MapPartitionsRDD[14] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1))
+26/12/16 00:59:49 INFO TaskSchedulerImpl: Adding task set 5.0 with 2 tasks resource profile 0
+26/12/16 00:59:49 INFO TaskSetManager: Starting task 0.0 in stage 5.0 (TID 5) (172.18.0.7,executor 0, partition 0, ANY, 10935 bytes) 
+26/12/16 00:59:49 INFO TaskSetManager: Starting task 1.0 in stage 5.0 (TID 6) (172.18.0.7,executor 0, partition 1, ANY, 10731 bytes) 
+26/12/16 00:59:50 INFO TaskSetManager: Finished task 1.0 in stage 5.0 (TID 6) in 731 ms on 172.18.0.7 (executor 0) (1/2)
+26/12/16 00:59:50 INFO TaskSetManager: Finished task 0.0 in stage 5.0 (TID 5) in 752 ms on 172.18.0.7 (executor 0) (2/2)
+26/12/16 00:59:50 INFO TaskSchedulerImpl: Removed TaskSet 5.0 whose tasks have all completed, from pool 
+26/12/16 00:59:50 INFO DAGScheduler: ShuffleMapStage 5 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 1042 ms
+26/12/16 00:59:50 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 00:59:50 INFO DAGScheduler: running: HashSet()
+26/12/16 00:59:50 INFO DAGScheduler: waiting: HashSet()
+26/12/16 00:59:50 INFO DAGScheduler: failed: HashSet()
+26/12/16 00:59:50 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 00:59:50 INFO DAGScheduler: Got job 5 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 00:59:50 INFO DAGScheduler: Final stage: ResultStage 7 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 00:59:50 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 6)
+26/12/16 00:59:50 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:50 INFO DAGScheduler: Missing parents found for ResultStage 7: List()
+26/12/16 00:59:50 INFO DAGScheduler: Submitting ResultStage 7 (MapPartitionsRDD[17] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 00:59:50 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 14.1 KiB, free 116.4 MiB)
+26/12/16 00:59:50 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.4 MiB)
+26/12/16 00:59:50 INFO SparkContext: Created broadcast 7 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:50 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 7 (MapPartitionsRDD[17] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:50 INFO TaskSchedulerImpl: Adding task set 7.0 with 1 tasks resource profile 0
+26/12/16 00:59:50 INFO TaskSetManager: Starting task 0.0 in stage 7.0 (TID 7) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 00:59:50 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 172.18.0.7:56718
+26/12/16 00:59:50 INFO TaskSetManager: Finished task 0.0 in stage 7.0 (TID 7) in 203 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:50 INFO TaskSchedulerImpl: Removed TaskSet 7.0 whose tasks have all completed, from pool 
+26/12/16 00:59:50 INFO DAGScheduler: ResultStage 7 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 316 ms
+26/12/16 00:59:50 INFO DAGScheduler: Job 5 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:50 INFO TaskSchedulerImpl: Canceling stage 7
+26/12/16 00:59:50 INFO TaskSchedulerImpl: Killing all running tasks in stage 7: Stage finished
+26/12/16 00:59:50 INFO DAGScheduler: Job 5 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 389.740776 ms
+26/12/16 00:59:50 INFO DAGScheduler: Asked to cleanup jobs for query execution 1
+{"columns": ["source_local_timestamp", "temperature_2m", "relative_humidity_2m", "precipitation", "rain", "snowfall", "cloud_cover", "weather_code", "wind_speed_10m", "event_time_utc", "source_id", "year"], "expected_rows": 52560, "name": "silver.weather_hourly_clean", "passed": true, "path": "/silver/weather_hourly_clean", "readable": true, "rows": 52560}
+26/12/16 00:59:51 INFO InMemoryFileIndex: It took 876 ms to list leaf files for 1 paths.
+26/12/16 00:59:51 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 00:59:51 INFO DAGScheduler: Got job 6 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 00:59:51 INFO DAGScheduler: Final stage: ResultStage 8 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 00:59:51 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:51 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:51 INFO DAGScheduler: Missing parents found for ResultStage 8: List()
+26/12/16 00:59:51 INFO DAGScheduler: Submitting ResultStage 8 (MapPartitionsRDD[19] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 00:59:52 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 118.4 KiB, free 116.3 MiB)
+26/12/16 00:59:52 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.3 MiB)
+26/12/16 00:59:52 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:52 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 8 (MapPartitionsRDD[19] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:52 INFO TaskSchedulerImpl: Adding task set 8.0 with 1 tasks resource profile 0
+26/12/16 00:59:52 INFO TaskSetManager: Starting task 0.0 in stage 8.0 (TID 8) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9928 bytes) 
+26/12/16 00:59:52 INFO TaskSetManager: Finished task 0.0 in stage 8.0 (TID 8) in 220 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:52 INFO TaskSchedulerImpl: Removed TaskSet 8.0 whose tasks have all completed, from pool 
+26/12/16 00:59:52 INFO DAGScheduler: ResultStage 8 (parquet at NativeMethodAccessorImpl.java:0) finished in 335 ms
+26/12/16 00:59:52 INFO DAGScheduler: Job 6 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:52 INFO TaskSchedulerImpl: Canceling stage 8
+26/12/16 00:59:52 INFO TaskSchedulerImpl: Killing all running tasks in stage 8: Stage finished
+26/12/16 00:59:52 INFO DAGScheduler: Job 6 finished: parquet at NativeMethodAccessorImpl.java:0, took 347.19179 ms
+26/12/16 00:59:52 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/16 00:59:52 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 00:59:52 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 00:59:52 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 216.2 KiB, free 116.1 MiB)
+26/12/16 00:59:53 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.1 MiB)
+26/12/16 00:59:53 INFO SparkContext: Created broadcast 9 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 00:59:53 INFO FileSourceScanExec: Planning scan with bin packing, max size: 134217728 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 00:59:53 INFO DAGScheduler: Registering RDD 23 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 2
+26/12/16 00:59:53 INFO DAGScheduler: Got map stage job 7 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 9 output partitions
+26/12/16 00:59:53 INFO DAGScheduler: Final stage: ShuffleMapStage 9 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 00:59:53 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:53 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:53 INFO DAGScheduler: Missing parents found for ShuffleMapStage 9: List()
+26/12/16 00:59:53 INFO DAGScheduler: Submitting ShuffleMapStage 9 (MapPartitionsRDD[23] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 00:59:53 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 20.8 KiB, free 116.0 MiB)
+26/12/16 00:59:53 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 9.3 KiB, free 116.0 MiB)
+26/12/16 00:59:53 INFO SparkContext: Created broadcast 10 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:53 INFO DAGScheduler: Submitting 9 missing tasks from ShuffleMapStage 9 (MapPartitionsRDD[23] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1, 2, 3, 4, 5, 6, 7, 8))
+26/12/16 00:59:53 INFO TaskSchedulerImpl: Adding task set 9.0 with 9 tasks resource profile 0
+26/12/16 00:59:53 INFO TaskSetManager: Starting task 0.0 in stage 9.0 (TID 9) (172.18.0.7,executor 0, partition 0, ANY, 15954 bytes) 
+26/12/16 00:59:53 INFO TaskSetManager: Starting task 1.0 in stage 9.0 (TID 10) (172.18.0.7,executor 0, partition 1, ANY, 16017 bytes) 
+26/12/16 00:59:54 INFO TaskSetManager: Starting task 2.0 in stage 9.0 (TID 11) (172.18.0.7,executor 0, partition 2, ANY, 15996 bytes) 
+26/12/16 00:59:54 INFO TaskSetManager: Finished task 1.0 in stage 9.0 (TID 10) in 1468 ms on 172.18.0.7 (executor 0) (1/9)
+26/12/16 00:59:55 INFO TaskSetManager: Starting task 3.0 in stage 9.0 (TID 12) (172.18.0.7,executor 0, partition 3, ANY, 15975 bytes) 
+26/12/16 00:59:55 INFO TaskSetManager: Finished task 0.0 in stage 9.0 (TID 9) in 1557 ms on 172.18.0.7 (executor 0) (2/9)
+26/12/16 00:59:55 INFO TaskSetManager: Starting task 4.0 in stage 9.0 (TID 13) (172.18.0.7,executor 0, partition 4, ANY, 16017 bytes) 
+26/12/16 00:59:55 INFO TaskSetManager: Finished task 3.0 in stage 9.0 (TID 12) in 942 ms on 172.18.0.7 (executor 0) (3/9)
+26/12/16 00:59:56 INFO TaskSetManager: Starting task 5.0 in stage 9.0 (TID 14) (172.18.0.7,executor 0, partition 5, ANY, 16017 bytes) 
+26/12/16 00:59:56 INFO TaskSetManager: Finished task 2.0 in stage 9.0 (TID 11) in 1053 ms on 172.18.0.7 (executor 0) (4/9)
+26/12/16 00:59:56 INFO TaskSetManager: Starting task 6.0 in stage 9.0 (TID 15) (172.18.0.7,executor 0, partition 6, ANY, 15954 bytes) 
+26/12/16 00:59:56 INFO TaskSetManager: Finished task 4.0 in stage 9.0 (TID 13) in 776 ms on 172.18.0.7 (executor 0) (5/9)
+26/12/16 00:59:56 INFO TaskSetManager: Starting task 7.0 in stage 9.0 (TID 16) (172.18.0.7,executor 0, partition 7, ANY, 15933 bytes) 
+26/12/16 00:59:56 INFO TaskSetManager: Finished task 5.0 in stage 9.0 (TID 14) in 712 ms on 172.18.0.7 (executor 0) (6/9)
+26/12/16 00:59:58 INFO TaskSetManager: Starting task 8.0 in stage 9.0 (TID 17) (172.18.0.7,executor 0, partition 8, ANY, 11668 bytes) 
+26/12/16 00:59:58 INFO TaskSetManager: Finished task 6.0 in stage 9.0 (TID 15) in 1315 ms on 172.18.0.7 (executor 0) (7/9)
+26/12/16 00:59:58 INFO TaskSetManager: Finished task 7.0 in stage 9.0 (TID 16) in 1431 ms on 172.18.0.7 (executor 0) (8/9)
+26/12/16 00:59:58 INFO TaskSetManager: Finished task 8.0 in stage 9.0 (TID 17) in 238 ms on 172.18.0.7 (executor 0) (9/9)
+26/12/16 00:59:58 INFO TaskSchedulerImpl: Removed TaskSet 9.0 whose tasks have all completed, from pool 
+26/12/16 00:59:58 INFO DAGScheduler: ShuffleMapStage 9 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 4960 ms
+26/12/16 00:59:58 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 00:59:58 INFO DAGScheduler: running: HashSet()
+26/12/16 00:59:58 INFO DAGScheduler: waiting: HashSet()
+26/12/16 00:59:58 INFO DAGScheduler: failed: HashSet()
+26/12/16 00:59:58 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 00:59:58 INFO DAGScheduler: Got job 8 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 00:59:58 INFO DAGScheduler: Final stage: ResultStage 11 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 00:59:58 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 10)
+26/12/16 00:59:58 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:58 INFO DAGScheduler: Missing parents found for ResultStage 11: List()
+26/12/16 00:59:58 INFO DAGScheduler: Submitting ResultStage 11 (MapPartitionsRDD[26] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 00:59:58 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 14.1 KiB, free 116.2 MiB)
+26/12/16 00:59:58 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.2 MiB)
+26/12/16 00:59:58 INFO SparkContext: Created broadcast 11 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:58 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 11 (MapPartitionsRDD[26] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:58 INFO TaskSchedulerImpl: Adding task set 11.0 with 1 tasks resource profile 0
+26/12/16 00:59:58 INFO TaskSetManager: Starting task 0.0 in stage 11.0 (TID 18) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 00:59:58 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 2 to 172.18.0.7:56718
+26/12/16 00:59:59 INFO TaskSetManager: Finished task 0.0 in stage 11.0 (TID 18) in 221 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Removed TaskSet 11.0 whose tasks have all completed, from pool 
+26/12/16 00:59:59 INFO DAGScheduler: ResultStage 11 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 419 ms
+26/12/16 00:59:59 INFO DAGScheduler: Job 8 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Canceling stage 11
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Killing all running tasks in stage 11: Stage finished
+26/12/16 00:59:59 INFO DAGScheduler: Job 8 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 488.617295 ms
+26/12/16 00:59:59 INFO DAGScheduler: Asked to cleanup jobs for query execution 2
+{"columns": ["pickup_time", "dropoff_time", "pickup_location_id", "dropoff_location_id", "passenger_count", "trip_distance", "fare_amount", "total_amount", "payment_type", "trip_duration_minutes", "pickup_hour", "pickup_day_of_week", "average_speed_mph", "source_id", "invalid_reason", "pickup_date"], "expected_rows": 2926120, "name": "silver.tlc_trips_clean", "passed": true, "path": "/silver/tlc_trips_clean", "readable": true, "rows": 2926120}
+26/12/16 00:59:59 INFO InMemoryFileIndex: It took 9 ms to list leaf files for 1 paths.
+26/12/16 00:59:59 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 00:59:59 INFO DAGScheduler: Got job 9 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 00:59:59 INFO DAGScheduler: Final stage: ResultStage 12 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 00:59:59 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 00:59:59 INFO DAGScheduler: Missing parents: List()
+26/12/16 00:59:59 INFO DAGScheduler: Missing parents found for ResultStage 12: List()
+26/12/16 00:59:59 INFO DAGScheduler: Submitting ResultStage 12 (MapPartitionsRDD[28] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 00:59:59 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 00:59:59 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.0 MiB)
+26/12/16 00:59:59 INFO SparkContext: Created broadcast 12 from broadcast at DAGScheduler.scala:2796
+26/12/16 00:59:59 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 12 (MapPartitionsRDD[28] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Adding task set 12.0 with 1 tasks resource profile 0
+26/12/16 00:59:59 INFO TaskSetManager: Starting task 0.0 in stage 12.0 (TID 19) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9934 bytes) 
+26/12/16 00:59:59 INFO TaskSetManager: Finished task 0.0 in stage 12.0 (TID 19) in 127 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Removed TaskSet 12.0 whose tasks have all completed, from pool 
+26/12/16 00:59:59 INFO DAGScheduler: ResultStage 12 (parquet at NativeMethodAccessorImpl.java:0) finished in 208 ms
+26/12/16 00:59:59 INFO DAGScheduler: Job 9 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Canceling stage 12
+26/12/16 00:59:59 INFO TaskSchedulerImpl: Killing all running tasks in stage 12: Stage finished
+26/12/16 00:59:59 INFO DAGScheduler: Job 9 finished: parquet at NativeMethodAccessorImpl.java:0, took 214.993598 ms
+26/12/16 00:59:59 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/16 00:59:59 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 00:59:59 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 00:59:59 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 00:59:59 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:00 INFO SparkContext: Created broadcast 13 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:00 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:00 INFO DAGScheduler: Registering RDD 32 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 3
+26/12/16 01:00:00 INFO DAGScheduler: Got map stage job 10 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:00 INFO DAGScheduler: Final stage: ShuffleMapStage 13 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:00 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:00 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:00 INFO DAGScheduler: Missing parents found for ShuffleMapStage 13: List()
+26/12/16 01:00:00 INFO DAGScheduler: Submitting ShuffleMapStage 13 (MapPartitionsRDD[32] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:00 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 20.9 KiB, free 115.9 MiB)
+26/12/16 01:00:00 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 9.4 KiB, free 115.9 MiB)
+26/12/16 01:00:00 INFO SparkContext: Created broadcast 14 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:00 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 13 (MapPartitionsRDD[32] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:00 INFO TaskSchedulerImpl: Adding task set 13.0 with 1 tasks resource profile 0
+26/12/16 01:00:00 INFO TaskSetManager: Starting task 0.0 in stage 13.0 (TID 20) (172.18.0.7,executor 0, partition 0, ANY, 10400 bytes) 
+26/12/16 01:00:00 INFO TaskSetManager: Finished task 0.0 in stage 13.0 (TID 20) in 303 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:00 INFO TaskSchedulerImpl: Removed TaskSet 13.0 whose tasks have all completed, from pool 
+26/12/16 01:00:00 INFO DAGScheduler: ShuffleMapStage 13 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 400 ms
+26/12/16 01:00:00 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:00 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:00 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:00 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:00 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:00 INFO DAGScheduler: Got job 11 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:00 INFO DAGScheduler: Final stage: ResultStage 15 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:00 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 14)
+26/12/16 01:00:00 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:00 INFO DAGScheduler: Missing parents found for ResultStage 15: List()
+26/12/16 01:00:00 INFO DAGScheduler: Submitting ResultStage 15 (MapPartitionsRDD[35] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:00 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 14.1 KiB, free 116.2 MiB)
+26/12/16 01:00:00 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.2 MiB)
+26/12/16 01:00:00 INFO SparkContext: Created broadcast 15 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:00 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 15 (MapPartitionsRDD[35] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:00 INFO TaskSchedulerImpl: Adding task set 15.0 with 1 tasks resource profile 0
+26/12/16 01:00:00 INFO TaskSetManager: Starting task 0.0 in stage 15.0 (TID 21) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:00 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 3 to 172.18.0.7:56718
+26/12/16 01:00:00 INFO TaskSetManager: Finished task 0.0 in stage 15.0 (TID 21) in 113 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:00 INFO TaskSchedulerImpl: Removed TaskSet 15.0 whose tasks have all completed, from pool 
+26/12/16 01:00:00 INFO DAGScheduler: ResultStage 15 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 134 ms
+26/12/16 01:00:00 INFO DAGScheduler: Job 11 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:00 INFO TaskSchedulerImpl: Canceling stage 15
+26/12/16 01:00:00 INFO TaskSchedulerImpl: Killing all running tasks in stage 15: Stage finished
+26/12/16 01:00:00 INFO DAGScheduler: Job 11 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 142.288798 ms
+26/12/16 01:00:00 INFO DAGScheduler: Asked to cleanup jobs for query execution 3
+{"columns": ["road_id", "road_name", "district", "window_start_utc", "traffic_volume_total", "observation_count", "average_speed_kmh", "traffic_unit", "source_id", "source_license", "source_timezone", "product_version", "direction"], "expected_rows": 40565, "name": "gold.traffic_hourly_v1", "passed": true, "path": "/gold/products/traffic_hourly_v1", "readable": true, "rows": 40565}
+26/12/16 01:00:01 INFO InMemoryFileIndex: It took 73 ms to list leaf files for 1 paths.
+26/12/16 01:00:01 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:01 INFO DAGScheduler: Got job 12 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:01 INFO DAGScheduler: Final stage: ResultStage 16 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:01 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:01 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:01 INFO DAGScheduler: Missing parents found for ResultStage 16: List()
+26/12/16 01:00:01 INFO DAGScheduler: Submitting ResultStage 16 (MapPartitionsRDD[37] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:01 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 118.4 KiB, free 116.0 MiB)
+26/12/16 01:00:01 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.0 MiB)
+26/12/16 01:00:01 INFO SparkContext: Created broadcast 16 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:01 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 16 (MapPartitionsRDD[37] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:01 INFO TaskSchedulerImpl: Adding task set 16.0 with 1 tasks resource profile 0
+26/12/16 01:00:01 INFO TaskSetManager: Starting task 0.0 in stage 16.0 (TID 22) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9936 bytes) 
+26/12/16 01:00:01 INFO TaskSetManager: Finished task 0.0 in stage 16.0 (TID 22) in 199 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:01 INFO TaskSchedulerImpl: Removed TaskSet 16.0 whose tasks have all completed, from pool 
+26/12/16 01:00:01 INFO DAGScheduler: ResultStage 16 (parquet at NativeMethodAccessorImpl.java:0) finished in 387 ms
+26/12/16 01:00:01 INFO DAGScheduler: Job 12 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:01 INFO TaskSchedulerImpl: Canceling stage 16
+26/12/16 01:00:01 INFO TaskSchedulerImpl: Killing all running tasks in stage 16: Stage finished
+26/12/16 01:00:01 INFO DAGScheduler: Job 12 finished: parquet at NativeMethodAccessorImpl.java:0, took 400.782396 ms
+26/12/16 01:00:01 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/16 01:00:01 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:01 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:02 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 216.2 KiB, free 116.1 MiB)
+26/12/16 01:00:02 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.1 MiB)
+26/12/16 01:00:02 INFO SparkContext: Created broadcast 17 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:02 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4437061 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:02 INFO DAGScheduler: Registering RDD 41 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 4
+26/12/16 01:00:02 INFO DAGScheduler: Got map stage job 13 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 2 output partitions
+26/12/16 01:00:02 INFO DAGScheduler: Final stage: ShuffleMapStage 17 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:02 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:02 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:02 INFO DAGScheduler: Missing parents found for ShuffleMapStage 17: List()
+26/12/16 01:00:02 INFO DAGScheduler: Submitting ShuffleMapStage 17 (MapPartitionsRDD[41] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:02 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 20.9 KiB, free 116.0 MiB)
+26/12/16 01:00:02 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 9.4 KiB, free 116.0 MiB)
+26/12/16 01:00:02 INFO SparkContext: Created broadcast 18 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:02 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 17 (MapPartitionsRDD[41] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1))
+26/12/16 01:00:02 INFO TaskSchedulerImpl: Adding task set 17.0 with 2 tasks resource profile 0
+26/12/16 01:00:02 INFO TaskSetManager: Starting task 0.0 in stage 17.0 (TID 23) (172.18.0.7,executor 0, partition 0, ANY, 10399 bytes) 
+26/12/16 01:00:02 INFO TaskSetManager: Starting task 1.0 in stage 17.0 (TID 24) (172.18.0.7,executor 0, partition 1, ANY, 10397 bytes) 
+26/12/16 01:00:02 INFO TaskSetManager: Finished task 0.0 in stage 17.0 (TID 23) in 213 ms on 172.18.0.7 (executor 0) (1/2)
+26/12/16 01:00:02 INFO TaskSetManager: Finished task 1.0 in stage 17.0 (TID 24) in 217 ms on 172.18.0.7 (executor 0) (2/2)
+26/12/16 01:00:02 INFO TaskSchedulerImpl: Removed TaskSet 17.0 whose tasks have all completed, from pool 
+26/12/16 01:00:02 INFO DAGScheduler: ShuffleMapStage 17 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 237 ms
+26/12/16 01:00:02 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:02 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:02 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:02 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:02 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:02 INFO DAGScheduler: Got job 14 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:02 INFO DAGScheduler: Final stage: ResultStage 19 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:02 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 18)
+26/12/16 01:00:02 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:02 INFO DAGScheduler: Missing parents found for ResultStage 19: List()
+26/12/16 01:00:02 INFO DAGScheduler: Submitting ResultStage 19 (MapPartitionsRDD[44] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:02 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 14.1 KiB, free 116.0 MiB)
+26/12/16 01:00:02 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.0 MiB)
+26/12/16 01:00:02 INFO SparkContext: Created broadcast 19 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:02 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 19 (MapPartitionsRDD[44] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:02 INFO TaskSchedulerImpl: Adding task set 19.0 with 1 tasks resource profile 0
+26/12/16 01:00:02 INFO TaskSetManager: Starting task 0.0 in stage 19.0 (TID 25) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:02 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 4 to 172.18.0.7:56718
+26/12/16 01:00:02 INFO TaskSetManager: Finished task 0.0 in stage 19.0 (TID 25) in 115 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:02 INFO TaskSchedulerImpl: Removed TaskSet 19.0 whose tasks have all completed, from pool 
+26/12/16 01:00:02 INFO DAGScheduler: ResultStage 19 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 127 ms
+26/12/16 01:00:02 INFO DAGScheduler: Job 14 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:02 INFO TaskSchedulerImpl: Canceling stage 19
+26/12/16 01:00:02 INFO TaskSchedulerImpl: Killing all running tasks in stage 19: Stage finished
+26/12/16 01:00:02 INFO DAGScheduler: Job 14 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 138.216898 ms
+26/12/16 01:00:02 INFO DAGScheduler: Asked to cleanup jobs for query execution 4
+{"columns": ["road_id", "direction", "window_start_utc", "hour_of_day_utc", "day_of_week_utc", "month_utc", "is_weekend_utc", "traffic_volume_category", "traffic_volume_target", "lag_1_hour_volume", "lag_1_hour_available", "target_definition", "temporal_split_note", "product_version", "temporal_split"], "expected_rows": 40565, "name": "gold.traffic_features_v1", "passed": true, "path": "/gold/products/traffic_features_v1", "readable": true, "rows": 40565}
+26/12/16 01:00:03 INFO InMemoryFileIndex: It took 229 ms to list leaf files for 1 paths.
+26/12/16 01:00:03 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:03 INFO DAGScheduler: Got job 15 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:03 INFO DAGScheduler: Final stage: ResultStage 20 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:03 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:03 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:03 INFO DAGScheduler: Missing parents found for ResultStage 20: List()
+26/12/16 01:00:03 INFO DAGScheduler: Submitting ResultStage 20 (MapPartitionsRDD[46] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:03 INFO MemoryStore: Block broadcast_20 stored as values in memory (estimated size 118.4 KiB, free 116.2 MiB)
+26/12/16 01:00:03 INFO MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.1 MiB)
+26/12/16 01:00:03 INFO SparkContext: Created broadcast 20 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:03 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 20 (MapPartitionsRDD[46] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:03 INFO TaskSchedulerImpl: Adding task set 20.0 with 1 tasks resource profile 0
+26/12/16 01:00:03 INFO TaskSetManager: Starting task 0.0 in stage 20.0 (TID 26) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9937 bytes) 
+26/12/16 01:00:04 INFO TaskSetManager: Finished task 0.0 in stage 20.0 (TID 26) in 206 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:04 INFO TaskSchedulerImpl: Removed TaskSet 20.0 whose tasks have all completed, from pool 
+26/12/16 01:00:04 INFO DAGScheduler: ResultStage 20 (parquet at NativeMethodAccessorImpl.java:0) finished in 409 ms
+26/12/16 01:00:04 INFO DAGScheduler: Job 15 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:04 INFO TaskSchedulerImpl: Canceling stage 20
+26/12/16 01:00:04 INFO TaskSchedulerImpl: Killing all running tasks in stage 20: Stage finished
+26/12/16 01:00:04 INFO DAGScheduler: Job 15 finished: parquet at NativeMethodAccessorImpl.java:0, took 493.465809 ms
+26/12/16 01:00:04 INFO DataSourceStrategy: Pruning directories with: Set()
+26/12/16 01:00:04 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:04 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:04 INFO MemoryStore: Block broadcast_21 stored as values in memory (estimated size 216.2 KiB, free 116.1 MiB)
+26/12/16 01:00:04 INFO MemoryStore: Block broadcast_21_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.1 MiB)
+26/12/16 01:00:04 INFO SparkContext: Created broadcast 21 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:04 INFO FileSourceScanExec: Planning scan with bin packing, max size: 65125094 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:04 INFO DAGScheduler: Registering RDD 50 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 5
+26/12/16 01:00:04 INFO DAGScheduler: Got map stage job 16 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 2 output partitions
+26/12/16 01:00:04 INFO DAGScheduler: Final stage: ShuffleMapStage 21 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:04 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:04 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:04 INFO DAGScheduler: Missing parents found for ShuffleMapStage 21: List()
+26/12/16 01:00:04 INFO DAGScheduler: Submitting ShuffleMapStage 21 (MapPartitionsRDD[50] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:04 INFO MemoryStore: Block broadcast_22 stored as values in memory (estimated size 20.8 KiB, free 116.0 MiB)
+26/12/16 01:00:04 INFO MemoryStore: Block broadcast_22_piece0 stored as bytes in memory (estimated size 9.3 KiB, free 116.0 MiB)
+26/12/16 01:00:04 INFO SparkContext: Created broadcast 22 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:04 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 21 (MapPartitionsRDD[50] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1))
+26/12/16 01:00:04 INFO TaskSchedulerImpl: Adding task set 21.0 with 2 tasks resource profile 0
+26/12/16 01:00:04 INFO TaskSetManager: Starting task 0.0 in stage 21.0 (TID 27) (172.18.0.7,executor 0, partition 0, ANY, 13655 bytes) 
+26/12/16 01:00:04 INFO TaskSetManager: Starting task 1.0 in stage 21.0 (TID 28) (172.18.0.7,executor 0, partition 1, ANY, 13434 bytes) 
+26/12/16 01:00:05 INFO TaskSetManager: Finished task 1.0 in stage 21.0 (TID 28) in 1260 ms on 172.18.0.7 (executor 0) (1/2)
+26/12/16 01:00:05 INFO TaskSetManager: Finished task 0.0 in stage 21.0 (TID 27) in 1312 ms on 172.18.0.7 (executor 0) (2/2)
+26/12/16 01:00:05 INFO TaskSchedulerImpl: Removed TaskSet 21.0 whose tasks have all completed, from pool 
+26/12/16 01:00:05 INFO DAGScheduler: ShuffleMapStage 21 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 1327 ms
+26/12/16 01:00:05 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:05 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:05 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:05 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:05 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:05 INFO DAGScheduler: Got job 17 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:05 INFO DAGScheduler: Final stage: ResultStage 23 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:05 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 22)
+26/12/16 01:00:06 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:06 INFO DAGScheduler: Missing parents found for ResultStage 23: List()
+26/12/16 01:00:06 INFO DAGScheduler: Submitting ResultStage 23 (MapPartitionsRDD[53] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:06 INFO MemoryStore: Block broadcast_23 stored as values in memory (estimated size 14.1 KiB, free 116.2 MiB)
+26/12/16 01:00:06 INFO MemoryStore: Block broadcast_23_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.2 MiB)
+26/12/16 01:00:06 INFO SparkContext: Created broadcast 23 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:06 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 23 (MapPartitionsRDD[53] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Adding task set 23.0 with 1 tasks resource profile 0
+26/12/16 01:00:06 INFO TaskSetManager: Starting task 0.0 in stage 23.0 (TID 29) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:06 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 5 to 172.18.0.7:56718
+26/12/16 01:00:06 INFO TaskSetManager: Finished task 0.0 in stage 23.0 (TID 29) in 55 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Removed TaskSet 23.0 whose tasks have all completed, from pool 
+26/12/16 01:00:06 INFO DAGScheduler: ResultStage 23 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 196 ms
+26/12/16 01:00:06 INFO DAGScheduler: Job 17 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Canceling stage 23
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Killing all running tasks in stage 23: Stage finished
+26/12/16 01:00:06 INFO DAGScheduler: Job 17 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 267.698627 ms
+26/12/16 01:00:06 INFO DAGScheduler: Asked to cleanup jobs for query execution 5
+{"columns": ["pickup_location_id", "trip_count", "average_trip_distance_miles", "average_fare_usd", "total_amount_usd", "passenger_count_total", "pickup_date"], "expected_rows": 6947, "name": "gold.tlc_daily_zone_v1", "passed": true, "path": "/gold/products/tlc_daily_zone_v1", "readable": true, "rows": 6947}
+26/12/16 01:00:06 INFO InMemoryFileIndex: It took 7 ms to list leaf files for 1 paths.
+26/12/16 01:00:06 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:06 INFO DAGScheduler: Got job 18 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:06 INFO DAGScheduler: Final stage: ResultStage 24 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:06 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:06 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:06 INFO DAGScheduler: Missing parents found for ResultStage 24: List()
+26/12/16 01:00:06 INFO DAGScheduler: Submitting ResultStage 24 (MapPartitionsRDD[55] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:06 INFO MemoryStore: Block broadcast_24 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 01:00:06 INFO MemoryStore: Block broadcast_24_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.0 MiB)
+26/12/16 01:00:06 INFO SparkContext: Created broadcast 24 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:06 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 24 (MapPartitionsRDD[55] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Adding task set 24.0 with 1 tasks resource profile 0
+26/12/16 01:00:06 INFO TaskSetManager: Starting task 0.0 in stage 24.0 (TID 30) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9911 bytes) 
+26/12/16 01:00:06 INFO TaskSetManager: Finished task 0.0 in stage 24.0 (TID 30) in 83 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Removed TaskSet 24.0 whose tasks have all completed, from pool 
+26/12/16 01:00:06 INFO DAGScheduler: ResultStage 24 (parquet at NativeMethodAccessorImpl.java:0) finished in 165 ms
+26/12/16 01:00:06 INFO DAGScheduler: Job 18 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Canceling stage 24
+26/12/16 01:00:06 INFO TaskSchedulerImpl: Killing all running tasks in stage 24: Stage finished
+26/12/16 01:00:06 INFO DAGScheduler: Job 18 finished: parquet at NativeMethodAccessorImpl.java:0, took 170.37009 ms
+26/12/16 01:00:06 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:06 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:06 INFO CodeGenerator: Code generated in 100.403747 ms
+26/12/16 01:00:06 INFO MemoryStore: Block broadcast_25 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 01:00:07 INFO MemoryStore: Block broadcast_25_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:07 INFO SparkContext: Created broadcast 25 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:07 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:07 INFO DAGScheduler: Registering RDD 59 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 6
+26/12/16 01:00:07 INFO DAGScheduler: Got map stage job 19 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:07 INFO DAGScheduler: Final stage: ShuffleMapStage 25 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:07 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:07 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:07 INFO DAGScheduler: Missing parents found for ShuffleMapStage 25: List()
+26/12/16 01:00:07 INFO DAGScheduler: Submitting ShuffleMapStage 25 (MapPartitionsRDD[59] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:07 INFO MemoryStore: Block broadcast_26 stored as values in memory (estimated size 20.0 KiB, free 116.0 MiB)
+26/12/16 01:00:07 INFO MemoryStore: Block broadcast_26_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 116.0 MiB)
+26/12/16 01:00:07 INFO SparkContext: Created broadcast 26 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:07 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 25 (MapPartitionsRDD[59] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:07 INFO TaskSchedulerImpl: Adding task set 25.0 with 1 tasks resource profile 0
+26/12/16 01:00:07 INFO TaskSetManager: Starting task 0.0 in stage 25.0 (TID 31) (172.18.0.7,executor 0, partition 0, ANY, 10304 bytes) 
+26/12/16 01:00:07 INFO TaskSetManager: Finished task 0.0 in stage 25.0 (TID 31) in 260 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:07 INFO TaskSchedulerImpl: Removed TaskSet 25.0 whose tasks have all completed, from pool 
+26/12/16 01:00:07 INFO DAGScheduler: ShuffleMapStage 25 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 273 ms
+26/12/16 01:00:07 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:07 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:07 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:07 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:07 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:07 INFO DAGScheduler: Got job 20 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:07 INFO DAGScheduler: Final stage: ResultStage 27 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:07 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 26)
+26/12/16 01:00:07 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:07 INFO DAGScheduler: Missing parents found for ResultStage 27: List()
+26/12/16 01:00:07 INFO DAGScheduler: Submitting ResultStage 27 (MapPartitionsRDD[62] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:07 INFO MemoryStore: Block broadcast_27 stored as values in memory (estimated size 14.1 KiB, free 116.2 MiB)
+26/12/16 01:00:07 INFO MemoryStore: Block broadcast_27_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.2 MiB)
+26/12/16 01:00:07 INFO SparkContext: Created broadcast 27 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:07 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 27 (MapPartitionsRDD[62] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:07 INFO TaskSchedulerImpl: Adding task set 27.0 with 1 tasks resource profile 0
+26/12/16 01:00:07 INFO TaskSetManager: Starting task 0.0 in stage 27.0 (TID 32) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:07 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 6 to 172.18.0.7:56718
+26/12/16 01:00:07 INFO TaskSetManager: Finished task 0.0 in stage 27.0 (TID 32) in 103 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:07 INFO TaskSchedulerImpl: Removed TaskSet 27.0 whose tasks have all completed, from pool 
+26/12/16 01:00:07 INFO DAGScheduler: ResultStage 27 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 172 ms
+26/12/16 01:00:07 INFO DAGScheduler: Job 20 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:07 INFO TaskSchedulerImpl: Canceling stage 27
+26/12/16 01:00:07 INFO TaskSchedulerImpl: Killing all running tasks in stage 27: Stage finished
+26/12/16 01:00:07 INFO DAGScheduler: Job 20 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 180.182924 ms
+26/12/16 01:00:07 INFO DAGScheduler: Asked to cleanup jobs for query execution 6
+{"columns": ["holiday", "temp", "rain_1h", "snow_1h", "clouds_all", "weather_main", "weather_description", "date_time", "traffic_volume", "source_local_timestamp", "event_time_utc", "traffic_volume_value", "temperature_kelvin", "rain_1h_mm", "snow_1h_mm", "cloud_cover_pct", "road_id", "road_name", "district", "direction", "source_id", "source_timezone", "traffic_unit", "invalid_reason"], "expected_rows": 10, "name": "quality.uci_quarantined", "passed": true, "path": "/gold/quality/uci_quarantined", "readable": true, "rows": 10}
+26/12/16 01:00:08 INFO InMemoryFileIndex: It took 83 ms to list leaf files for 1 paths.
+26/12/16 01:00:08 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:08 INFO DAGScheduler: Got job 21 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:08 INFO DAGScheduler: Final stage: ResultStage 28 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:08 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:08 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:08 INFO DAGScheduler: Missing parents found for ResultStage 28: List()
+26/12/16 01:00:08 INFO DAGScheduler: Submitting ResultStage 28 (MapPartitionsRDD[64] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:08 INFO MemoryStore: Block broadcast_28 stored as values in memory (estimated size 118.4 KiB, free 116.3 MiB)
+26/12/16 01:00:08 INFO MemoryStore: Block broadcast_28_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.3 MiB)
+26/12/16 01:00:08 INFO SparkContext: Created broadcast 28 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:08 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 28 (MapPartitionsRDD[64] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:08 INFO TaskSchedulerImpl: Adding task set 28.0 with 1 tasks resource profile 0
+26/12/16 01:00:08 INFO TaskSetManager: Starting task 0.0 in stage 28.0 (TID 33) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9910 bytes) 
+26/12/16 01:00:08 INFO TaskSetManager: Finished task 0.0 in stage 28.0 (TID 33) in 245 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:08 INFO TaskSchedulerImpl: Removed TaskSet 28.0 whose tasks have all completed, from pool 
+26/12/16 01:00:08 INFO DAGScheduler: ResultStage 28 (parquet at NativeMethodAccessorImpl.java:0) finished in 500 ms
+26/12/16 01:00:08 INFO DAGScheduler: Job 21 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:08 INFO TaskSchedulerImpl: Canceling stage 28
+26/12/16 01:00:08 INFO TaskSchedulerImpl: Killing all running tasks in stage 28: Stage finished
+26/12/16 01:00:08 INFO DAGScheduler: Job 21 finished: parquet at NativeMethodAccessorImpl.java:0, took 569.92453 ms
+26/12/16 01:00:08 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:08 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:09 INFO MemoryStore: Block broadcast_29 stored as values in memory (estimated size 216.2 KiB, free 116.1 MiB)
+26/12/16 01:00:09 INFO MemoryStore: Block broadcast_29_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.1 MiB)
+26/12/16 01:00:09 INFO SparkContext: Created broadcast 29 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:09 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4325327 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:09 INFO DAGScheduler: Registering RDD 68 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 7
+26/12/16 01:00:09 INFO DAGScheduler: Got map stage job 22 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 2 output partitions
+26/12/16 01:00:09 INFO DAGScheduler: Final stage: ShuffleMapStage 29 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:09 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:09 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:09 INFO DAGScheduler: Missing parents found for ShuffleMapStage 29: List()
+26/12/16 01:00:09 INFO DAGScheduler: Submitting ShuffleMapStage 29 (MapPartitionsRDD[68] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:09 INFO MemoryStore: Block broadcast_30 stored as values in memory (estimated size 20.0 KiB, free 116.0 MiB)
+26/12/16 01:00:09 INFO MemoryStore: Block broadcast_30_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 116.0 MiB)
+26/12/16 01:00:09 INFO SparkContext: Created broadcast 30 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:09 INFO DAGScheduler: Submitting 2 missing tasks from ShuffleMapStage 29 (MapPartitionsRDD[68] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0, 1))
+26/12/16 01:00:09 INFO TaskSchedulerImpl: Adding task set 29.0 with 2 tasks resource profile 0
+26/12/16 01:00:09 INFO TaskSetManager: Starting task 0.0 in stage 29.0 (TID 34) (172.18.0.7,executor 0, partition 0, ANY, 10303 bytes) 
+26/12/16 01:00:09 INFO TaskSetManager: Starting task 1.0 in stage 29.0 (TID 35) (172.18.0.7,executor 0, partition 1, ANY, 10303 bytes) 
+26/12/16 01:00:09 INFO TaskSetManager: Finished task 0.0 in stage 29.0 (TID 34) in 195 ms on 172.18.0.7 (executor 0) (1/2)
+26/12/16 01:00:09 INFO TaskSetManager: Finished task 1.0 in stage 29.0 (TID 35) in 196 ms on 172.18.0.7 (executor 0) (2/2)
+26/12/16 01:00:09 INFO TaskSchedulerImpl: Removed TaskSet 29.0 whose tasks have all completed, from pool 
+26/12/16 01:00:09 INFO DAGScheduler: ShuffleMapStage 29 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 263 ms
+26/12/16 01:00:09 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:09 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:09 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:09 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:09 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:09 INFO DAGScheduler: Got job 23 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:09 INFO DAGScheduler: Final stage: ResultStage 31 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:09 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 30)
+26/12/16 01:00:09 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:09 INFO DAGScheduler: Missing parents found for ResultStage 31: List()
+26/12/16 01:00:09 INFO DAGScheduler: Submitting ResultStage 31 (MapPartitionsRDD[71] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:09 INFO MemoryStore: Block broadcast_31 stored as values in memory (estimated size 14.1 KiB, free 116.0 MiB)
+26/12/16 01:00:09 INFO MemoryStore: Block broadcast_31_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.0 MiB)
+26/12/16 01:00:09 INFO SparkContext: Created broadcast 31 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:09 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 31 (MapPartitionsRDD[71] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:09 INFO TaskSchedulerImpl: Adding task set 31.0 with 1 tasks resource profile 0
+26/12/16 01:00:09 INFO TaskSetManager: Starting task 0.0 in stage 31.0 (TID 36) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:09 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 7 to 172.18.0.7:56718
+26/12/16 01:00:09 INFO TaskSetManager: Finished task 0.0 in stage 31.0 (TID 36) in 115 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:09 INFO TaskSchedulerImpl: Removed TaskSet 31.0 whose tasks have all completed, from pool 
+26/12/16 01:00:09 INFO DAGScheduler: ResultStage 31 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 128 ms
+26/12/16 01:00:09 INFO DAGScheduler: Job 23 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:09 INFO TaskSchedulerImpl: Canceling stage 31
+26/12/16 01:00:09 INFO TaskSchedulerImpl: Killing all running tasks in stage 31: Stage finished
+26/12/16 01:00:09 INFO DAGScheduler: Job 23 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 135.544899 ms
+26/12/16 01:00:09 INFO DAGScheduler: Asked to cleanup jobs for query execution 7
+{"columns": ["holiday", "temp", "rain_1h", "snow_1h", "clouds_all", "weather_main", "weather_description", "date_time", "traffic_volume", "source_local_timestamp", "event_time_utc", "traffic_volume_value", "temperature_kelvin", "rain_1h_mm", "snow_1h_mm", "cloud_cover_pct", "road_id", "road_name", "district", "direction", "source_id", "source_timezone", "traffic_unit", "invalid_reason"], "expected_rows": 7629, "name": "quality.uci_duplicates", "passed": true, "path": "/gold/quality/uci_duplicates", "readable": true, "rows": 7629}
+26/12/16 01:00:09 INFO InMemoryFileIndex: It took 68 ms to list leaf files for 1 paths.
+26/12/16 01:00:10 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:10 INFO DAGScheduler: Got job 24 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:10 INFO DAGScheduler: Final stage: ResultStage 32 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:10 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:10 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:10 INFO DAGScheduler: Missing parents found for ResultStage 32: List()
+26/12/16 01:00:10 INFO DAGScheduler: Submitting ResultStage 32 (MapPartitionsRDD[73] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_32 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_32_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.1 MiB)
+26/12/16 01:00:10 INFO SparkContext: Created broadcast 32 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:10 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 32 (MapPartitionsRDD[73] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Adding task set 32.0 with 1 tasks resource profile 0
+26/12/16 01:00:10 INFO TaskSetManager: Starting task 0.0 in stage 32.0 (TID 37) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9918 bytes) 
+26/12/16 01:00:10 INFO TaskSetManager: Finished task 0.0 in stage 32.0 (TID 37) in 82 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Removed TaskSet 32.0 whose tasks have all completed, from pool 
+26/12/16 01:00:10 INFO DAGScheduler: ResultStage 32 (parquet at NativeMethodAccessorImpl.java:0) finished in 158 ms
+26/12/16 01:00:10 INFO DAGScheduler: Job 24 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Canceling stage 32
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Killing all running tasks in stage 32: Stage finished
+26/12/16 01:00:10 INFO DAGScheduler: Job 24 finished: parquet at NativeMethodAccessorImpl.java:0, took 163.874798 ms
+26/12/16 01:00:10 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:10 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_33 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_33_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:10 INFO SparkContext: Created broadcast 33 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:10 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:10 INFO DAGScheduler: Registering RDD 77 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 8
+26/12/16 01:00:10 INFO DAGScheduler: Got map stage job 25 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:10 INFO DAGScheduler: Final stage: ShuffleMapStage 33 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:10 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:10 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:10 INFO DAGScheduler: Missing parents found for ShuffleMapStage 33: List()
+26/12/16 01:00:10 INFO DAGScheduler: Submitting ShuffleMapStage 33 (MapPartitionsRDD[77] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_34 stored as values in memory (estimated size 20.0 KiB, free 115.8 MiB)
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_34_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 115.8 MiB)
+26/12/16 01:00:10 INFO SparkContext: Created broadcast 34 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:10 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 33 (MapPartitionsRDD[77] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Adding task set 33.0 with 1 tasks resource profile 0
+26/12/16 01:00:10 INFO TaskSetManager: Starting task 0.0 in stage 33.0 (TID 38) (172.18.0.7,executor 0, partition 0, ANY, 10311 bytes) 
+26/12/16 01:00:10 INFO TaskSetManager: Finished task 0.0 in stage 33.0 (TID 38) in 82 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Removed TaskSet 33.0 whose tasks have all completed, from pool 
+26/12/16 01:00:10 INFO DAGScheduler: ShuffleMapStage 33 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 163 ms
+26/12/16 01:00:10 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:10 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:10 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:10 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:10 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:10 INFO DAGScheduler: Got job 26 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:10 INFO DAGScheduler: Final stage: ResultStage 35 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:10 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 34)
+26/12/16 01:00:10 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:10 INFO DAGScheduler: Missing parents found for ResultStage 35: List()
+26/12/16 01:00:10 INFO DAGScheduler: Submitting ResultStage 35 (MapPartitionsRDD[80] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_35 stored as values in memory (estimated size 14.1 KiB, free 115.9 MiB)
+26/12/16 01:00:10 INFO MemoryStore: Block broadcast_35_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 115.9 MiB)
+26/12/16 01:00:10 INFO SparkContext: Created broadcast 35 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:10 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 35 (MapPartitionsRDD[80] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:10 INFO TaskSchedulerImpl: Adding task set 35.0 with 1 tasks resource profile 0
+26/12/16 01:00:10 INFO TaskSetManager: Starting task 0.0 in stage 35.0 (TID 39) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:11 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 8 to 172.18.0.7:56718
+26/12/16 01:00:11 INFO TaskSetManager: Finished task 0.0 in stage 35.0 (TID 39) in 122 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Removed TaskSet 35.0 whose tasks have all completed, from pool 
+26/12/16 01:00:11 INFO DAGScheduler: ResultStage 35 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 222 ms
+26/12/16 01:00:11 INFO DAGScheduler: Job 26 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Canceling stage 35
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Killing all running tasks in stage 35: Stage finished
+26/12/16 01:00:11 INFO DAGScheduler: Job 26 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 290.630789 ms
+26/12/16 01:00:11 INFO DAGScheduler: Asked to cleanup jobs for query execution 8
+{"columns": ["pickup_time", "dropoff_time", "pickup_location_id", "dropoff_location_id", "passenger_count", "trip_distance", "fare_amount", "total_amount", "payment_type", "pickup_date", "trip_duration_minutes", "pickup_hour", "pickup_day_of_week", "average_speed_mph", "source_id", "invalid_reason"], "expected_rows": 5000, "name": "quality.tlc_quarantined_sample", "passed": true, "path": "/gold/quality/tlc_quarantined_sample", "readable": true, "rows": 5000}
+26/12/16 01:00:11 INFO InMemoryFileIndex: It took 6 ms to list leaf files for 1 paths.
+26/12/16 01:00:11 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:11 INFO DAGScheduler: Got job 27 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:11 INFO DAGScheduler: Final stage: ResultStage 36 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:11 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:11 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:11 INFO DAGScheduler: Missing parents found for ResultStage 36: List()
+26/12/16 01:00:11 INFO DAGScheduler: Submitting ResultStage 36 (MapPartitionsRDD[82] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:11 INFO MemoryStore: Block broadcast_36 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 01:00:11 INFO MemoryStore: Block broadcast_36_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.0 MiB)
+26/12/16 01:00:11 INFO SparkContext: Created broadcast 36 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:11 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 36 (MapPartitionsRDD[82] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Adding task set 36.0 with 1 tasks resource profile 0
+26/12/16 01:00:11 INFO TaskSetManager: Starting task 0.0 in stage 36.0 (TID 40) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9922 bytes) 
+26/12/16 01:00:11 INFO TaskSetManager: Finished task 0.0 in stage 36.0 (TID 40) in 63 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Removed TaskSet 36.0 whose tasks have all completed, from pool 
+26/12/16 01:00:11 INFO DAGScheduler: ResultStage 36 (parquet at NativeMethodAccessorImpl.java:0) finished in 168 ms
+26/12/16 01:00:11 INFO DAGScheduler: Job 27 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Canceling stage 36
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Killing all running tasks in stage 36: Stage finished
+26/12/16 01:00:11 INFO DAGScheduler: Job 27 finished: parquet at NativeMethodAccessorImpl.java:0, took 173.846244 ms
+26/12/16 01:00:11 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:11 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:11 INFO MemoryStore: Block broadcast_37 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 01:00:11 INFO MemoryStore: Block broadcast_37_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:11 INFO SparkContext: Created broadcast 37 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:11 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:11 INFO DAGScheduler: Registering RDD 86 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 9
+26/12/16 01:00:11 INFO DAGScheduler: Got map stage job 28 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:11 INFO DAGScheduler: Final stage: ShuffleMapStage 37 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:11 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:11 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:11 INFO DAGScheduler: Missing parents found for ShuffleMapStage 37: List()
+26/12/16 01:00:11 INFO DAGScheduler: Submitting ShuffleMapStage 37 (MapPartitionsRDD[86] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:11 INFO MemoryStore: Block broadcast_38 stored as values in memory (estimated size 20.0 KiB, free 116.0 MiB)
+26/12/16 01:00:11 INFO MemoryStore: Block broadcast_38_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 116.0 MiB)
+26/12/16 01:00:11 INFO SparkContext: Created broadcast 38 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:11 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 37 (MapPartitionsRDD[86] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:11 INFO TaskSchedulerImpl: Adding task set 37.0 with 1 tasks resource profile 0
+26/12/16 01:00:11 INFO TaskSetManager: Starting task 0.0 in stage 37.0 (TID 41) (172.18.0.7,executor 0, partition 0, ANY, 10315 bytes) 
+26/12/16 01:00:12 INFO TaskSetManager: Finished task 0.0 in stage 37.0 (TID 41) in 170 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Removed TaskSet 37.0 whose tasks have all completed, from pool 
+26/12/16 01:00:12 INFO DAGScheduler: ShuffleMapStage 37 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 270 ms
+26/12/16 01:00:12 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:12 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:12 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:12 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:12 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:12 INFO DAGScheduler: Got job 29 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:12 INFO DAGScheduler: Final stage: ResultStage 39 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:12 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 38)
+26/12/16 01:00:12 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:12 INFO DAGScheduler: Missing parents found for ResultStage 39: List()
+26/12/16 01:00:12 INFO DAGScheduler: Submitting ResultStage 39 (MapPartitionsRDD[89] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:12 INFO MemoryStore: Block broadcast_39 stored as values in memory (estimated size 14.1 KiB, free 116.2 MiB)
+26/12/16 01:00:12 INFO MemoryStore: Block broadcast_39_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.2 MiB)
+26/12/16 01:00:12 INFO SparkContext: Created broadcast 39 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:12 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 39 (MapPartitionsRDD[89] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Adding task set 39.0 with 1 tasks resource profile 0
+26/12/16 01:00:12 INFO TaskSetManager: Starting task 0.0 in stage 39.0 (TID 42) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:12 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 9 to 172.18.0.7:56718
+26/12/16 01:00:12 INFO TaskSetManager: Finished task 0.0 in stage 39.0 (TID 42) in 112 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Removed TaskSet 39.0 whose tasks have all completed, from pool 
+26/12/16 01:00:12 INFO DAGScheduler: ResultStage 39 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 133 ms
+26/12/16 01:00:12 INFO DAGScheduler: Job 29 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Canceling stage 39
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Killing all running tasks in stage 39: Stage finished
+26/12/16 01:00:12 INFO DAGScheduler: Job 29 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 140.135997 ms
+26/12/16 01:00:12 INFO DAGScheduler: Asked to cleanup jobs for query execution 9
+{"columns": ["hour_of_day_utc", "hour_buckets", "avg_volume", "max_volume"], "expected_rows": 24, "name": "analytics.q1_hourly_volume_profile", "passed": true, "path": "/gold/analytics/q1_hourly_volume_profile", "readable": true, "rows": 24}
+26/12/16 01:00:12 INFO InMemoryFileIndex: It took 19 ms to list leaf files for 1 paths.
+26/12/16 01:00:12 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:12 INFO DAGScheduler: Got job 30 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:12 INFO DAGScheduler: Final stage: ResultStage 40 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:12 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:12 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:12 INFO DAGScheduler: Missing parents found for ResultStage 40: List()
+26/12/16 01:00:12 INFO DAGScheduler: Submitting ResultStage 40 (MapPartitionsRDD[91] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:12 INFO MemoryStore: Block broadcast_40 stored as values in memory (estimated size 118.4 KiB, free 116.0 MiB)
+26/12/16 01:00:12 INFO MemoryStore: Block broadcast_40_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.0 MiB)
+26/12/16 01:00:12 INFO SparkContext: Created broadcast 40 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:12 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 40 (MapPartitionsRDD[91] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Adding task set 40.0 with 1 tasks resource profile 0
+26/12/16 01:00:12 INFO TaskSetManager: Starting task 0.0 in stage 40.0 (TID 43) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9916 bytes) 
+26/12/16 01:00:12 INFO TaskSetManager: Finished task 0.0 in stage 40.0 (TID 43) in 77 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Removed TaskSet 40.0 whose tasks have all completed, from pool 
+26/12/16 01:00:12 INFO DAGScheduler: ResultStage 40 (parquet at NativeMethodAccessorImpl.java:0) finished in 165 ms
+26/12/16 01:00:12 INFO DAGScheduler: Job 30 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Canceling stage 40
+26/12/16 01:00:12 INFO TaskSchedulerImpl: Killing all running tasks in stage 40: Stage finished
+26/12/16 01:00:12 INFO DAGScheduler: Job 30 finished: parquet at NativeMethodAccessorImpl.java:0, took 171.766442 ms
+26/12/16 01:00:13 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:13 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:13 INFO MemoryStore: Block broadcast_41 stored as values in memory (estimated size 216.2 KiB, free 116.1 MiB)
+26/12/16 01:00:13 INFO MemoryStore: Block broadcast_41_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 116.1 MiB)
+26/12/16 01:00:13 INFO SparkContext: Created broadcast 41 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:13 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:13 INFO DAGScheduler: Registering RDD 95 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 10
+26/12/16 01:00:13 INFO DAGScheduler: Got map stage job 31 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:13 INFO DAGScheduler: Final stage: ShuffleMapStage 41 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:13 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:13 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:13 INFO DAGScheduler: Missing parents found for ShuffleMapStage 41: List()
+26/12/16 01:00:13 INFO DAGScheduler: Submitting ShuffleMapStage 41 (MapPartitionsRDD[95] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:13 INFO MemoryStore: Block broadcast_42 stored as values in memory (estimated size 20.0 KiB, free 116.0 MiB)
+26/12/16 01:00:13 INFO MemoryStore: Block broadcast_42_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 116.0 MiB)
+26/12/16 01:00:13 INFO SparkContext: Created broadcast 42 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:13 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 41 (MapPartitionsRDD[95] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:13 INFO TaskSchedulerImpl: Adding task set 41.0 with 1 tasks resource profile 0
+26/12/16 01:00:13 INFO TaskSetManager: Starting task 0.0 in stage 41.0 (TID 44) (172.18.0.7,executor 0, partition 0, ANY, 10309 bytes) 
+26/12/16 01:00:13 INFO TaskSetManager: Finished task 0.0 in stage 41.0 (TID 44) in 170 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:13 INFO TaskSchedulerImpl: Removed TaskSet 41.0 whose tasks have all completed, from pool 
+26/12/16 01:00:13 INFO DAGScheduler: ShuffleMapStage 41 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 181 ms
+26/12/16 01:00:13 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:13 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:13 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:13 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:13 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:13 INFO DAGScheduler: Got job 32 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:13 INFO DAGScheduler: Final stage: ResultStage 43 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:13 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 42)
+26/12/16 01:00:13 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:13 INFO DAGScheduler: Missing parents found for ResultStage 43: List()
+26/12/16 01:00:13 INFO DAGScheduler: Submitting ResultStage 43 (MapPartitionsRDD[98] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:13 INFO MemoryStore: Block broadcast_43 stored as values in memory (estimated size 14.1 KiB, free 116.0 MiB)
+26/12/16 01:00:13 INFO MemoryStore: Block broadcast_43_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.0 MiB)
+26/12/16 01:00:13 INFO SparkContext: Created broadcast 43 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:13 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 43 (MapPartitionsRDD[98] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:13 INFO TaskSchedulerImpl: Adding task set 43.0 with 1 tasks resource profile 0
+26/12/16 01:00:13 INFO TaskSetManager: Starting task 0.0 in stage 43.0 (TID 45) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:13 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 10 to 172.18.0.7:56718
+26/12/16 01:00:13 INFO TaskSetManager: Finished task 0.0 in stage 43.0 (TID 45) in 111 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:13 INFO TaskSchedulerImpl: Removed TaskSet 43.0 whose tasks have all completed, from pool 
+26/12/16 01:00:13 INFO DAGScheduler: ResultStage 43 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 190 ms
+26/12/16 01:00:13 INFO DAGScheduler: Job 32 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:13 INFO TaskSchedulerImpl: Canceling stage 43
+26/12/16 01:00:13 INFO TaskSchedulerImpl: Killing all running tasks in stage 43: Stage finished
+26/12/16 01:00:13 INFO DAGScheduler: Job 32 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 195.662075 ms
+26/12/16 01:00:13 INFO DAGScheduler: Asked to cleanup jobs for query execution 10
+{"columns": ["day_class", "observations", "avg_volume"], "expected_rows": 2, "name": "analytics.q2_weekday_weekend", "passed": true, "path": "/gold/analytics/q2_weekday_weekend", "readable": true, "rows": 2}
+26/12/16 01:00:14 INFO InMemoryFileIndex: It took 80 ms to list leaf files for 1 paths.
+26/12/16 01:00:14 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:14 INFO DAGScheduler: Got job 33 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:14 INFO DAGScheduler: Final stage: ResultStage 44 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:14 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:14 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:14 INFO DAGScheduler: Missing parents found for ResultStage 44: List()
+26/12/16 01:00:14 INFO DAGScheduler: Submitting ResultStage 44 (MapPartitionsRDD[100] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:14 INFO MemoryStore: Block broadcast_44 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 01:00:14 INFO MemoryStore: Block broadcast_44_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.1 MiB)
+26/12/16 01:00:14 INFO SparkContext: Created broadcast 44 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:14 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 44 (MapPartitionsRDD[100] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:14 INFO TaskSchedulerImpl: Adding task set 44.0 with 1 tasks resource profile 0
+26/12/16 01:00:14 INFO TaskSetManager: Starting task 0.0 in stage 44.0 (TID 46) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9929 bytes) 
+26/12/16 01:00:14 INFO TaskSetManager: Finished task 0.0 in stage 44.0 (TID 46) in 198 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:14 INFO TaskSchedulerImpl: Removed TaskSet 44.0 whose tasks have all completed, from pool 
+26/12/16 01:00:14 INFO DAGScheduler: ResultStage 44 (parquet at NativeMethodAccessorImpl.java:0) finished in 225 ms
+26/12/16 01:00:14 INFO DAGScheduler: Job 33 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:14 INFO TaskSchedulerImpl: Canceling stage 44
+26/12/16 01:00:14 INFO TaskSchedulerImpl: Killing all running tasks in stage 44: Stage finished
+26/12/16 01:00:14 INFO DAGScheduler: Job 33 finished: parquet at NativeMethodAccessorImpl.java:0, took 303.524927 ms
+26/12/16 01:00:14 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:14 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:14 INFO MemoryStore: Block broadcast_45 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 01:00:14 INFO MemoryStore: Block broadcast_45_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:14 INFO SparkContext: Created broadcast 45 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:14 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:14 INFO DAGScheduler: Registering RDD 104 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 11
+26/12/16 01:00:14 INFO DAGScheduler: Got map stage job 34 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:14 INFO DAGScheduler: Final stage: ShuffleMapStage 45 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:14 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:14 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:14 INFO DAGScheduler: Missing parents found for ShuffleMapStage 45: List()
+26/12/16 01:00:14 INFO DAGScheduler: Submitting ShuffleMapStage 45 (MapPartitionsRDD[104] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:14 INFO MemoryStore: Block broadcast_46 stored as values in memory (estimated size 20.0 KiB, free 115.8 MiB)
+26/12/16 01:00:14 INFO MemoryStore: Block broadcast_46_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 115.8 MiB)
+26/12/16 01:00:14 INFO SparkContext: Created broadcast 46 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:14 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 45 (MapPartitionsRDD[104] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:14 INFO TaskSchedulerImpl: Adding task set 45.0 with 1 tasks resource profile 0
+26/12/16 01:00:14 INFO TaskSetManager: Starting task 0.0 in stage 45.0 (TID 47) (172.18.0.7,executor 0, partition 0, ANY, 10322 bytes) 
+26/12/16 01:00:15 INFO TaskSetManager: Finished task 0.0 in stage 45.0 (TID 47) in 170 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Removed TaskSet 45.0 whose tasks have all completed, from pool 
+26/12/16 01:00:15 INFO DAGScheduler: ShuffleMapStage 45 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 186 ms
+26/12/16 01:00:15 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:15 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:15 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:15 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:15 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:15 INFO DAGScheduler: Got job 35 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:15 INFO DAGScheduler: Final stage: ResultStage 47 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:15 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 46)
+26/12/16 01:00:15 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:15 INFO DAGScheduler: Missing parents found for ResultStage 47: List()
+26/12/16 01:00:15 INFO DAGScheduler: Submitting ResultStage 47 (MapPartitionsRDD[107] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:15 INFO MemoryStore: Block broadcast_47 stored as values in memory (estimated size 14.1 KiB, free 115.8 MiB)
+26/12/16 01:00:15 INFO MemoryStore: Block broadcast_47_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 115.8 MiB)
+26/12/16 01:00:15 INFO SparkContext: Created broadcast 47 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:15 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 47 (MapPartitionsRDD[107] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Adding task set 47.0 with 1 tasks resource profile 0
+26/12/16 01:00:15 INFO TaskSetManager: Starting task 0.0 in stage 47.0 (TID 48) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:15 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 11 to 172.18.0.7:56718
+26/12/16 01:00:15 INFO TaskSetManager: Finished task 0.0 in stage 47.0 (TID 48) in 88 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Removed TaskSet 47.0 whose tasks have all completed, from pool 
+26/12/16 01:00:15 INFO DAGScheduler: ResultStage 47 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 97 ms
+26/12/16 01:00:15 INFO DAGScheduler: Job 35 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Canceling stage 47
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Killing all running tasks in stage 47: Stage finished
+26/12/16 01:00:15 INFO DAGScheduler: Job 35 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 164.182631 ms
+26/12/16 01:00:15 INFO DAGScheduler: Asked to cleanup jobs for query execution 11
+{"columns": ["month_start", "observations", "avg_volume", "total_volume"], "expected_rows": 64, "name": "analytics.q3_monthly_traffic_distribution", "passed": true, "path": "/gold/analytics/q3_monthly_traffic_distribution", "readable": true, "rows": 64}
+26/12/16 01:00:15 INFO InMemoryFileIndex: It took 24 ms to list leaf files for 1 paths.
+26/12/16 01:00:15 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:15 INFO DAGScheduler: Got job 36 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:15 INFO DAGScheduler: Final stage: ResultStage 48 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:15 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:15 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:15 INFO DAGScheduler: Missing parents found for ResultStage 48: List()
+26/12/16 01:00:15 INFO DAGScheduler: Submitting ResultStage 48 (MapPartitionsRDD[109] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:15 INFO MemoryStore: Block broadcast_48 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 01:00:15 INFO MemoryStore: Block broadcast_48_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.1 MiB)
+26/12/16 01:00:15 INFO SparkContext: Created broadcast 48 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:15 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 48 (MapPartitionsRDD[109] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Adding task set 48.0 with 1 tasks resource profile 0
+26/12/16 01:00:15 INFO TaskSetManager: Starting task 0.0 in stage 48.0 (TID 49) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9916 bytes) 
+26/12/16 01:00:15 INFO TaskSetManager: Finished task 0.0 in stage 48.0 (TID 49) in 95 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Removed TaskSet 48.0 whose tasks have all completed, from pool 
+26/12/16 01:00:15 INFO DAGScheduler: ResultStage 48 (parquet at NativeMethodAccessorImpl.java:0) finished in 177 ms
+26/12/16 01:00:15 INFO DAGScheduler: Job 36 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Canceling stage 48
+26/12/16 01:00:15 INFO TaskSchedulerImpl: Killing all running tasks in stage 48: Stage finished
+26/12/16 01:00:15 INFO DAGScheduler: Job 36 finished: parquet at NativeMethodAccessorImpl.java:0, took 182.740657 ms
+26/12/16 01:00:15 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:15 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:16 INFO MemoryStore: Block broadcast_49 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 01:00:16 INFO MemoryStore: Block broadcast_49_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:16 INFO SparkContext: Created broadcast 49 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:16 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:16 INFO DAGScheduler: Registering RDD 113 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 12
+26/12/16 01:00:16 INFO DAGScheduler: Got map stage job 37 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:16 INFO DAGScheduler: Final stage: ShuffleMapStage 49 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:16 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:16 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:16 INFO DAGScheduler: Missing parents found for ShuffleMapStage 49: List()
+26/12/16 01:00:16 INFO DAGScheduler: Submitting ShuffleMapStage 49 (MapPartitionsRDD[113] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:16 INFO MemoryStore: Block broadcast_50 stored as values in memory (estimated size 20.0 KiB, free 115.8 MiB)
+26/12/16 01:00:16 INFO MemoryStore: Block broadcast_50_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 115.8 MiB)
+26/12/16 01:00:16 INFO SparkContext: Created broadcast 50 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:16 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 49 (MapPartitionsRDD[113] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:16 INFO TaskSchedulerImpl: Adding task set 49.0 with 1 tasks resource profile 0
+26/12/16 01:00:16 INFO TaskSetManager: Starting task 0.0 in stage 49.0 (TID 50) (172.18.0.7,executor 0, partition 0, ANY, 10309 bytes) 
+26/12/16 01:00:16 INFO TaskSetManager: Finished task 0.0 in stage 49.0 (TID 50) in 159 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:16 INFO TaskSchedulerImpl: Removed TaskSet 49.0 whose tasks have all completed, from pool 
+26/12/16 01:00:16 INFO DAGScheduler: ShuffleMapStage 49 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 244 ms
+26/12/16 01:00:16 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:16 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:16 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:16 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:16 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:16 INFO DAGScheduler: Got job 38 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:16 INFO DAGScheduler: Final stage: ResultStage 51 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:16 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 50)
+26/12/16 01:00:16 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:16 INFO DAGScheduler: Missing parents found for ResultStage 51: List()
+26/12/16 01:00:16 INFO DAGScheduler: Submitting ResultStage 51 (MapPartitionsRDD[116] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:16 INFO MemoryStore: Block broadcast_51 stored as values in memory (estimated size 14.1 KiB, free 116.0 MiB)
+26/12/16 01:00:16 INFO MemoryStore: Block broadcast_51_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.0 MiB)
+26/12/16 01:00:16 INFO SparkContext: Created broadcast 51 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:16 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 51 (MapPartitionsRDD[116] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:16 INFO TaskSchedulerImpl: Adding task set 51.0 with 1 tasks resource profile 0
+26/12/16 01:00:16 INFO TaskSetManager: Starting task 0.0 in stage 51.0 (TID 51) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:16 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 12 to 172.18.0.7:56718
+26/12/16 01:00:16 INFO TaskSetManager: Finished task 0.0 in stage 51.0 (TID 51) in 125 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:16 INFO TaskSchedulerImpl: Removed TaskSet 51.0 whose tasks have all completed, from pool 
+26/12/16 01:00:16 INFO DAGScheduler: ResultStage 51 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 206 ms
+26/12/16 01:00:16 INFO DAGScheduler: Job 38 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:16 INFO TaskSchedulerImpl: Canceling stage 51
+26/12/16 01:00:16 INFO TaskSchedulerImpl: Killing all running tasks in stage 51: Stage finished
+26/12/16 01:00:16 INFO DAGScheduler: Job 38 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 214.053801 ms
+26/12/16 01:00:16 INFO DAGScheduler: Asked to cleanup jobs for query execution 12
+{"columns": ["pickup_date", "trips", "avg_distance_miles", "total_amount_usd"], "expected_rows": 31, "name": "analytics.q4_tlc_daily_trips", "passed": true, "path": "/gold/analytics/q4_tlc_daily_trips", "readable": true, "rows": 31}
+26/12/16 01:00:16 INFO InMemoryFileIndex: It took 6 ms to list leaf files for 1 paths.
+26/12/16 01:00:17 INFO SparkContext: Starting job: parquet at NativeMethodAccessorImpl.java:0
+26/12/16 01:00:17 INFO DAGScheduler: Got job 39 (parquet at NativeMethodAccessorImpl.java:0) with 1 output partitions
+26/12/16 01:00:17 INFO DAGScheduler: Final stage: ResultStage 52 (parquet at NativeMethodAccessorImpl.java:0)
+26/12/16 01:00:17 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:17 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:17 INFO DAGScheduler: Missing parents found for ResultStage 52: List()
+26/12/16 01:00:17 INFO DAGScheduler: Submitting ResultStage 52 (MapPartitionsRDD[118] at parquet at NativeMethodAccessorImpl.java:0), which has no missing parents
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_52 stored as values in memory (estimated size 118.4 KiB, free 116.1 MiB)
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_52_piece0 stored as bytes in memory (estimated size 42.8 KiB, free 116.0 MiB)
+26/12/16 01:00:17 INFO SparkContext: Created broadcast 52 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:17 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 52 (MapPartitionsRDD[118] at parquet at NativeMethodAccessorImpl.java:0) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Adding task set 52.0 with 1 tasks resource profile 0
+26/12/16 01:00:17 INFO TaskSetManager: Starting task 0.0 in stage 52.0 (TID 52) (172.18.0.7,executor 0, partition 0, PROCESS_LOCAL, 9920 bytes) 
+26/12/16 01:00:17 INFO TaskSetManager: Finished task 0.0 in stage 52.0 (TID 52) in 75 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Removed TaskSet 52.0 whose tasks have all completed, from pool 
+26/12/16 01:00:17 INFO DAGScheduler: ResultStage 52 (parquet at NativeMethodAccessorImpl.java:0) finished in 183 ms
+26/12/16 01:00:17 INFO DAGScheduler: Job 39 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Canceling stage 52
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Killing all running tasks in stage 52: Stage finished
+26/12/16 01:00:17 INFO DAGScheduler: Job 39 finished: parquet at NativeMethodAccessorImpl.java:0, took 188.992166 ms
+26/12/16 01:00:17 INFO FileSourceStrategy: Pushed Filters: 
+26/12/16 01:00:17 INFO FileSourceStrategy: Post-Scan Filters: Set()
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_53 stored as values in memory (estimated size 216.2 KiB, free 115.8 MiB)
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_53_piece0 stored as bytes in memory (estimated size 40.5 KiB, free 115.8 MiB)
+26/12/16 01:00:17 INFO SparkContext: Created broadcast 53 from $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:17 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/16 01:00:17 INFO DAGScheduler: Registering RDD 122 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) as input to shuffle 13
+26/12/16 01:00:17 INFO DAGScheduler: Got map stage job 40 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:17 INFO DAGScheduler: Final stage: ShuffleMapStage 53 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:17 INFO DAGScheduler: Parents of final stage: List()
+26/12/16 01:00:17 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:17 INFO DAGScheduler: Missing parents found for ShuffleMapStage 53: List()
+26/12/16 01:00:17 INFO DAGScheduler: Submitting ShuffleMapStage 53 (MapPartitionsRDD[122] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_54 stored as values in memory (estimated size 20.0 KiB, free 115.8 MiB)
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_54_piece0 stored as bytes in memory (estimated size 9.1 KiB, free 115.8 MiB)
+26/12/16 01:00:17 INFO SparkContext: Created broadcast 54 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:17 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 53 (MapPartitionsRDD[122] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Adding task set 53.0 with 1 tasks resource profile 0
+26/12/16 01:00:17 INFO TaskSetManager: Starting task 0.0 in stage 53.0 (TID 53) (172.18.0.7,executor 0, partition 0, ANY, 10313 bytes) 
+26/12/16 01:00:17 INFO TaskSetManager: Finished task 0.0 in stage 53.0 (TID 53) in 142 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Removed TaskSet 53.0 whose tasks have all completed, from pool 
+26/12/16 01:00:17 INFO DAGScheduler: ShuffleMapStage 53 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 231 ms
+26/12/16 01:00:17 INFO DAGScheduler: looking for newly runnable stages
+26/12/16 01:00:17 INFO DAGScheduler: running: HashSet()
+26/12/16 01:00:17 INFO DAGScheduler: waiting: HashSet()
+26/12/16 01:00:17 INFO DAGScheduler: failed: HashSet()
+26/12/16 01:00:17 INFO SparkContext: Starting job: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768
+26/12/16 01:00:17 INFO DAGScheduler: Got job 41 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) with 1 output partitions
+26/12/16 01:00:17 INFO DAGScheduler: Final stage: ResultStage 55 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768)
+26/12/16 01:00:17 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 54)
+26/12/16 01:00:17 INFO DAGScheduler: Missing parents: List()
+26/12/16 01:00:17 INFO DAGScheduler: Missing parents found for ResultStage 55: List()
+26/12/16 01:00:17 INFO DAGScheduler: Submitting ResultStage 55 (MapPartitionsRDD[125] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768), which has no missing parents
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_55 stored as values in memory (estimated size 14.1 KiB, free 116.2 MiB)
+26/12/16 01:00:17 INFO MemoryStore: Block broadcast_55_piece0 stored as bytes in memory (estimated size 6.8 KiB, free 116.2 MiB)
+26/12/16 01:00:17 INFO SparkContext: Created broadcast 55 from broadcast at DAGScheduler.scala:2796
+26/12/16 01:00:17 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 55 (MapPartitionsRDD[125] at $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) (first 15 tasks are for partitions Vector(0))
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Adding task set 55.0 with 1 tasks resource profile 0
+26/12/16 01:00:17 INFO TaskSetManager: Starting task 0.0 in stage 55.0 (TID 54) (172.18.0.7,executor 0, partition 0, NODE_LOCAL, 9635 bytes) 
+26/12/16 01:00:17 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 13 to 172.18.0.7:56718
+26/12/16 01:00:17 INFO TaskSetManager: Finished task 0.0 in stage 55.0 (TID 54) in 38 ms on 172.18.0.7 (executor 0) (1/1)
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Removed TaskSet 55.0 whose tasks have all completed, from pool 
+26/12/16 01:00:17 INFO DAGScheduler: ResultStage 55 ($anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768) finished in 98 ms
+26/12/16 01:00:17 INFO DAGScheduler: Job 41 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Canceling stage 55
+26/12/16 01:00:17 INFO TaskSchedulerImpl: Killing all running tasks in stage 55: Stage finished
+26/12/16 01:00:17 INFO DAGScheduler: Job 41 finished: $anonfun$withThreadLocalCaptured$1 at CompletableFuture.java:1768, took 105.576949 ms
+26/12/16 01:00:17 INFO DAGScheduler: Asked to cleanup jobs for query execution 13
+{"columns": ["day_class", "trips", "avg_distance_miles"], "expected_rows": 2, "name": "analytics.q5_tlc_weekday_weekend", "passed": true, "path": "/gold/analytics/q5_tlc_weekday_weekend", "readable": true, "rows": 2}
+26/12/16 01:00:18 INFO SparkContext: SparkContext is stopping with exitCode 0 from stop at NativeMethodAccessorImpl.java:0.
+26/12/16 01:00:18 INFO SparkUI: Stopped Spark web UI at http://spark-master:4040
+26/12/16 01:00:18 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/12/16 01:00:18 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/12/16 01:00:18 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/16 01:00:18 INFO StreamingShuffleOutputTrackerMasterEndpoint: StreamingShuffleOutputTrackerMasterEndpoint stopped!
+26/12/16 01:00:18 INFO MemoryStore: MemoryStore cleared
+26/12/16 01:00:18 INFO BlockManager: BlockManager stopped
+26/12/16 01:00:18 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/16 01:00:18 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/16 01:00:18 INFO SparkContext: Successfully stopped SparkContext (Uptime: 105791 ms)

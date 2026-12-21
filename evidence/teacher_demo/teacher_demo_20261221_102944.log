@@ -1,0 +1,12 @@
+﻿[2026-12-21 10:29:44] [INFO] Launcher started (action=app, forceHeavy=False).
+[2026-12-21 10:29:44] [INFO] Project root: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015
+[2026-12-21 10:29:46] [INFO] Host RAM: 7.92 GiB total, 0.91 GiB available; disk C free: 20.2 GiB.
+[2026-12-21 10:29:48] [OK] Docker engine already ready (server 29.9.3).
+[2026-12-21 10:30:07] [OK] HDFS is already healthy (3/3 DataNodes, safemode OFF).
+[2026-12-21 10:30:08] [INFO] Starting REST API via scripts\104_start_api.ps1.
+[2026-12-21 10:30:30] [OK] REST API healthy on http://127.0.0.1:8000.
+[2026-12-21 10:30:30] [INFO] Starting Streamlit dashboard via scripts\90_run_dashboard.ps1.
+[2026-12-21 10:30:37] [OK] Streamlit dashboard healthy on http://127.0.0.1:8501.
+[2026-12-21 10:30:37] [INFO] Running one bounded semantic discovery search (top_k=3).
+[2026-12-21 10:30:38] [OK] Discovery search returned 3 result(s) using BAAI/bge-small-en-v1.5.
+[2026-12-21 10:30:38] [INFO] Launcher finished action 'app'.

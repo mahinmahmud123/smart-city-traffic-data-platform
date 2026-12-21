@@ -1,0 +1,18 @@
+sctp-student-flink-jobmanager-1 | Exited (137) 10 hours ago
+sctp-student-flink-taskmanager-1 | Exited (137) 10 hours ago
+sctp-student-kafka-1 | Exited (137) 10 hours ago
+sctp-student-spark-worker1-1 | Exited (143) 12 hours ago
+sctp-student-spark-master-1 | Exited (143) 12 hours ago
+sctp-student-namenode-1 | Exited (143) 1 second ago
+sctp-student-datanode1-1 | Exited (137) 5 seconds ago
+sctp-student-datanode2-1 | Exited (137) 5 seconds ago
+sctp-student-datanode3-1 | Exited (137) 5 seconds ago
+
+Volumes:
+sctp-student_flink_checkpoints
+sctp-student_flink_savepoints
+sctp-student_hdfs_datanode1
+sctp-student_hdfs_datanode2
+sctp-student_hdfs_datanode3
+sctp-student_hdfs_namenode
+sctp-student_kafka_data

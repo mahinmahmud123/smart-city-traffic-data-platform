@@ -1,0 +1,108 @@
+{
+  "measured_at_utc": "2026-12-18T01:23:23Z",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "host_memory": {
+    "total_mib": 8109.1,
+    "available_mib": 1822.2
+  },
+  "disk_free_gib": 21.77,
+  "graph": {
+    "node_count": 262,
+    "edge_count": 26029,
+    "represented_trips": 2773811,
+    "input_rows_scanned": 2926120,
+    "excluded_self_loop_rows": 152309,
+    "community_count": 4,
+    "modularity": 0.20820184584066725,
+    "all_checks_passed": true,
+    "output_bytes": 7138528
+  },
+  "discovery": {
+    "document_count": 58,
+    "chunk_count": 658,
+    "points_count": 658,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "embedding_model_dimension": 384,
+    "embedding_cache": {
+      "embedded_chunks": 4,
+      "path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/extensions/discovery/embedding_cache.json",
+      "reused_chunks": 654
+    },
+    "qdrant_db_bytes": 4014683,
+    "embedding_cache_bytes": 7122720,
+    "model_bytes": 66465124,
+    "evaluation": {
+      "query_count": 36,
+      "semantic": {
+        "latency_ms_mean": 33.972,
+        "latency_ms_median": 23.513,
+        "latency_ms_p95": 28.841,
+        "mrr_at_5": 0.6528,
+        "queries_with_any_hit_at_5": 32,
+        "recall_at_5": 0.5602,
+        "retrieval_success_at_5": 0.8889
+      },
+      "keyword_baseline": {
+        "latency_ms_mean": 2.252,
+        "latency_ms_median": 2.074,
+        "method": "BM25 over the same indexed chunks (k1=1.5, b=0.75), distinct source documents",
+        "mrr_at_5": 0.5667,
+        "queries_with_any_hit_at_5": 32,
+        "recall_at_5": 0.5972,
+        "retrieval_success_at_5": 0.8889
+      },
+      "metadata_filter_check": {
+        "all_results_match_filter": true,
+        "filter": {
+          "document_category": "product_contract"
+        },
+        "result_count": 5
+      }
+    }
+  },
+  "x04_captures": [
+    {
+      "file": "page_mobility_graph_analytics.png",
+      "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+      "wait_text": "Highest-volume origins and destinations",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 321039,
+      "sha256": "d95705b2dab18564a9bdf7b648f54a9d49ab1d9887c1514464693a4502e36d0f",
+      "captured_at_utc": "2026-12-18T01:17:55Z"
+    },
+    {
+      "file": "page_semantic_discovery.png",
+      "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+      "wait_text": "Recorded retrieval evaluation",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 276041,
+      "sha256": "420f859f842d9232cf1b05b179ffa82e1f4e6d2a28fe76e5b73cc723a7733622",
+      "captured_at_utc": "2026-12-18T01:17:53Z"
+    },
+    {
+      "file": "page_api_explorer.png",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "Live responses from the local service",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 264991,
+      "sha256": "b6d5908a7a1832d4c4645527cfbbbe5101d94c6f8ed5c7913862c04a550910f5",
+      "captured_at_utc": "2026-12-18T01:17:54Z"
+    },
+    {
+      "file": "page_api_explorer_offline.png",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "REST API offline",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 318559,
+      "sha256": "7a85d6800aadf5300392ea40d73ff930da874a38ff6311d5df48eea46a1115b3",
+      "captured_at_utc": "2026-12-18T01:18:27Z"
+    }
+  ],
+  "extension_output_bytes": 7224189,
+  "extension_evidence_bytes": 2076984
+}

@@ -1,0 +1,11 @@
+
+==> Running dashboard data preflight (artifacts and contracts)
+Dashboard data preflight passed: all required sources are present.
+
+==> Starting SCTP dashboard at http://127.0.0.1:8501
+    Read-only local dashboard. Press Ctrl+C to stop. No cluster service is started.
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+

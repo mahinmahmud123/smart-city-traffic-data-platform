@@ -1,0 +1,64 @@
+AC08 deployment shutdown cycle 2
+Recorded: 2026-12-17T04:39:45.8399653Z
+Command: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1
+Exit code: 0
+
+
+==> Stopping all SCTP containers (volumes preserved)
+powershell.exe :  Container sctp-student-datanode1-1 Stopping 
+At line:6 char:11
++ $stopOut=(& powershell -NoProfile -ExecutionPolicy Bypass -File scrip ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container sctp...de1-1 Stopping :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container sctp-student-datanode3-1 Stopping 
+ Container sctp-student-spark-worker1-1 Stopping 
+ Container sctp-student-datanode2-1 Stopping 
+ Container sctp-student-flink-taskmanager-1 Stopping 
+ Container sctp-student-spark-worker1-1 Stopped 
+ Container sctp-student-flink-taskmanager-1 Stopped 
+ Container sctp-student-flink-jobmanager-1 Stopping 
+ Container sctp-student-spark-master-1 Stopping 
+ Container sctp-student-spark-master-1 Stopped 
+ Container sctp-student-flink-jobmanager-1 Stopped 
+ Container sctp-student-kafka-1 Stopping 
+ Container sctp-student-kafka-1 Stopped 
+ Container sctp-student-datanode2-1 Stopped 
+ Container sctp-student-datanode1-1 Stopped 
+ Container sctp-student-datanode3-1 Stopped 
+ Container sctp-student-namenode-1 Stopping 
+ Container sctp-student-namenode-1 Stopped 
+
+==> Remaining project containers
+sctp-student-flink-jobmanager-1  Exited (137) 26 hours ago
+sctp-student-flink-taskmanager-1  Exited (137) 26 hours ago
+sctp-student-kafka-1  Exited (137) 26 hours ago
+sctp-student-spark-worker1-1  Exited (143) 28 hours ago
+sctp-student-spark-master-1  Exited (143) 28 hours ago
+sctp-student-namenode-1  Exited (143) Less than a second ago
+sctp-student-datanode1-1  Exited (143) 5 seconds ago
+sctp-student-datanode2-1  Exited (143) 5 seconds ago
+sctp-student-datanode3-1  Exited (137) 4 seconds ago
+    Named volumes hdfs_*, kafka_data, flink_* were NOT removed.
+    Restart storage with scripts/20_start_storage.ps1
+
+Containers after shutdown:
+sctp-student-flink-jobmanager-1 | Exited (137) 26 hours ago
+sctp-student-flink-taskmanager-1 | Exited (137) 26 hours ago
+sctp-student-kafka-1 | Exited (137) 26 hours ago
+sctp-student-spark-worker1-1 | Exited (143) 28 hours ago
+sctp-student-spark-master-1 | Exited (143) 28 hours ago
+sctp-student-namenode-1 | Exited (143) 1 second ago
+sctp-student-datanode1-1 | Exited (143) 5 seconds ago
+sctp-student-datanode2-1 | Exited (143) 5 seconds ago
+sctp-student-datanode3-1 | Exited (137) 4 seconds ago
+
+Volumes after shutdown:
+sctp-student_flink_checkpoints
+sctp-student_flink_savepoints
+sctp-student_hdfs_datanode1
+sctp-student_hdfs_datanode2
+sctp-student_hdfs_datanode3
+sctp-student_hdfs_namenode
+sctp-student_kafka_data

@@ -1,0 +1,7 @@
+sctp-student_flink_checkpoints
+sctp-student_flink_savepoints
+sctp-student_hdfs_datanode1
+sctp-student_hdfs_datanode2
+sctp-student_hdfs_datanode3
+sctp-student_hdfs_namenode
+sctp-student_kafka_data

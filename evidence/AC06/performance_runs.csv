@@ -1,0 +1,17 @@
+run_id,experiment,strategy,repetition,phase,dataset_rows,input_bytes,input_files,output_rows,elapsed_seconds,cache_state,notes,plan_path
+bench-20261216T003223Z,A_csv_vs_parquet,csv,0,warmup,238959,20465042,5,242,7.672,uncached,warm-up; excluded from statistics,plans/A_csv_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,csv,1,measured,238959,20465042,5,242,0.479,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/A_csv_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,csv,2,measured,238959,20465042,5,242,0.311,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/A_csv_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,csv,3,measured,238959,20465042,5,242,0.488,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/A_csv_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,parquet,0,warmup,238959,5158966,5,242,2.894,uncached,warm-up; excluded from statistics,plans/A_parquet_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,parquet,1,measured,238959,5158966,5,242,0.375,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/A_parquet_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,parquet,2,measured,238959,5158966,5,242,0.205,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/A_parquet_full_aggregation.txt
+bench-20261216T003223Z,A_csv_vs_parquet,parquet,3,measured,238959,5158966,5,242,0.199,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/A_parquet_full_aggregation.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,unpartitioned_parquet,0,warmup,238959,5158966,5,222,3.486,uncached,warm-up; excluded from statistics,plans/B_unpartitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,unpartitioned_parquet,1,measured,238959,5158966,5,222,0.206,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/B_unpartitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,unpartitioned_parquet,2,measured,238959,5158966,5,222,0.302,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/B_unpartitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,unpartitioned_parquet,3,measured,238959,5158966,5,222,0.201,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/B_unpartitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,partitioned_parquet,0,warmup,238959,5172922,13,222,1.926,uncached,warm-up; excluded from statistics,plans/B_partitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,partitioned_parquet,1,measured,238959,5172922,13,222,0.229,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/B_partitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,partitioned_parquet,2,measured,238959,5172922,13,222,0.203,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/B_partitioned_date_filter.txt
+bench-20261216T003223Z,B_partitioned_vs_unpartitioned,partitioned_parquet,3,measured,238959,5172922,13,222,0.198,uncached,cold DataFrame cache; OS/HDFS page cache not explicitly cleared,plans/B_partitioned_date_filter.txt

@@ -1,0 +1,20 @@
+{
+  "started_at_utc": "2026-12-16T02:47:39.1072752Z",
+  "finished_at_utc": "2026-12-16T02:53:30.3061110Z",
+  "job_id_before_savepoint": "c892b1dd9b95a1b22c1eebc4b0ba14ed",
+  "job_id_after_resume": "049035e1da3623744202a5f80b108105",
+  "completed_checkpoints_before_savepoint": 28,
+  "savepoint_path": "file:/opt/flink/savepoints/savepoint-c892b1-9092837b660a",
+  "checkpoint_volume": "sctp-student_flink_checkpoints",
+  "kafka_outage_producer_exit_code": 1,
+  "backfill_events": 1000,
+  "backfill_source_offsets": [
+    12000,
+    13000
+  ],
+  "pre_resume_metrics_end_offset": 12000,
+  "pre_resume_duplicate_end_offset": 1,
+  "duplicate_resend_source_offset": 0,
+  "recovery_verification_passed": true,
+  "evidence_dir": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery"
+}

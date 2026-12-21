@@ -1,0 +1,492 @@
+{
+  "checkpointing_and_recovery": {
+    "checkpoint_status": {
+      "counts": {
+        "completed": 28,
+        "failed": 2,
+        "in_progress": 0,
+        "restored": 0,
+        "total": 30
+      },
+      "latest_completed": {
+        "alignment_buffered": 0,
+        "checkpoint_type": "CHECKPOINT",
+        "checkpointed_size": 528422,
+        "className": "completed",
+        "discarded": false,
+        "end_to_end_duration": 113,
+        "external_path": "file:/opt/flink/checkpoints/c892b1dd9b95a1b22c1eebc4b0ba14ed/chk-28",
+        "id": 28,
+        "is_savepoint": false,
+        "latest_ack_timestamp": 1797389263358,
+        "num_acknowledged_subtasks": 3,
+        "num_subtasks": 3,
+        "persisted_data": 0,
+        "processed_data": 0,
+        "savepointFormat": null,
+        "state_size": 528422,
+        "status": "COMPLETED",
+        "tasks": {},
+        "trigger_timestamp": 1797389263245
+      }
+    },
+    "context": {
+      "backfill_events": 1000,
+      "backfill_source_offsets": [
+        12000,
+        13000
+      ],
+      "checkpoint_volume": "sctp-student_flink_checkpoints",
+      "completed_checkpoints_before_savepoint": 28,
+      "duplicate_resend_source_offset": 0,
+      "evidence_dir": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery",
+      "finished_at_utc": "2026-12-16T02:53:30.3061110Z",
+      "job_id_after_resume": "049035e1da3623744202a5f80b108105",
+      "job_id_before_savepoint": "c892b1dd9b95a1b22c1eebc4b0ba14ed",
+      "kafka_outage_producer_exit_code": 1,
+      "pre_resume_duplicate_end_offset": 1,
+      "pre_resume_metrics_end_offset": 12000,
+      "recovery_verification_passed": true,
+      "savepoint_path": "file:/opt/flink/savepoints/savepoint-c892b1-9092837b660a",
+      "started_at_utc": "2026-12-16T02:47:39.1072752Z"
+    },
+    "notes": "Recovery was proven with savepoint -> cancel -> Kafka outage -> restart -> backfill while Flink was down -> resume from savepoint -> post-recovery window output read-back -> re-sent event id routed to duplicate topic. The result relies on Flink state/offset restore, not a container restart.",
+    "verification": {
+      "backfill_event_time_range": [
+        "2014-04-22T05:00:00Z",
+        "2014-06-08T04:00:00Z"
+      ],
+      "backfill_window_lower_bound_utc": "2014-04-22T05:00:00Z",
+      "bootstrap": "localhost:29092",
+      "checkpoint_note": "State/offset restore is proven by the savepoint resume and post-resume backlog output.",
+      "current_offsets": {
+        "traffic.events.duplicate": {
+          "partitions": {
+            "0": 2,
+            "1": 0,
+            "2": 0
+          },
+          "total_end_offset": 2
+        },
+        "traffic.window.metrics": {
+          "partitions": {
+            "0": 4355,
+            "1": 4441,
+            "2": 4204
+          },
+          "total_end_offset": 13000
+        }
+      },
+      "duplicate_routing_confirmed": true,
+      "generated_at_utc": "2026-12-16T02:52:54.816921Z",
+      "metrics_growth_confirmed": true,
+      "new_distinct_window_rows_after_resume": 1000,
+      "new_duplicate_messages_after_resume": 1,
+      "new_metrics_messages_after_resume": 1000,
+      "new_window_rows_sample": [
+        {
+          "delivery_guarantee": "at_least_once_kafka_sink",
+          "engine_status": "live_flink",
+          "event_count": 1,
+          "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+          "late_event_count": null,
+          "product_version": "1.0.0",
+          "road_id": "I94-WB",
+          "source_label": "historical_source_replay",
+          "traffic_count_total": 1042,
+          "watermark_ms": 1400939939999,
+          "window_end_utc": "2014-04-22T05:05:00Z",
+          "window_start_utc": "2014-04-22T05:00:00Z"
+        },
+        {
+          "delivery_guarantee": "at_least_once_kafka_sink",
+          "engine_status": "live_flink",
+          "event_count": 1,
+          "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+          "late_event_count": null,
+          "product_version": "1.0.0",
+          "road_id": "I94-WB",
+          "source_label": "historical_source_replay",
+          "traffic_count_total": 634,
+          "watermark_ms": 1400939939999,
+          "window_end_utc": "2014-04-22T06:05:00Z",
+          "window_start_utc": "2014-04-22T06:00:00Z"
+        },
+        {
+          "delivery_guarantee": "at_least_once_kafka_sink",
+          "engine_status": "live_flink",
+          "event_count": 1,
+          "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+          "late_event_count": null,
+          "product_version": "1.0.0",
+          "road_id": "I94-WB",
+          "source_label": "historical_source_replay",
+          "traffic_count_total": 323,
+          "watermark_ms": 1400939939999,
+          "window_end_utc": "2014-04-22T07:05:00Z",
+          "window_start_utc": "2014-04-22T07:00:00Z"
+        },
+        {
+          "delivery_guarantee": "at_least_once_kafka_sink",
+          "engine_status": "live_flink",
+          "event_count": 1,
+          "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+          "late_event_count": null,
+          "product_version": "1.0.0",
+          "road_id": "I94-WB",
+          "source_label": "historical_source_replay",
+          "traffic_count_total": 232,
+          "watermark_ms": 1400939939999,
+          "window_end_utc": "2014-04-22T08:05:00Z",
+          "window_start_utc": "2014-04-22T08:00:00Z"
+        },
+        {
+          "delivery_guarantee": "at_least_once_kafka_sink",
+          "engine_status": "live_flink",
+          "event_count": 1,
+          "late_data_policy": "60s bounded out-of-orderness; 120s allowed lateness; expired events are emitted to traffic.events.late and not counted back into this row",
+          "late_event_count": null,
+          "product_version": "1.0.0",
+          "road_id": "I94-WB",
+          "source_label": "historical_source_replay",
+          "traffic_count_total": 346,
+          "watermark_ms": 1400939939999,
+          "window_end_utc": "2014-04-22T09:05:00Z",
+          "window_start_utc": "2014-04-22T09:00:00Z"
+        }
+      ],
+      "new_window_rows_within_backfill_range": 999,
+      "passed": true,
+      "pre_resume_offsets": {
+        "traffic.events.duplicate": {
+          "partitions": {
+            "0": 1,
+            "1": 0,
+            "2": 0
+          },
+          "total_end_offset": 1
+        },
+        "traffic.window.metrics": {
+          "partitions": {
+            "0": 4074,
+            "1": 4051,
+            "2": 3875
+          },
+          "total_end_offset": 12000
+        }
+      },
+      "resent_event_id": "uci-silver-9ee20f860de19278da84",
+      "resent_event_routed_to_duplicate_topic_count": 1
+    }
+  },
+  "evidence_files": {
+    "backfill_summary": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery\\backfill_summary.json",
+    "checkpoint_status": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery\\checkpoint_status.json",
+    "duplicate_resend_summary": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery\\duplicate_resend_summary.json",
+    "recovery_context": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery\\recovery_context.json",
+    "recovery_directory": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery",
+    "recovery_verification": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\recovery\\recovery_verification.json",
+    "replay_summary": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\evidence\\AC04\\replay_summary.json",
+    "streaming_evidence": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\streaming_evidence.json"
+  },
+  "failed_checks": [],
+  "flink": {
+    "allowed_lateness": "120s; expired events routed to traffic.events.late via side output",
+    "checkpoint_interval": "10s",
+    "checkpoint_storage": "file:///opt/flink/checkpoints on persistent named volume sctp-student_flink_checkpoints (3 retained)",
+    "checkpoint_timeout": "300s; min-pause 5s; 3 tolerable failed checkpoints",
+    "dedupe_state": "keyed ValueState<Boolean> per event_id, checkpointed; duplicate route preserved",
+    "engine": "Apache Flink 1.20.5 (PyFlink) with Kafka connector 3.4.0-1.20",
+    "event_time": "event_time field (ISO-8601 UTC offset), preserved from Silver event_time_utc",
+    "exactly_once_claim": false,
+    "externalized_checkpoint_retention": "RETAIN_ON_CANCELLATION",
+    "kafka_source_offsets": "earliest; offsets committed on checkpoint",
+    "parallelism": 1,
+    "restart_strategy": "explicit fixed-delay: 3 attempts, 10s delay (controlled savepoint restore is separate)",
+    "sink_semantics": "AT_LEAST_ONCE Kafka sink",
+    "state_backend": "hashmap (HashMapStateBackend) with filesystem checkpoint storage",
+    "task_slots": 1,
+    "watermark": "bounded out-of-orderness 60s with 5s source idleness",
+    "window": "5-minute tumbling event-time window keyed by road_id"
+  },
+  "generated_at_utc": "2026-12-16T02:58:52.380890Z",
+  "outcome_accounting": {
+    "accepted_buffered_in_open_windows_at_end": 1,
+    "accepted_contributing_to_emitted_windows": 13000,
+    "accepted_valid_unique": 13002,
+    "duplicate_event_ids": [
+      "uci-silver-9ee20f860de19278da84",
+      "uci-silver-e5e80bea9f9703bb093f"
+    ],
+    "duplicate_rejected": 2,
+    "genuine_source_events_contributing": 12999,
+    "injected_valid_contributing": 1,
+    "invalid_breakdown": {
+      "invalid_numeric_negative": 1,
+      "invalid_numeric_type": 1,
+      "invalid_timestamp": 1,
+      "malformed_json": 1,
+      "missing_required_field_traffic_count": 1
+    },
+    "invalid_rejected": 5,
+    "late_event_ids": [
+      "injected-late-event-000001"
+    ],
+    "late_expired": 1,
+    "open_window_note": "A finite historical replay ends before a later event can advance the watermark past the final five-minute window. That tail is retained in Flink window state (checkpointed), not silently dropped; the count is reported explicitly and included in the balance.",
+    "reconciliation": {
+      "balanced": true,
+      "equation": "produced_acked = invalid + duplicate + late + contributing_windows + accepted_buffered_open_window",
+      "lhs": 13009,
+      "rhs": 13009
+    },
+    "total_produced_acked": 13009
+  },
+  "outputs": {
+    "hdfs_staging": {
+      "hdfs_path": "/gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet",
+      "local_staging_path": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\gold_staging\\traffic_window_metrics_v1.parquet",
+      "readback_local_path": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\hdfs_readback\\traffic_window_metrics_v1.parquet",
+      "readback_matches": true,
+      "readback_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "readback_size_bytes": 208211,
+      "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "size_bytes": 208211,
+      "uploaded": true
+    },
+    "local_parquet": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\traffic_window_metrics_v1.parquet",
+    "local_parquet_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "local_sample": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\traffic_window_metrics_v1_sample.csv",
+    "local_staging_parquet": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\gold_staging\\traffic_window_metrics_v1.parquet",
+    "not_published_as_t07_product": true,
+    "verified_t07_products_untouched": [
+      "/gold/products/traffic_hourly_v1",
+      "/gold/products/traffic_features_v1",
+      "/gold/products/tlc_daily_zone_v1"
+    ]
+  },
+  "producer": {
+    "acks": "all",
+    "backfill_acked": 1000,
+    "bootstrap": "localhost:29092",
+    "distinct_genuine_source_events": 13000,
+    "duplicate_resend_acked": 1,
+    "genuine_events_planned_including_duplicate_resend": 13001,
+    "genuine_vs_injected_note": "Genuine events come from HDFS Silver UCI rows and carry is_injected_test_record=false; every injected edge case sets is_injected_test_record=true and test_case so it is never counted as an honest source observation.",
+    "initial_replay_acked": 12008,
+    "injected_counts": {
+      "duplicate_event_id": 1,
+      "expired_late_event": 1,
+      "invalid_numeric_negative": 1,
+      "invalid_numeric_type": 1,
+      "invalid_timestamp": 1,
+      "malformed_json": 1,
+      "missing_required_field_traffic_count": 1,
+      "out_of_order_within_watermark": 1
+    },
+    "injected_test_records": 8,
+    "injection_routing": [
+      {
+        "count": 1,
+        "expected_route": "duplicate",
+        "injected_as_test_record": true,
+        "test_case": "duplicate_event_id"
+      },
+      {
+        "count": 1,
+        "expected_route": "late",
+        "injected_as_test_record": true,
+        "test_case": "expired_late_event"
+      },
+      {
+        "count": 1,
+        "expected_route": "invalid",
+        "injected_as_test_record": true,
+        "test_case": "invalid_numeric_negative"
+      },
+      {
+        "count": 1,
+        "expected_route": "invalid",
+        "injected_as_test_record": true,
+        "test_case": "invalid_numeric_type"
+      },
+      {
+        "count": 1,
+        "expected_route": "invalid",
+        "injected_as_test_record": true,
+        "test_case": "invalid_timestamp"
+      },
+      {
+        "count": 1,
+        "expected_route": "invalid",
+        "injected_as_test_record": true,
+        "test_case": "malformed_json"
+      },
+      {
+        "count": 1,
+        "expected_route": "invalid",
+        "injected_as_test_record": true,
+        "test_case": "missing_required_field_traffic_count"
+      },
+      {
+        "count": 1,
+        "expected_route": "window_contributing",
+        "injected_as_test_record": true,
+        "test_case": "out_of_order_within_watermark"
+      }
+    ],
+    "producer_retry_attempts": 0,
+    "rate_limit_events_per_second": 1000.0,
+    "topic": "traffic.events",
+    "total_failed": 0,
+    "total_produced_acked": 13009
+  },
+  "source": {
+    "backfill_while_flink_down": {
+      "end_offset_exclusive": 13000,
+      "genuine_event_time_range": [
+        "2014-04-22T05:00:00Z",
+        "2014-06-08T04:00:00Z"
+      ],
+      "genuine_events": 1000,
+      "replay_id": "02c24d6b9c680d841b50b8f6",
+      "start_offset": 12000
+    },
+    "initial_replay": {
+      "distinct_genuine_event_ids": 12000,
+      "end_offset_exclusive": 12000,
+      "first_genuine_event_id": "uci-silver-9ee20f860de19278da84",
+      "genuine_event_time_range": [
+        "2012-10-02T15:00:00Z",
+        "2014-04-22T04:00:00Z"
+      ],
+      "genuine_events": 12000,
+      "last_genuine_event_id": "uci-silver-e5e80bea9f9703bb093f",
+      "replay_id": "45e35f9e6bc5247d42d31dda",
+      "start_offset": 0
+    },
+    "provenance": {
+      "event_time_range": [
+        "2012-10-02T15:00:00Z",
+        "2014-04-22T04:00:00Z"
+      ],
+      "limit": 12000,
+      "source_columns": [
+        "holiday",
+        "temp",
+        "rain_1h",
+        "snow_1h",
+        "clouds_all",
+        "weather_main",
+        "weather_description",
+        "date_time",
+        "event_time_utc",
+        "traffic_volume",
+        "traffic_volume_value",
+        "temperature_kelvin",
+        "rain_1h_mm",
+        "snow_1h_mm",
+        "cloud_cover_pct",
+        "road_id",
+        "road_name",
+        "district",
+        "source_id",
+        "source_timezone",
+        "traffic_unit",
+        "direction"
+      ],
+      "source_dataset_dir": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\silver_uci_export",
+      "source_hdfs_path": "/silver/uci_traffic_clean",
+      "source_parquet_files": 8,
+      "source_total_rows": 40565,
+      "start_offset": 0
+    },
+    "system": "HDFS Silver Parquet /silver/uci_traffic_clean"
+  },
+  "status": "verified",
+  "student_id": "231091015",
+  "task": "T04 / AC04 - Kafka + Flink event-time windows and checkpoint recovery",
+  "topics": {
+    "beginning_offsets": {
+      "traffic.events.duplicate": 0,
+      "traffic.events.invalid": 0,
+      "traffic.events.late": 0,
+      "traffic.window.metrics": 0
+    },
+    "end_offsets": {
+      "traffic.events.duplicate": 2,
+      "traffic.events.invalid": 5,
+      "traffic.events.late": 1,
+      "traffic.window.metrics": 13000
+    },
+    "names": [
+      "traffic.events",
+      "traffic.window.metrics",
+      "traffic.events.invalid",
+      "traffic.events.late",
+      "traffic.events.duplicate"
+    ],
+    "partitions": 3,
+    "replication_factor": 1,
+    "retained_messages": {
+      "traffic.events.duplicate": 2,
+      "traffic.events.invalid": 5,
+      "traffic.events.late": 1,
+      "traffic.window.metrics": 13000
+    },
+    "retention_policy": "retention.ms=-1 so historical event-time output records are never time-deleted"
+  },
+  "window_metrics": {
+    "delivery_guarantee": "at_least_once_kafka_sink",
+    "distinct_window_rows": 13000,
+    "duplicate_at_least_once_emissions_collapsed": 0,
+    "engine_status": "live_flink",
+    "exact_duplicate_emissions_collapsed": 0,
+    "late_event_count_semantics": "Expired late events are emitted to the late topic and are not counted back into window rows; late_event_count is null by contract.",
+    "metrics_messages_read": 13000,
+    "metrics_topic": "traffic.window.metrics",
+    "parquet_checks": {
+      "all_delivery_guarantee_at_least_once": true,
+      "all_engine_status_live_flink": true,
+      "all_five_minute_windows": true,
+      "all_source_label_historical_source_replay": true,
+      "columns": [
+        "delivery_guarantee",
+        "engine_status",
+        "event_count",
+        "late_data_policy",
+        "late_event_count",
+        "materialized_at_utc",
+        "product_version",
+        "road_id",
+        "source_label",
+        "traffic_count_total",
+        "watermark_ms",
+        "window_end_utc",
+        "window_start_utc"
+      ],
+      "exists": true,
+      "grain_unique": true,
+      "late_event_count_all_null": true,
+      "max_event_count_per_window": 1,
+      "passed": true,
+      "required_columns_present": true,
+      "row_count": 13000,
+      "rows_with_event_count_gt_1": 0,
+      "sum_event_count": 13000,
+      "sum_traffic_count_total": 42529890,
+      "unexpected_columns": []
+    },
+    "road_ids": [
+      "I94-WB"
+    ],
+    "sum_event_count_in_window_rows": 13000,
+    "sum_traffic_count_total": 42529890,
+    "window_rows_updated_by_reemission": 0,
+    "window_rows_with_multiple_emissions": 0,
+    "window_start_range_utc": [
+      "2012-10-02T15:00:00Z",
+      "2014-06-08T03:00:00Z"
+    ]
+  }
+}

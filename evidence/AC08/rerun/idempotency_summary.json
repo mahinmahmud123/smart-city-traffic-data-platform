@@ -1,0 +1,866 @@
+{
+  "acceptance_matrix": {
+    "counts": {
+      "partial": 1,
+      "pending": 0,
+      "total": 9,
+      "verified": 8
+    },
+    "criteria": {
+      "AC01": {
+        "note": "4 official sources; UCI rows=48,204; KITTI is metadata-only and documented as such.",
+        "status": "verified"
+      },
+      "AC02": {
+        "note": "Live DataNodes=3; HDFS fsck/listing present=True; Spark read/write demonstrated=True.",
+        "status": "verified"
+      },
+      "AC03": {
+        "note": "UCI accepted=40,565, hourly=40,565; TLC distinct=2,926,120; weather=52,560; reconciliation=True/True/True.",
+        "status": "verified"
+      },
+      "AC04": {
+        "note": "Windowed events=13,000; invalid=5, late=1, duplicate=2; sink=at_least_once_kafka_sink (no exactly-once claim).",
+        "status": "verified"
+      },
+      "AC05": {
+        "note": "UCI reasons=['invalid_temperature']; TLC reasons=['implausible_duration', 'invalid_fare_amount', 'invalid_trip_distance', 'nonpositive_duration', 'pickup_outside_period']; lineage nodes=9.",
+        "status": "verified"
+      },
+      "AC06": {
+        "note": "Measured runs per strategy: A_csv_vs_parquet/csv=3, A_csv_vs_parquet/parquet=3, B_partitioned_vs_unpartitioned/partitioned_parquet=3, B_partitioned_vs_unpartitioned/unpartitioned_parquet=3",
+        "status": "verified"
+      },
+      "AC07": {
+        "note": "4/4 official products catalogued, contract-validated, and independently read back from HDFS (4/4 passed); batch outputs and staging source preserved.",
+        "status": "verified"
+      },
+      "AC08": {
+        "note": "Savepoint completed=True; resumed job visible=True; Kafka outage captured=True; two idempotent ingestion reruns verified=True (runs=2; products preserved=True; publication check=True).",
+        "status": "verified"
+      },
+      "AC09": {
+        "note": "Capture the dashboard with scripts/95_start_dashboard.ps1 (screenshot via the browser).",
+        "status": "partial"
+      }
+    },
+    "file": "evidence/acceptance_matrix.json"
+  },
+  "baseline_directory": "evidence/AC08/rerun/before",
+  "baseline_products": {
+    "road_image_manifest_v1": {
+      "business_rule_checks": {
+        "passed": 23,
+        "total": 23
+      },
+      "dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "file_count": 2,
+      "readback_verified": true,
+      "record_count": 7481,
+      "single_parquet_sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+      "total_bytes": 669101
+    },
+    "traffic_features_v1": {
+      "business_rule_checks": {
+        "passed": 19,
+        "total": 19
+      },
+      "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "file_count": 3,
+      "readback_verified": true,
+      "record_count": 40565,
+      "single_parquet_sha256": null,
+      "total_bytes": 485514
+    },
+    "traffic_hourly_v1": {
+      "business_rule_checks": {
+        "passed": 15,
+        "total": 15
+      },
+      "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "file_count": 2,
+      "readback_verified": true,
+      "record_count": 40565,
+      "single_parquet_sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+      "total_bytes": 389879
+    },
+    "traffic_window_metrics_v1": {
+      "business_rule_checks": {
+        "passed": 24,
+        "total": 24
+      },
+      "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "file_count": 2,
+      "readback_verified": true,
+      "record_count": 13000,
+      "single_parquet_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "total_bytes": 208211
+    }
+  },
+  "baseline_vs_final_comparison": {
+    "all_passed": true,
+    "file": "evidence/AC08/rerun/before_vs_final_comparison.json",
+    "hdfs_healthy_after": true,
+    "products_preserved": {
+      "road_image_manifest_v1": true,
+      "traffic_features_v1": true,
+      "traffic_hourly_v1": true,
+      "traffic_window_metrics_v1": true
+    },
+    "source_files_unchanged": true
+  },
+  "dedup_behavior": {
+    "batch_reconciliation_existing_evidence": {
+      "all_balanced": true,
+      "evidence_file": "outputs/reports/spark_batch_summary.json",
+      "note": "Existing verified full-batch reconciliation: UCI 48,204 = 40,565 accepted + 10 quarantined + 7,629 duplicate road-hours; TLC 2,964,624 = 2,926,120 accepted + 38,371 invalid + 133 duplicates. The heavy Spark batch was not rerun under the host RAM guard; ingestion rerun and product preservation were executed.",
+      "reconciliation": {
+        "tlc": {
+          "balanced": true,
+          "duplicate": 133,
+          "input": 2964624,
+          "invalid": 38371,
+          "output": 2926120,
+          "valid": 2926120
+        },
+        "uci": {
+          "balanced": true,
+          "duplicate": 7629,
+          "input": 48204,
+          "invalid": 10,
+          "output": 40565,
+          "valid": 40565
+        },
+        "weather": {
+          "balanced": true,
+          "duplicate": 0,
+          "input": 52560,
+          "invalid": 0,
+          "output": 52560,
+          "valid": 52560
+        }
+      },
+      "source_app_id": "app-20261216003712-0005",
+      "source_mode": "full"
+    },
+    "streaming_savepoint_dedupe_existing_evidence": {
+      "duplicate_routing_confirmed": true,
+      "evidence_file": "evidence/AC08/recovery/recovery_verification.json",
+      "new_duplicate_messages_after_resume": 1,
+      "note": "Savepoint restore preserved Flink keyed dedupe state; the re-sent already-processed Silver event was routed to traffic.events.duplicate rather than re-emitted.",
+      "passed": true,
+      "resent_event_routed_to_duplicate_topic_count": 1
+    }
+  },
+  "deployment_verification": {
+    "all_executed_checks_passed": true,
+    "blockers": [
+      "Spark batch profile startup/rerun is BLOCKED by the 1.5 GiB host RAM guard.",
+      "Kafka/Flink streaming profile startup/rerun is BLOCKED by the 1.5 GiB host RAM guard."
+    ],
+    "checks": [
+      {
+        "command": "docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch --profile streaming --profile dashboard config --quiet",
+        "description": "Render and validate base plus low-memory Compose configuration with all profiles.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/compose_config_check.txt"
+        ],
+        "exit_code": 0,
+        "id": "compose_config_validation",
+        "note": "Rendered services: namenode, datanode2, datanode3, kafka, flink-jobmanager, spark-master, spark-worker1, dashboard, datanode1, flink-taskmanager. Configuration validates; only storage services were started in the deployment cycles because the host RAM guard blocked heavy Spark/Flink profiles.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "docker image ls --format '{{.Repository}}:{{.Tag}} | {{.ID}} | {{.Size}}' 'sctp/*'",
+        "description": "Confirm the six project runtime images are present locally without rebuilding or pulling.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/images_present.txt"
+        ],
+        "exit_code": 0,
+        "id": "image_availability",
+        "note": "All six project images (base, Hadoop, Spark, Kafka, Flink, dashboard) are present locally; image rebuild was not executed because existing verified images were reused.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "static inspection of compose.yaml and compose.lowmem.yaml",
+        "description": "Static review of Compose profiles and low-memory resource caps for sequential heavy workloads.",
+        "evidence": [
+          "compose.yaml",
+          "compose.lowmem.yaml",
+          "evidence/AC08/rerun/deployment/compose_config_check.txt"
+        ],
+        "exit_code": null,
+        "id": "profile_and_memory_configuration",
+        "note": "Profiles batch (Spark), streaming (Kafka/Flink), and dashboard are declared; lowmem caps are NameNode 512m, DataNodes 300m each, Spark master 1200m, Spark worker 1350m, Kafka 640m, Flink JM 750m, Flink TM 1000m, dashboard 512m. Config renders validly, but the batch/streaming/dashboard profiles were not started in this resource-guard run.",
+        "status": "CONFIGURATION VERIFIED ONLY"
+      },
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1",
+        "description": "Stop all SCTP containers with scripts/99_stop_all.ps1; preserve named volumes.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/cycle1_stop.log",
+          "evidence/AC08/rerun/deployment/cycle1_after_stop_status.txt"
+        ],
+        "exit_code": 0,
+        "id": "shutdown_all_cycle1",
+        "note": "All nine project containers stopped; all seven named volumes remained present; no volume prune or down -v was used.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycle1",
+        "description": "Restart HDFS storage via scripts/20_start_storage.ps1 with upload and Spark smoke skipped for resource efficiency.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/cycle1_start.log",
+          "evidence/AC08/rerun/deployment/cycle1/verification_summary.json",
+          "evidence/AC08/rerun/deployment/cycle1/hdfs_dfsadmin_report.txt",
+          "evidence/AC08/rerun/deployment/cycle1/hdfs_fsck.txt",
+          "evidence/AC08/rerun/deployment/cycle1/smoke/smoke_compare.txt"
+        ],
+        "exit_code": 0,
+        "id": "storage_startup_cycle1",
+        "note": "NameNode active, 3 live DataNodes, smoke content match=True; Spark smoke intentionally skipped due to RAM guard.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "python -m src.quality.rerun_verification snapshot/compare for cycle 1",
+        "description": "Capture read-only snapshot after cycle 1 and compare all four products with the baseline.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/cycle1_after/snapshot.json",
+          "evidence/AC08/rerun/deployment/cycle1_comparison.json"
+        ],
+        "exit_code": 0,
+        "id": "product_integrity_after_cycle1",
+        "note": "all_passed=True; product preservation={road_image_manifest_v1: True, traffic_features_v1: True, traffic_hourly_v1: True, traffic_window_metrics_v1: True}.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1",
+        "description": "Second documented shutdown cycle with scripts/99_stop_all.ps1.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/cycle2_stop.log",
+          "evidence/AC08/rerun/deployment/cycle2_after_stop_status.txt"
+        ],
+        "exit_code": 0,
+        "id": "shutdown_all_cycle2",
+        "note": "All project containers stopped again; all seven named volumes preserved.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycle2",
+        "description": "Second HDFS storage restart cycle.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/cycle2_start.log",
+          "evidence/AC08/rerun/deployment/cycle2/verification_summary.json",
+          "evidence/AC08/rerun/deployment/cycle2/hdfs_dfsadmin_report.txt",
+          "evidence/AC08/rerun/deployment/cycle2/hdfs_fsck.txt",
+          "evidence/AC08/rerun/deployment/cycle2/smoke/smoke_compare.txt"
+        ],
+        "exit_code": 0,
+        "id": "storage_startup_cycle2",
+        "note": "NameNode active, 3 live DataNodes, smoke content match=True.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "python -m src.quality.rerun_verification snapshot/compare for cycle 2",
+        "description": "Capture read-only snapshot after cycle 2 and compare all four products with the baseline.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/cycle2_after/snapshot.json",
+          "evidence/AC08/rerun/deployment/cycle2_comparison.json"
+        ],
+        "exit_code": 0,
+        "id": "product_integrity_after_cycle2",
+        "note": "all_passed=True; product preservation={road_image_manifest_v1: True, traffic_features_v1: True, traffic_hourly_v1: True, traffic_window_metrics_v1: True}.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "docker volume ls after each shutdown; HDFS fsck and product snapshot after each restart",
+        "description": "Verify all seven named volumes persist across two full stop/start cycles and HDFS data remains readable.",
+        "evidence": [
+          "evidence/AC08/rerun/deployment/volumes_before_cycles.txt",
+          "evidence/AC08/rerun/deployment/cycle1_after_stop_status.txt",
+          "evidence/AC08/rerun/deployment/cycle2_after_stop_status.txt",
+          "evidence/AC08/rerun/deployment/cycle1_comparison.json",
+          "evidence/AC08/rerun/deployment/cycle2_comparison.json"
+        ],
+        "exit_code": 0,
+        "id": "volume_persistence_across_restarts",
+        "note": "Volumes preserved in both cycles: True; two restart cycles with baseline-equal products=True.",
+        "status": "EXECUTED AND VERIFIED"
+      },
+      {
+        "command": "scripts/30_run_batch.ps1 / scripts/58_rerun_idempotency.ps1 -Full (not started)",
+        "description": "Start Spark batch profile and rerun Spark transformations in this AC08 phase.",
+        "evidence": [
+          "evidence/AC08/rerun/before/resource_preflight.json",
+          "evidence/AC08/rerun/idempotency_summary.json"
+        ],
+        "exit_code": null,
+        "id": "spark_batch_profile_startup",
+        "note": "BLOCKED by resource guard: baseline host available RAM 0.88 GiB is below the 1.5 GiB guard; no simultaneous heavy Spark/Flink workloads were started. Existing verified Spark batch/benchmark evidence remains under evidence/AC03 and evidence/AC06; the -Full rerun guard was not bypassed.",
+        "status": "BLOCKED"
+      },
+      {
+        "command": "scripts/50_start_streaming.ps1 / streaming profile (not started)",
+        "description": "Start Kafka/Flink streaming profile and re-execute streaming in this AC08 phase.",
+        "evidence": [
+          "evidence/AC08/rerun/before/resource_preflight.json",
+          "evidence/AC08/recovery/recovery_verification.json"
+        ],
+        "exit_code": null,
+        "id": "kafka_flink_streaming_profile_startup",
+        "note": "BLOCKED by resource guard: host available RAM 0.88 GiB is below 1.5 GiB; streaming containers were not started during deployment cycles. Verified prior recovery evidence remains preserved under evidence/AC08/recovery/ and evidence/AC04/.",
+        "status": "BLOCKED"
+      },
+      {
+        "command": "scripts/95_start_dashboard.ps1 (not started)",
+        "description": "Start dashboard profile and capture dashboard screenshot.",
+        "evidence": [
+          "docs/DASHBOARD_GUIDE.md"
+        ],
+        "exit_code": null,
+        "id": "dashboard_profile_startup",
+        "note": "T09/AC09 dashboard execution is a separate phase and was not started in AC08. evidence/AC09/dashboard.png remains absent and AC09 remains partial.",
+        "status": "NOT EXECUTED"
+      },
+      {
+        "command": "scripts/05_build_images.ps1 (not run in this phase)",
+        "description": "Rebuild all runtime images from Dockerfiles.",
+        "evidence": [
+          "evidence/_environment/"
+        ],
+        "exit_code": null,
+        "id": "image_rebuild",
+        "note": "Existing verified local images were reused for the restart cycles; full image rebuild was intentionally not rerun under the resource guard.",
+        "status": "NOT EXECUTED"
+      }
+    ],
+    "cycles": {
+      "cycle1": {
+        "comparison_file": "evidence/AC08/rerun/deployment/cycle1_comparison.json",
+        "live_datanodes": 3,
+        "products_preserved": true,
+        "shutdown_exit_code": 0,
+        "smoke_content_match": true,
+        "spark_smoke_skipped": true,
+        "startup_exit_code": 0
+      },
+      "cycle2": {
+        "comparison_file": "evidence/AC08/rerun/deployment/cycle2_comparison.json",
+        "live_datanodes": 3,
+        "products_preserved": true,
+        "shutdown_exit_code": 0,
+        "smoke_content_match": true,
+        "spark_smoke_skipped": true,
+        "startup_exit_code": 0
+      }
+    },
+    "documented_commands": {
+      "compose_config": "docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch --profile streaming --profile dashboard config --quiet",
+      "shutdown": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1",
+      "storage_start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycleN"
+    },
+    "generated_at_utc": "2026-12-17T04:47:44Z",
+    "not_executed_scope": [
+      "Dashboard/T09 execution and screenshot are NOT EXECUTED and belong to AC09.",
+      "Full image rebuild was NOT EXECUTED; existing local images were verified present."
+    ],
+    "project": "Smart City Traffic Data Platform (SCTP)",
+    "resource_guard": {
+      "disk_free_gib_at_baseline": 18.29,
+      "disk_guard_gib": 8.0,
+      "disk_guard_passed": true,
+      "heavy_profiles_started_in_this_phase": [],
+      "host_available_ram_gib_at_baseline": 0.88,
+      "host_ram_guard_gib": 1.5,
+      "host_ram_guard_passed": false,
+      "note": "Only HDFS storage was restarted. Heavy Spark/Flink/Kafka profiles were not started because host available RAM remained below the 1.5 GiB guard. All seven named volumes were preserved; no prune, down -v, or --replace-existing was used."
+    },
+    "status_counts": {
+      "BLOCKED": 2,
+      "CONFIGURATION VERIFIED ONLY": 1,
+      "EXECUTED AND VERIFIED": 9,
+      "NOT EXECUTED": 2
+    },
+    "student_id": "231091015",
+    "task": "T08 / AC08 deployment, startup, and shutdown verification"
+  },
+  "evidence_files": {
+    "baseline_snapshot": "evidence/AC08/rerun/before/snapshot.json",
+    "before_vs_final_comparison": "evidence/AC08/rerun/before_vs_final_comparison.json",
+    "deployment_verification": "evidence/AC08/rerun/deployment/deployment_verification.json",
+    "latest_after_snapshot": "evidence/AC08/rerun/after/snapshot.json",
+    "publication_idempotency_check": "evidence/AC08/rerun/publication_idempotency_check.json",
+    "recovery_evidence": "evidence/AC08/recovery/"
+  },
+  "generated_at_utc": "2026-12-17T04:51:16.973042Z",
+  "latest_after_directory": "evidence/AC08/rerun/after",
+  "latest_products": {
+    "road_image_manifest_v1": {
+      "business_rule_checks": {
+        "passed": 23,
+        "total": 23
+      },
+      "dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "file_count": 2,
+      "readback_verified": true,
+      "record_count": 7481,
+      "single_parquet_sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+      "total_bytes": 669101
+    },
+    "traffic_features_v1": {
+      "business_rule_checks": {
+        "passed": 19,
+        "total": 19
+      },
+      "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "file_count": 3,
+      "readback_verified": true,
+      "record_count": 40565,
+      "single_parquet_sha256": null,
+      "total_bytes": 485514
+    },
+    "traffic_hourly_v1": {
+      "business_rule_checks": {
+        "passed": 15,
+        "total": 15
+      },
+      "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "file_count": 2,
+      "readback_verified": true,
+      "record_count": 40565,
+      "single_parquet_sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+      "total_bytes": 389879
+    },
+    "traffic_window_metrics_v1": {
+      "business_rule_checks": {
+        "passed": 24,
+        "total": 24
+      },
+      "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "file_count": 2,
+      "readback_verified": true,
+      "record_count": 13000,
+      "single_parquet_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "total_bytes": 208211
+    }
+  },
+  "project": "Smart City Traffic Data Platform (SCTP)",
+  "publication_idempotency_check": {
+    "all_passed": true,
+    "batch_products_policy": {
+      "traffic_features_v1": "verified_existing_batch_output_preserved_untouched",
+      "traffic_hourly_v1": "verified_existing_batch_output_preserved_untouched"
+    },
+    "conflict_error_type": "PublicationConflictError",
+    "conflict_without_replace_raised": true,
+    "existing_ac07_last_publication_run": {
+      "all_passed": true,
+      "publication_events": [
+        {
+          "action": "unchanged_existing_identical",
+          "existing_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+          "incoming_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+          "product": "road_image_manifest_v1"
+        },
+        {
+          "action": "unchanged_existing_identical",
+          "existing_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+          "incoming_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+          "product": "traffic_window_metrics_v1"
+        }
+      ],
+      "replace_existing": false,
+      "run_id": "publish-20261216T035224Z-6c6802dc",
+      "started_at_utc": "2026-12-16T03:52:24.985932Z"
+    },
+    "explicit_replace_decision_not_executed": "archive_existing_and_replace",
+    "generated_at_utc": "2026-12-16T12:47:25.926394Z",
+    "hdfs_writes_performed": false,
+    "product_publication_checks": {
+      "road_image_manifest_v1": {
+        "decision_without_replace": "unchanged_existing_identical",
+        "existing_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+        "incoming_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+        "incoming_equals_existing": true
+      },
+      "traffic_window_metrics_v1": {
+        "decision_without_replace": "unchanged_existing_identical",
+        "existing_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+        "expected_staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+        "incoming_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+        "incoming_equals_existing": true,
+        "staging_matches_expected": true,
+        "staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb"
+      }
+    },
+    "replace_existing_used": false,
+    "task": "T08 / AC08 read-only product publication idempotency check"
+  },
+  "resource_guard": {
+    "disk_free_gib_at_baseline": 18.29,
+    "disk_guard_gib": 8.0,
+    "heavy_workflow_note": "Host available RAM was below the 1.5 GiB guard, so the optional Spark batch rerun (-Full) was not started; ingestion, HDFS read-back, product verification, and read-only publication idempotency checks were executed with host Python/CLI.",
+    "heavy_workflow_status": "BLOCKED",
+    "host_available_ram_gib_at_baseline": 0.88,
+    "host_ram_guard_gib": 1.5,
+    "host_ram_guard_passed": false
+  },
+  "run_count": 2,
+  "runs": [
+    {
+      "all_four_products_preserved": true,
+      "all_passed": true,
+      "catalog_unchanged": true,
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/58_rerun_idempotency.ps1",
+      "exit_code": 0,
+      "failures": [],
+      "finished_at_utc": "2026-12-16T12:44:09.8997316Z",
+      "full_mode": false,
+      "hdfs_fsck_after": {
+        "average_block_replication": 3.0,
+        "corrupt_blocks": 0,
+        "missing_blocks": 0,
+        "status": "HEALTHY",
+        "total_files": 48
+      },
+      "hdfs_healthy_after": true,
+      "ingestion_log_sha256": "7a14f6d2e2579f592b9ad9aed7294a31b314581d9e75dc8566a99a62567b3e88",
+      "ingestion_output_log": "runs/run01/ingestion_cli_output.log",
+      "ingestion_sources": "uci,open_meteo,tlc,kitti",
+      "manifest_bytes_changed": true,
+      "manifest_stable_fields_unchanged": true,
+      "product_comparisons": {
+        "road_image_manifest_v1": {
+          "business_rule_checks_after": {
+            "passed": 23,
+            "total": 23
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 7481,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+          "dataset_content_sha256_before": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+          "metadata_sha256_before": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 7481,
+          "record_count_before": 7481,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+          "single_parquet_sha256_before": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+          "single_parquet_sha256_equal": true
+        },
+        "traffic_features_v1": {
+          "business_rule_checks_after": {
+            "passed": 19,
+            "total": 19
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 40565,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+          "dataset_content_sha256_before": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+          "metadata_sha256_before": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 40565,
+          "record_count_before": 40565,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": null,
+          "single_parquet_sha256_before": null,
+          "single_parquet_sha256_equal": true
+        },
+        "traffic_hourly_v1": {
+          "business_rule_checks_after": {
+            "passed": 15,
+            "total": 15
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 40565,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+          "dataset_content_sha256_before": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+          "metadata_sha256_before": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 40565,
+          "record_count_before": 40565,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+          "single_parquet_sha256_before": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+          "single_parquet_sha256_equal": true
+        },
+        "traffic_window_metrics_v1": {
+          "business_rule_checks_after": {
+            "passed": 24,
+            "total": 24
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 13000,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+          "dataset_content_sha256_before": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+          "metadata_sha256_before": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 13000,
+          "record_count_before": 13000,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+          "single_parquet_sha256_before": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+          "single_parquet_sha256_equal": true
+        }
+      },
+      "run_directory": "runs/run01",
+      "run_id": "run01",
+      "source_files_unchanged": true,
+      "source_hashes_changed": false,
+      "source_inventory_unchanged": true,
+      "source_reuse_confirmed": true,
+      "source_reuse_evidence": {
+        "kitti_labels_zip_reused": true,
+        "kitti_optional_devkit_not_retried": true,
+        "open_meteo_response_reused": true,
+        "reusing_existing_file_log_events": 3,
+        "tlc_parquet_reused": true,
+        "uci_zip_reused": true
+      },
+      "staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "staging_unchanged_and_expected": true,
+      "started_at_utc": "2026-12-16T12:41:13.8819698Z"
+    },
+    {
+      "all_four_products_preserved": true,
+      "all_passed": true,
+      "catalog_unchanged": true,
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/58_rerun_idempotency.ps1",
+      "exit_code": 0,
+      "failures": [],
+      "finished_at_utc": "2026-12-16T12:47:26.2413987Z",
+      "full_mode": false,
+      "hdfs_fsck_after": {
+        "average_block_replication": 3.0,
+        "corrupt_blocks": 0,
+        "missing_blocks": 0,
+        "status": "HEALTHY",
+        "total_files": 48
+      },
+      "hdfs_healthy_after": true,
+      "ingestion_log_sha256": "c01f93b8956ba5fd09d015f89b5e23f7c9df1489a12795828c3d6852df98c74a",
+      "ingestion_output_log": "runs/run02/ingestion_cli_output.log",
+      "ingestion_sources": "uci,open_meteo,tlc,kitti",
+      "manifest_bytes_changed": true,
+      "manifest_stable_fields_unchanged": true,
+      "product_comparisons": {
+        "road_image_manifest_v1": {
+          "business_rule_checks_after": {
+            "passed": 23,
+            "total": 23
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 7481,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+          "dataset_content_sha256_before": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+          "metadata_sha256_before": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 7481,
+          "record_count_before": 7481,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+          "single_parquet_sha256_before": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+          "single_parquet_sha256_equal": true
+        },
+        "traffic_features_v1": {
+          "business_rule_checks_after": {
+            "passed": 19,
+            "total": 19
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 40565,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+          "dataset_content_sha256_before": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+          "metadata_sha256_before": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 40565,
+          "record_count_before": 40565,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": null,
+          "single_parquet_sha256_before": null,
+          "single_parquet_sha256_equal": true
+        },
+        "traffic_hourly_v1": {
+          "business_rule_checks_after": {
+            "passed": 15,
+            "total": 15
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 40565,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+          "dataset_content_sha256_before": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+          "metadata_sha256_before": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 40565,
+          "record_count_before": 40565,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+          "single_parquet_sha256_before": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+          "single_parquet_sha256_equal": true
+        },
+        "traffic_window_metrics_v1": {
+          "business_rule_checks_after": {
+            "passed": 24,
+            "total": 24
+          },
+          "contract_validation_after": {
+            "passed": true,
+            "rows_checked": 13000,
+            "rows_failed": 0
+          },
+          "dataset_content_sha256_after": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+          "dataset_content_sha256_before": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+          "dataset_content_sha256_equal": true,
+          "failed_checks_after": [],
+          "files_equal": true,
+          "metadata_equal": true,
+          "metadata_sha256_after": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+          "metadata_sha256_before": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+          "present_after": true,
+          "present_before": true,
+          "preserved": true,
+          "readback_verified_after": true,
+          "readback_verified_before": true,
+          "record_count_after": 13000,
+          "record_count_before": 13000,
+          "record_count_equal": true,
+          "schema_equal": true,
+          "single_parquet_sha256_after": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+          "single_parquet_sha256_before": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+          "single_parquet_sha256_equal": true
+        }
+      },
+      "run_directory": "runs/run02",
+      "run_id": "run02",
+      "source_files_unchanged": true,
+      "source_hashes_changed": false,
+      "source_inventory_unchanged": true,
+      "source_reuse_confirmed": true,
+      "source_reuse_evidence": {
+        "kitti_labels_zip_reused": true,
+        "kitti_optional_devkit_not_retried": true,
+        "open_meteo_response_reused": true,
+        "reusing_existing_file_log_events": 3,
+        "tlc_parquet_reused": true,
+        "uci_zip_reused": true
+      },
+      "staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "staging_unchanged_and_expected": true,
+      "started_at_utc": "2026-12-16T12:44:25.1741579Z"
+    }
+  ],
+  "student_id": "231091015",
+  "summary": {
+    "all_runs_passed": true,
+    "baseline_vs_final_passed": true,
+    "deployment_executed_checks_passed": true,
+    "deployment_status_counts": {
+      "BLOCKED": 2,
+      "CONFIGURATION VERIFIED ONLY": 1,
+      "EXECUTED AND VERIFIED": 9,
+      "NOT EXECUTED": 2
+    },
+    "four_products_preserved_byte_identical": true,
+    "ingestion_rerun_executed_count": 2,
+    "manifests_stable_fields_unchanged_and_source_hashes_verified": true,
+    "publication_hdfs_writes_performed": false,
+    "publication_idempotency_check_passed": true,
+    "replace_existing_used": false,
+    "source_files_unchanged_across_runs": true,
+    "source_reuse_evidence_present": true,
+    "streaming_recovery_evidence_present": true
+  },
+  "summary_version": "1.0.0",
+  "task": "T08 / AC08 — Recoverable key pipeline: idempotent rerun and deployment verification"
+}

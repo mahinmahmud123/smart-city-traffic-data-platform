@@ -1,0 +1,51 @@
+{
+  "all_passed": true,
+  "batch_products_policy": {
+    "traffic_features_v1": "verified_existing_batch_output_preserved_untouched",
+    "traffic_hourly_v1": "verified_existing_batch_output_preserved_untouched"
+  },
+  "conflict_error_type": "PublicationConflictError",
+  "conflict_without_replace_raised": true,
+  "existing_ac07_last_publication_run": {
+    "all_passed": true,
+    "publication_events": [
+      {
+        "action": "unchanged_existing_identical",
+        "existing_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+        "incoming_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+        "product": "road_image_manifest_v1"
+      },
+      {
+        "action": "unchanged_existing_identical",
+        "existing_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+        "incoming_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+        "product": "traffic_window_metrics_v1"
+      }
+    ],
+    "replace_existing": false,
+    "run_id": "publish-20261216T035224Z-6c6802dc",
+    "started_at_utc": "2026-12-16T03:52:24.985932Z"
+  },
+  "explicit_replace_decision_not_executed": "archive_existing_and_replace",
+  "generated_at_utc": "2026-12-16T12:44:09.635889Z",
+  "hdfs_writes_performed": false,
+  "product_publication_checks": {
+    "road_image_manifest_v1": {
+      "decision_without_replace": "unchanged_existing_identical",
+      "existing_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "incoming_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "incoming_equals_existing": true
+    },
+    "traffic_window_metrics_v1": {
+      "decision_without_replace": "unchanged_existing_identical",
+      "existing_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "expected_staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "incoming_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "incoming_equals_existing": true,
+      "staging_matches_expected": true,
+      "staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb"
+    }
+  },
+  "replace_existing_used": false,
+  "task": "T08 / AC08 read-only product publication idempotency check"
+}

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sctp.example/contracts/traffic_window_metrics_v1.schema.json",
+  "title": "traffic_window_metrics_v1",
+  "description": "One row per road and five-minute event-time window produced by live PyFlink. Duplicate at-least-once sink emissions are collapsed on (road_id, window_start_utc) and the collapse count is reported. late_event_count is null because expired events are routed to a side topic rather than counted back.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "road_id",
+    "window_start_utc",
+    "window_end_utc",
+    "event_count",
+    "traffic_count_total",
+    "late_event_count",
+    "late_data_policy",
+    "source_label",
+    "watermark_ms",
+    "engine_status",
+    "product_version",
+    "delivery_guarantee",
+    "materialized_at_utc"
+  ],
+  "properties": {
+    "road_id": { "type": "string", "minLength": 1 },
+    "window_start_utc": { "type": "string", "format": "date-time" },
+    "window_end_utc": { "type": "string", "format": "date-time" },
+    "event_count": { "type": "integer", "minimum": 1 },
+    "traffic_count_total": { "type": "integer", "minimum": 0 },
+    "late_event_count": { "type": ["integer", "null"] },
+    "late_data_policy": { "type": "string", "minLength": 1 },
+    "source_label": { "type": "string", "const": "historical_source_replay" },
+    "watermark_ms": { "type": "integer" },
+    "engine_status": { "type": "string", "const": "live_flink" },
+    "product_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "delivery_guarantee": { "type": "string", "const": "at_least_once_kafka_sink" },
+    "materialized_at_utc": { "type": "string", "format": "date-time" }
+  }
+}

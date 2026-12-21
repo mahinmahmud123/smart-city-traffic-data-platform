@@ -1,0 +1,21 @@
+timestamp=2026-12-16T11:01:19.6961516+08:00
+docker_ps:
+sctp-student-flink-jobmanager-1 Up 25 minutes
+sctp-student-flink-taskmanager-1 Up 25 minutes
+sctp-student-kafka-1 Up 12 minutes
+sctp-student-namenode-1 Up 23 hours (healthy)
+sctp-student-datanode1-1 Up 23 hours
+sctp-student-datanode2-1 Up 23 hours
+sctp-student-datanode3-1 Up 23 hours
+
+docker_stats:
+sctp-student-flink-jobmanager-1 345.7MiB / 750MiB 46.09% 14.97%
+sctp-student-flink-taskmanager-1 634MiB / 1000MiB 63.40% 9.14%
+sctp-student-kafka-1 418.6MiB / 640MiB 65.40% 8.75%
+sctp-student-namenode-1 322.1MiB / 512MiB 62.92% 1.42%
+sctp-student-datanode1-1 219.2MiB / 300MiB 73.08% 0.50%
+sctp-student-datanode2-1 217.8MiB / 300MiB 72.61% 0.52%
+sctp-student-datanode3-1 215.3MiB / 300MiB 71.78% 0.35%
+
+host_free_ram_gb=0.32
+disk_free_gb=19.5

@@ -1,0 +1,4 @@
+﻿Waiting for response...
+------------------ Running/Restarting Jobs -------------------
+16.12.2026 02:39:45 : c892b1dd9b95a1b22c1eebc4b0ba14ed : SCTP historical traffic event-time windows (RUNNING)
+--------------------------------------------------------------

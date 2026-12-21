@@ -1,0 +1,80 @@
+{
+    "captured_at_utc":  "2026-12-16T01:01:09.3134476Z",
+    "aliveworkers":  1,
+    "cores":  2,
+    "activeapps":  [
+
+                   ],
+    "completedapps":  [
+                          {
+                              "id":  "app-20261215034853-0000",
+                              "name":  "sctp-batch-t03",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  900,
+                              "starttime":  1797306533923,
+                              "endtime":  null,
+                              "duration":  421701
+                          },
+                          {
+                              "id":  "app-20261215035904-0001",
+                              "name":  "sctp-batch-t03",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  750,
+                              "starttime":  1797307144516,
+                              "endtime":  null,
+                              "duration":  622217
+                          },
+                          {
+                              "id":  "app-20261215041207-0002",
+                              "name":  "sctp-batch-t03",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  750,
+                              "starttime":  1797307927747,
+                              "endtime":  null,
+                              "duration":  890672
+                          },
+                          {
+                              "id":  "app-20261215043003-0003",
+                              "name":  "sctp-batch-t03",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  750,
+                              "starttime":  1797309003459,
+                              "endtime":  null,
+                              "duration":  1401798
+                          },
+                          {
+                              "id":  "app-20261216003309-0004",
+                              "name":  "sctp-benchmark",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  750,
+                              "starttime":  1797381189926,
+                              "endtime":  null,
+                              "duration":  169694
+                          },
+                          {
+                              "id":  "app-20261216003712-0005",
+                              "name":  "sctp-batch-t03",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  750,
+                              "starttime":  1797381432614,
+                              "endtime":  null,
+                              "duration":  868789
+                          },
+                          {
+                              "id":  "app-20261216005843-0006",
+                              "name":  "sctp-batch-output-verification",
+                              "state":  "FINISHED",
+                              "cores":  2,
+                              "memoryperexecutor":  750,
+                              "starttime":  1797382723823,
+                              "endtime":  null,
+                              "duration":  94897
+                          }
+                      ]
+}

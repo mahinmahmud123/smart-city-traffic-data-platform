@@ -1,0 +1,675 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+At line:1 char:134
++ ... | Out-Null; docker build --progress=plain -t sctp/base-jre17:1.0 depl ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.51kB 0.0s done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:22.04
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/2] FROM docker.io/library/ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+#4 resolve docker.io/library/ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+#4 resolve docker.io/library/ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb 0.1s 
+done
+#4 CACHED
+
+#5 [2/2] RUN sed -i "s|http://archive.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g;             
+s|http://security.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g" /etc/apt/sources.list     && apt-get 
+update     && apt-get install -y --no-install-recommends         openjdk-17-jre-headless         python3         
+python3-venv         ca-certificates         curl         procps         netcat-openbsd         less         tini     
+&& rm -rf /var/lib/apt/lists/*     && java -version 2>&1 | head -n 2     && python3 --version
+#5 1.864 Get:1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy InRelease [270 kB]
+#5 2.307 Get:2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates InRelease [128 kB]
+#5 2.729 Get:3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-backports InRelease [127 kB]
+#5 3.091 Get:4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security InRelease [129 kB]
+#5 3.545 Get:5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/multiverse amd64 Packages [266 kB]
+#5 4.156 Get:6 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 Packages [1792 kB]
+#5 5.794 Get:7 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/universe amd64 Packages [17.5 MB]
+#5 7.548 Get:8 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/restricted amd64 Packages [164 kB]
+#5 7.928 Get:9 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/multiverse amd64 Packages [104 kB]
+#5 8.464 Get:10 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/universe amd64 Packages [1677 kB]
+#5 9.423 Get:11 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 Packages [4976 kB]
+#5 10.86 Get:12 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/restricted amd64 Packages [8613 kB]
+#5 11.72 Get:13 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-backports/universe amd64 Packages [35.6 kB]
+#5 12.06 Get:14 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-backports/main amd64 Packages [82.9 kB]
+#5 12.63 Get:15 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security/universe amd64 Packages [1382 kB]
+#5 13.72 Get:16 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security/main amd64 Packages [4662 kB]
+#5 15.34 Get:17 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security/restricted amd64 Packages [8311 kB]
+#5 16.27 Get:18 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security/multiverse amd64 Packages [110 kB]
+#5 16.59 Fetched 50.3 MB in 15s (3313 kB/s)
+#5 16.59 Reading package lists...
+#5 18.98 Reading package lists...
+#5 21.10 Building dependency tree...
+#5 21.52 Reading state information...
+#5 22.14 procps is already the newest version (2:3.3.17-6ubuntu2.1).
+#5 22.14 The following additional packages will be installed:
+#5 22.14   ca-certificates-java fontconfig-config fonts-dejavu-core java-common
+#5 22.14   libasound2 libasound2-data libavahi-client3 libavahi-common-data
+#5 22.14   libavahi-common3 libbrotli1 libbsd0 libcups2 libcurl4 libdbus-1-3 libexpat1
+#5 22.14   libfontconfig1 libfreetype6 libglib2.0-0 libgraphite2-3 libharfbuzz0b
+#5 22.14   libjpeg-turbo8 libjpeg8 liblcms2-2 libldap-2.5-0 libmd0 libmpdec3
+#5 22.14   libnghttp2-14 libnspr4 libnss3 libpcsclite1 libpng16-16 libpsl5
+#5 22.14   libpython3-stdlib libpython3.10-minimal libpython3.10-stdlib libreadline8
+#5 22.14   librtmp1 libsasl2-2 libsasl2-modules-db libsqlite3-0 libssh-4 media-types
+#5 22.15   openssl python3-distutils python3-lib2to3 python3-minimal python3-pip-whl
+#5 22.15   python3-setuptools-whl python3.10 python3.10-minimal python3.10-venv
+#5 22.15   readline-common ucf
+#5 22.15 Suggested packages:
+#5 22.15   default-jre libasound2-plugins alsa-utils cups-common liblcms2-utils pcscd
+#5 22.15   libnss-mdns fonts-dejavu-extra fonts-ipafont-gothic fonts-ipafont-mincho
+#5 22.15   fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic python3-doc python3-tk
+#5 22.15   python3.10-doc binutils binfmt-support readline-doc
+#5 22.15 Recommended packages:
+#5 22.15   alsa-ucm-conf alsa-topology-conf dbus libglib2.0-data shared-mime-info
+#5 22.15   xdg-user-dirs libldap-common publicsuffix libsasl2-modules
+#5 22.49 The following NEW packages will be installed:
+#5 22.49   ca-certificates ca-certificates-java curl fontconfig-config
+#5 22.49   fonts-dejavu-core java-common less libasound2 libasound2-data
+#5 22.49   libavahi-client3 libavahi-common-data libavahi-common3 libbrotli1 libbsd0
+#5 22.49   libcups2 libcurl4 libdbus-1-3 libexpat1 libfontconfig1 libfreetype6
+#5 22.49   libglib2.0-0 libgraphite2-3 libharfbuzz0b libjpeg-turbo8 libjpeg8 liblcms2-2
+#5 22.49   libldap-2.5-0 libmd0 libmpdec3 libnghttp2-14 libnspr4 libnss3 libpcsclite1
+#5 22.49   libpng16-16 libpsl5 libpython3-stdlib libpython3.10-minimal
+#5 22.49   libpython3.10-stdlib libreadline8 librtmp1 libsasl2-2 libsasl2-modules-db
+#5 22.49   libsqlite3-0 libssh-4 media-types netcat-openbsd openjdk-17-jre-headless
+#5 22.49   openssl python3 python3-distutils python3-lib2to3 python3-minimal
+#5 22.49   python3-pip-whl python3-setuptools-whl python3-venv python3.10
+#5 22.49   python3.10-minimal python3.10-venv readline-common tini ucf
+#5 23.05 0 upgraded, 61 newly installed, 0 to remove and 19 not upgraded.
+#5 23.05 Need to get 67.5 MB of archives.
+#5 23.05 After this operation, 248 MB of additional disk space will be used.
+#5 23.05 Get:1 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libpython3.10-minimal amd64 
+3.10.12-1~22.04.19 [817 kB]
+#5 23.48 Get:2 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libexpat1 amd64 2.4.7-1ubuntu0.13 
+[104 kB]
+#5 24.15 Get:3 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 python3.10-minimal amd64 
+3.10.12-1~22.04.19 [2270 kB]
+#5 24.60 Get:4 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 python3-minimal amd64 
+3.10.6-1~22.04.1 [24.3 kB]
+#5 24.87 Get:5 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 media-types all 7.0.0 [25.5 kB]
+#5 25.21 Get:6 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libmpdec3 amd64 2.5.1-2build2 [86.8 kB]
+#5 25.55 Get:7 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 readline-common all 8.1.2-1 [53.5 kB]
+#5 25.98 Get:8 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libreadline8 amd64 8.1.2-1 [153 kB]
+#5 27.20 Get:9 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libsqlite3-0 amd64 
+3.37.2-2ubuntu0.10 [645 kB]
+#5 27.86 Get:10 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libpython3.10-stdlib amd64 
+3.10.12-1~22.04.19 [1851 kB]
+#5 28.44 Get:11 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 python3.10 amd64 
+3.10.12-1~22.04.19 [508 kB]
+#5 28.74 Get:12 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libpython3-stdlib amd64 
+3.10.6-1~22.04.1 [6812 B]
+#5 29.03 Get:13 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 python3 amd64 3.10.6-1~22.04.1 
+[22.8 kB]
+#5 29.58 Get:14 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 openssl amd64 3.0.2-0ubuntu1.31 
+[1185 kB]
+#5 30.08 Get:15 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 ca-certificates all 
+20261130ubuntu0.22.04.1 [131 kB]
+#5 30.51 Get:16 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 less amd64 590-1ubuntu0.22.04.3 
+[142 kB]
+#5 30.83 Get:17 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libmd0 amd64 1.0.4-1build1 [23.0 kB]
+#5 31.18 Get:18 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libbsd0 amd64 0.11.5-1 [44.8 kB]
+#5 31.58 Get:19 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security/main amd64 libdbus-1-3 amd64 
+1.12.20-2ubuntu4.3 [189 kB]
+#5 32.17 Get:20 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libglib2.0-0 amd64 
+2.72.4-0ubuntu2.11 [1469 kB]
+#5 32.58 Get:21 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 netcat-openbsd amd64 1.218-4ubuntu1 [39.4 
+kB]
+#5 32.99 Get:22 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 ucf all 3.0043 [56.1 kB]
+#5 33.37 Get:23 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libnghttp2-14 amd64 
+1.43.0-1ubuntu0.5 [77.0 kB]
+#5 33.81 Get:24 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libpng16-16 amd64 
+1.6.37-3ubuntu0.7 [192 kB]
+#5 34.13 Get:25 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libpsl5 amd64 0.21.0-1.2build2 [58.4 kB]
+#5 34.38 Get:26 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 java-common all 0.72build2 [6782 B]
+#5 34.66 Get:27 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libavahi-common-data amd64 
+0.8-5ubuntu5.5 [24.0 kB]
+#5 34.98 Get:28 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libavahi-common3 amd64 
+0.8-5ubuntu5.5 [23.9 kB]
+#5 35.32 Get:29 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libavahi-client3 amd64 
+0.8-5ubuntu5.5 [28.1 kB]
+#5 35.83 Get:30 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-security/main amd64 libcups2 amd64 
+2.4.1op1-1ubuntu4.24 [267 kB]
+#5 36.32 Get:31 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libbrotli1 amd64 1.0.9-2ubuntu0.1 
+[315 kB]
+#5 36.81 Get:32 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libfreetype6 amd64 
+2.11.1+dfsg-1ubuntu0.4 [388 kB]
+#5 37.59 Get:33 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 fonts-dejavu-core all 2.37-2build1 [1041 
+kB]
+#5 38.00 Get:34 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 fontconfig-config all 2.13.1-4.2ubuntu5 
+[29.1 kB]
+#5 38.46 Get:35 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libfontconfig1 amd64 2.13.1-4.2ubuntu5 
+[131 kB]
+#5 38.92 Get:36 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 liblcms2-2 amd64 
+2.12~rc1-2ubuntu0.1 [159 kB]
+#5 39.34 Get:37 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libjpeg-turbo8 amd64 2.1.2-0ubuntu1 [134 
+kB]
+#5 39.59 Get:38 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 libjpeg8 amd64 8c-2ubuntu10 [2264 B]
+#5 40.02 Get:39 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libnspr4 amd64 
+2:4.35-0ubuntu0.22.04.1 [119 kB]
+#5 41.75 Get:40 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libnss3 amd64 
+2:3.98-0ubuntu0.22.04.5 [1346 kB]
+#5 42.74 Get:41 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libasound2-data all 
+1.2.6.1-1ubuntu1.4 [19.4 kB]
+#5 43.67 Get:42 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libasound2 amd64 
+1.2.6.1-1ubuntu1.4 [391 kB]
+#5 44.08 Get:43 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libgraphite2-3 amd64 
+1.3.14-1ubuntu0.1 [71.6 kB]
+#5 44.64 Get:44 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libharfbuzz0b amd64 
+2.7.4-1ubuntu3.2 [353 kB]
+#5 44.95 Get:45 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libpcsclite1 amd64 1.9.5-3ubuntu1 
+[19.8 kB]
+#5 49.42 Get:46 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/universe amd64 openjdk-17-jre-headless amd64 
+17.0.21.1+2-1~22.04.1 [48.5 MB]
+#5 53.23 Get:47 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 ca-certificates-java all 
+20190909ubuntu1.5 [13.4 kB]
+#5 53.54 Get:48 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libsasl2-modules-db amd64 
+2.1.27+dfsg2-3ubuntu1.4 [20.6 kB]
+#5 53.89 Get:49 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libsasl2-2 amd64 
+2.1.27+dfsg2-3ubuntu1.4 [53.8 kB]
+#5 54.33 Get:50 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libldap-2.5-0 amd64 
+2.5.20+dfsg-0ubuntu0.22.04.1 [184 kB]
+#5 54.70 Get:51 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/main amd64 librtmp1 amd64 
+2.4+20151223.gitfa8646d.1-2build4 [58.2 kB]
+#5 55.14 Get:52 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libssh-4 amd64 
+0.9.6-2ubuntu0.22.04.9 [188 kB]
+#5 55.68 Get:53 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 libcurl4 amd64 7.81.0-1ubuntu1.30 
+[293 kB]
+#5 56.14 Get:54 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 curl amd64 7.81.0-1ubuntu1.30 [194 
+kB]
+#5 56.50 Get:55 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 python3-lib2to3 all 3.10.8-1~22.04 
+[77.6 kB]
+#5 56.96 Get:56 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/main amd64 python3-distutils all 
+3.10.8-1~22.04 [139 kB]
+#5 57.62 Get:57 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/universe amd64 python3-pip-whl all 
+22.0.2+dfsg-1ubuntu0.7 [1683 kB]
+#5 58.32 Get:58 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/universe amd64 python3-setuptools-whl all 
+59.6.0-1.2ubuntu0.22.04.3 [789 kB]
+#5 58.64 Get:59 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/universe amd64 python3.10-venv amd64 
+3.10.12-1~22.04.19 [5726 B]
+#5 58.89 Get:60 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy-updates/universe amd64 python3-venv amd64 
+3.10.6-1~22.04.1 [1042 B]
+#5 59.36 Get:61 http://mirrors.tuna.tsinghua.edu.cn/ubuntu jammy/universe amd64 tini amd64 0.19.0-1 [276 kB]
+#5 59.80 debconf: delaying package configuration, since apt-utils is not installed
+#5 59.88 Fetched 67.5 MB in 37s (1831 kB/s)
+#5 60.01 Selecting previously unselected package libpython3.10-minimal:amd64.
+#5 60.01 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4393 files and directories currently installed.)
+#5 60.09 Preparing to unpack .../libpython3.10-minimal_3.10.12-1~22.04.19_amd64.deb ...
+#5 60.11 Unpacking libpython3.10-minimal:amd64 (3.10.12-1~22.04.19) ...
+#5 60.46 Selecting previously unselected package libexpat1:amd64.
+#5 60.47 Preparing to unpack .../libexpat1_2.4.7-1ubuntu0.13_amd64.deb ...
+#5 60.53 Unpacking libexpat1:amd64 (2.4.7-1ubuntu0.13) ...
+#5 60.73 Selecting previously unselected package python3.10-minimal.
+#5 60.73 Preparing to unpack .../python3.10-minimal_3.10.12-1~22.04.19_amd64.deb ...
+#5 60.78 Unpacking python3.10-minimal (3.10.12-1~22.04.19) ...
+#5 61.08 Setting up libpython3.10-minimal:amd64 (3.10.12-1~22.04.19) ...
+#5 61.17 Setting up libexpat1:amd64 (2.4.7-1ubuntu0.13) ...
+#5 61.23 Setting up python3.10-minimal (3.10.12-1~22.04.19) ...
+#5 63.24 Selecting previously unselected package python3-minimal.
+#5 63.24 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 4697 files and directories currently installed.)
+#5 63.26 Preparing to unpack .../0-python3-minimal_3.10.6-1~22.04.1_amd64.deb ...
+#5 63.29 Unpacking python3-minimal (3.10.6-1~22.04.1) ...
+#5 63.43 Selecting previously unselected package media-types.
+#5 63.44 Preparing to unpack .../1-media-types_7.0.0_all.deb ...
+#5 63.46 Unpacking media-types (7.0.0) ...
+#5 63.67 Selecting previously unselected package libmpdec3:amd64.
+#5 63.67 Preparing to unpack .../2-libmpdec3_2.5.1-2build2_amd64.deb ...
+#5 63.69 Unpacking libmpdec3:amd64 (2.5.1-2build2) ...
+#5 63.84 Selecting previously unselected package readline-common.
+#5 63.84 Preparing to unpack .../3-readline-common_8.1.2-1_all.deb ...
+#5 63.86 Unpacking readline-common (8.1.2-1) ...
+#5 64.01 Selecting previously unselected package libreadline8:amd64.
+#5 64.01 Preparing to unpack .../4-libreadline8_8.1.2-1_amd64.deb ...
+#5 64.03 Unpacking libreadline8:amd64 (8.1.2-1) ...
+#5 64.28 Selecting previously unselected package libsqlite3-0:amd64.
+#5 64.28 Preparing to unpack .../5-libsqlite3-0_3.37.2-2ubuntu0.10_amd64.deb ...
+#5 64.31 Unpacking libsqlite3-0:amd64 (3.37.2-2ubuntu0.10) ...
+#5 64.53 Selecting previously unselected package libpython3.10-stdlib:amd64.
+#5 64.54 Preparing to unpack .../6-libpython3.10-stdlib_3.10.12-1~22.04.19_amd64.deb ...
+#5 64.57 Unpacking libpython3.10-stdlib:amd64 (3.10.12-1~22.04.19) ...
+#5 64.97 Selecting previously unselected package python3.10.
+#5 64.97 Preparing to unpack .../7-python3.10_3.10.12-1~22.04.19_amd64.deb ...
+#5 65.00 Unpacking python3.10 (3.10.12-1~22.04.19) ...
+#5 65.19 Selecting previously unselected package libpython3-stdlib:amd64.
+#5 65.20 Preparing to unpack .../8-libpython3-stdlib_3.10.6-1~22.04.1_amd64.deb ...
+#5 65.22 Unpacking libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+#5 65.38 Setting up python3-minimal (3.10.6-1~22.04.1) ...
+#5 65.86 Selecting previously unselected package python3.
+#5 65.86 (Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 5127 files and directories currently installed.)
+#5 65.92 Preparing to unpack .../00-python3_3.10.6-1~22.04.1_amd64.deb ...
+#5 65.99 Unpacking python3 (3.10.6-1~22.04.1) ...
+#5 66.12 Selecting previously unselected package openssl.
+#5 66.12 Preparing to unpack .../01-openssl_3.0.2-0ubuntu1.31_amd64.deb ...
+#5 66.15 Unpacking openssl (3.0.2-0ubuntu1.31) ...
+#5 66.36 Selecting previously unselected package ca-certificates.
+#5 66.37 Preparing to unpack .../02-ca-certificates_20261130ubuntu0.22.04.1_all.deb ...
+#5 66.39 Unpacking ca-certificates (20261130ubuntu0.22.04.1) ...
+#5 66.71 Selecting previously unselected package less.
+#5 66.71 Preparing to unpack .../03-less_590-1ubuntu0.22.04.3_amd64.deb ...
+#5 66.74 Unpacking less (590-1ubuntu0.22.04.3) ...
+#5 66.95 Selecting previously unselected package libmd0:amd64.
+#5 66.95 Preparing to unpack .../04-libmd0_1.0.4-1build1_amd64.deb ...
+#5 67.02 Unpacking libmd0:amd64 (1.0.4-1build1) ...
+#5 67.20 Selecting previously unselected package libbsd0:amd64.
+#5 67.21 Preparing to unpack .../05-libbsd0_0.11.5-1_amd64.deb ...
+#5 67.23 Unpacking libbsd0:amd64 (0.11.5-1) ...
+#5 67.37 Selecting previously unselected package libdbus-1-3:amd64.
+#5 67.37 Preparing to unpack .../06-libdbus-1-3_1.12.20-2ubuntu4.3_amd64.deb ...
+#5 67.39 Unpacking libdbus-1-3:amd64 (1.12.20-2ubuntu4.3) ...
+#5 67.61 Selecting previously unselected package libglib2.0-0:amd64.
+#5 67.62 Preparing to unpack .../07-libglib2.0-0_2.72.4-0ubuntu2.11_amd64.deb ...
+#5 67.65 Unpacking libglib2.0-0:amd64 (2.72.4-0ubuntu2.11) ...
+#5 67.88 Selecting previously unselected package netcat-openbsd.
+#5 67.88 Preparing to unpack .../08-netcat-openbsd_1.218-4ubuntu1_amd64.deb ...
+#5 67.90 Unpacking netcat-openbsd (1.218-4ubuntu1) ...
+#5 68.15 Selecting previously unselected package ucf.
+#5 68.15 Preparing to unpack .../09-ucf_3.0043_all.deb ...
+#5 68.18 Moving old data out of the way
+#5 68.18 Unpacking ucf (3.0043) ...
+#5 68.34 Selecting previously unselected package libnghttp2-14:amd64.
+#5 68.34 Preparing to unpack .../10-libnghttp2-14_1.43.0-1ubuntu0.5_amd64.deb ...
+#5 68.36 Unpacking libnghttp2-14:amd64 (1.43.0-1ubuntu0.5) ...
+#5 68.53 Selecting previously unselected package libpng16-16:amd64.
+#5 68.53 Preparing to unpack .../11-libpng16-16_1.6.37-3ubuntu0.7_amd64.deb ...
+#5 68.55 Unpacking libpng16-16:amd64 (1.6.37-3ubuntu0.7) ...
+#5 68.77 Selecting previously unselected package libpsl5:amd64.
+#5 68.78 Preparing to unpack .../12-libpsl5_0.21.0-1.2build2_amd64.deb ...
+#5 68.80 Unpacking libpsl5:amd64 (0.21.0-1.2build2) ...
+#5 68.97 Selecting previously unselected package java-common.
+#5 68.98 Preparing to unpack .../13-java-common_0.72build2_all.deb ...
+#5 69.00 Unpacking java-common (0.72build2) ...
+#5 69.19 Selecting previously unselected package libavahi-common-data:amd64.
+#5 69.19 Preparing to unpack .../14-libavahi-common-data_0.8-5ubuntu5.5_amd64.deb ...
+#5 69.21 Unpacking libavahi-common-data:amd64 (0.8-5ubuntu5.5) ...
+#5 69.40 Selecting previously unselected package libavahi-common3:amd64.
+#5 69.41 Preparing to unpack .../15-libavahi-common3_0.8-5ubuntu5.5_amd64.deb ...
+#5 69.43 Unpacking libavahi-common3:amd64 (0.8-5ubuntu5.5) ...
+#5 69.62 Selecting previously unselected package libavahi-client3:amd64.
+#5 69.62 Preparing to unpack .../16-libavahi-client3_0.8-5ubuntu5.5_amd64.deb ...
+#5 69.64 Unpacking libavahi-client3:amd64 (0.8-5ubuntu5.5) ...
+#5 69.79 Selecting previously unselected package libcups2:amd64.
+#5 69.79 Preparing to unpack .../17-libcups2_2.4.1op1-1ubuntu4.24_amd64.deb ...
+#5 69.82 Unpacking libcups2:amd64 (2.4.1op1-1ubuntu4.24) ...
+#5 69.99 Selecting previously unselected package libbrotli1:amd64.
+#5 69.99 Preparing to unpack .../18-libbrotli1_1.0.9-2ubuntu0.1_amd64.deb ...
+#5 70.04 Unpacking libbrotli1:amd64 (1.0.9-2ubuntu0.1) ...
+#5 70.22 Selecting previously unselected package libfreetype6:amd64.
+#5 70.22 Preparing to unpack .../19-libfreetype6_2.11.1+dfsg-1ubuntu0.4_amd64.deb ...
+#5 70.25 Unpacking libfreetype6:amd64 (2.11.1+dfsg-1ubuntu0.4) ...
+#5 70.40 Selecting previously unselected package fonts-dejavu-core.
+#5 70.40 Preparing to unpack .../20-fonts-dejavu-core_2.37-2build1_all.deb ...
+#5 70.43 Unpacking fonts-dejavu-core (2.37-2build1) ...
+#5 70.86 Selecting previously unselected package fontconfig-config.
+#5 70.86 Preparing to unpack .../21-fontconfig-config_2.13.1-4.2ubuntu5_all.deb ...
+#5 70.88 Unpacking fontconfig-config (2.13.1-4.2ubuntu5) ...
+#5 71.09 Selecting previously unselected package libfontconfig1:amd64.
+#5 71.10 Preparing to unpack .../22-libfontconfig1_2.13.1-4.2ubuntu5_amd64.deb ...
+#5 71.11 Unpacking libfontconfig1:amd64 (2.13.1-4.2ubuntu5) ...
+#5 71.37 Selecting previously unselected package liblcms2-2:amd64.
+#5 71.37 Preparing to unpack .../23-liblcms2-2_2.12~rc1-2ubuntu0.1_amd64.deb ...
+#5 71.39 Unpacking liblcms2-2:amd64 (2.12~rc1-2ubuntu0.1) ...
+#5 71.60 Selecting previously unselected package libjpeg-turbo8:amd64.
+#5 71.60 Preparing to unpack .../24-libjpeg-turbo8_2.1.2-0ubuntu1_amd64.deb ...
+#5 71.62 Unpacking libjpeg-turbo8:amd64 (2.1.2-0ubuntu1) ...
+#5 71.75 Selecting previously unselected package libjpeg8:amd64.
+#5 71.75 Preparing to unpack .../25-libjpeg8_8c-2ubuntu10_amd64.deb ...
+#5 71.79 Unpacking libjpeg8:amd64 (8c-2ubuntu10) ...
+#5 71.93 Selecting previously unselected package libnspr4:amd64.
+#5 71.93 Preparing to unpack .../26-libnspr4_2%3a4.35-0ubuntu0.22.04.1_amd64.deb ...
+#5 71.95 Unpacking libnspr4:amd64 (2:4.35-0ubuntu0.22.04.1) ...
+#5 72.09 Selecting previously unselected package libnss3:amd64.
+#5 72.09 Preparing to unpack .../27-libnss3_2%3a3.98-0ubuntu0.22.04.5_amd64.deb ...
+#5 72.11 Unpacking libnss3:amd64 (2:3.98-0ubuntu0.22.04.5) ...
+#5 72.56 Selecting previously unselected package libasound2-data.
+#5 72.56 Preparing to unpack .../28-libasound2-data_1.2.6.1-1ubuntu1.4_all.deb ...
+#5 72.59 Unpacking libasound2-data (1.2.6.1-1ubuntu1.4) ...
+#5 72.81 Selecting previously unselected package libasound2:amd64.
+#5 72.81 Preparing to unpack .../29-libasound2_1.2.6.1-1ubuntu1.4_amd64.deb ...
+#5 72.83 Unpacking libasound2:amd64 (1.2.6.1-1ubuntu1.4) ...
+#5 73.03 Selecting previously unselected package libgraphite2-3:amd64.
+#5 73.03 Preparing to unpack .../30-libgraphite2-3_1.3.14-1ubuntu0.1_amd64.deb ...
+#5 73.08 Unpacking libgraphite2-3:amd64 (1.3.14-1ubuntu0.1) ...
+#5 73.27 Selecting previously unselected package libharfbuzz0b:amd64.
+#5 73.27 Preparing to unpack .../31-libharfbuzz0b_2.7.4-1ubuntu3.2_amd64.deb ...
+#5 73.30 Unpacking libharfbuzz0b:amd64 (2.7.4-1ubuntu3.2) ...
+#5 73.48 Selecting previously unselected package libpcsclite1:amd64.
+#5 73.48 Preparing to unpack .../32-libpcsclite1_1.9.5-3ubuntu1_amd64.deb ...
+#5 73.50 Unpacking libpcsclite1:amd64 (1.9.5-3ubuntu1) ...
+#5 73.73 Selecting previously unselected package openjdk-17-jre-headless:amd64.
+#5 73.74 Preparing to unpack .../33-openjdk-17-jre-headless_17.0.21.1+2-1~22.04.1_amd64.deb ...
+#5 73.76 Unpacking openjdk-17-jre-headless:amd64 (17.0.21.1+2-1~22.04.1) ...
+#5 75.74 Selecting previously unselected package ca-certificates-java.
+#5 75.74 Preparing to unpack .../34-ca-certificates-java_20190909ubuntu1.5_all.deb ...
+#5 75.77 Unpacking ca-certificates-java (20190909ubuntu1.5) ...
+#5 75.90 Selecting previously unselected package libsasl2-modules-db:amd64.
+#5 75.90 Preparing to unpack .../35-libsasl2-modules-db_2.1.27+dfsg2-3ubuntu1.4_amd64.deb ...
+#5 75.92 Unpacking libsasl2-modules-db:amd64 (2.1.27+dfsg2-3ubuntu1.4) ...
+#5 76.08 Selecting previously unselected package libsasl2-2:amd64.
+#5 76.09 Preparing to unpack .../36-libsasl2-2_2.1.27+dfsg2-3ubuntu1.4_amd64.deb ...
+#5 76.11 Unpacking libsasl2-2:amd64 (2.1.27+dfsg2-3ubuntu1.4) ...
+#5 76.26 Selecting previously unselected package libldap-2.5-0:amd64.
+#5 76.26 Preparing to unpack .../37-libldap-2.5-0_2.5.20+dfsg-0ubuntu0.22.04.1_amd64.deb ...
+#5 76.28 Unpacking libldap-2.5-0:amd64 (2.5.20+dfsg-0ubuntu0.22.04.1) ...
+#5 76.46 Selecting previously unselected package librtmp1:amd64.
+#5 76.46 Preparing to unpack .../38-librtmp1_2.4+20151223.gitfa8646d.1-2build4_amd64.deb ...
+#5 76.48 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build4) ...
+#5 76.65 Selecting previously unselected package libssh-4:amd64.
+#5 76.65 Preparing to unpack .../39-libssh-4_0.9.6-2ubuntu0.22.04.9_amd64.deb ...
+#5 76.67 Unpacking libssh-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
+#5 76.82 Selecting previously unselected package libcurl4:amd64.
+#5 76.82 Preparing to unpack .../40-libcurl4_7.81.0-1ubuntu1.30_amd64.deb ...
+#5 76.85 Unpacking libcurl4:amd64 (7.81.0-1ubuntu1.30) ...
+#5 76.99 Selecting previously unselected package curl.
+#5 76.99 Preparing to unpack .../41-curl_7.81.0-1ubuntu1.30_amd64.deb ...
+#5 77.01 Unpacking curl (7.81.0-1ubuntu1.30) ...
+#5 77.18 Selecting previously unselected package python3-lib2to3.
+#5 77.18 Preparing to unpack .../42-python3-lib2to3_3.10.8-1~22.04_all.deb ...
+#5 77.20 Unpacking python3-lib2to3 (3.10.8-1~22.04) ...
+#5 77.42 Selecting previously unselected package python3-distutils.
+#5 77.42 Preparing to unpack .../43-python3-distutils_3.10.8-1~22.04_all.deb ...
+#5 77.44 Unpacking python3-distutils (3.10.8-1~22.04) ...
+#5 77.59 Selecting previously unselected package python3-pip-whl.
+#5 77.59 Preparing to unpack .../44-python3-pip-whl_22.0.2+dfsg-1ubuntu0.7_all.deb ...
+#5 77.62 Unpacking python3-pip-whl (22.0.2+dfsg-1ubuntu0.7) ...
+#5 77.77 Selecting previously unselected package python3-setuptools-whl.
+#5 77.78 Preparing to unpack .../45-python3-setuptools-whl_59.6.0-1.2ubuntu0.22.04.3_all.deb ...
+#5 77.80 Unpacking python3-setuptools-whl (59.6.0-1.2ubuntu0.22.04.3) ...
+#5 78.02 Selecting previously unselected package python3.10-venv.
+#5 78.02 Preparing to unpack .../46-python3.10-venv_3.10.12-1~22.04.19_amd64.deb ...
+#5 78.06 Unpacking python3.10-venv (3.10.12-1~22.04.19) ...
+#5 78.20 Selecting previously unselected package python3-venv.
+#5 78.20 Preparing to unpack .../47-python3-venv_3.10.6-1~22.04.1_amd64.deb ...
+#5 78.22 Unpacking python3-venv (3.10.6-1~22.04.1) ...
+#5 78.36 Selecting previously unselected package tini.
+#5 78.37 Preparing to unpack .../48-tini_0.19.0-1_amd64.deb ...
+#5 78.39 Unpacking tini (0.19.0-1) ...
+#5 78.62 Setting up media-types (7.0.0) ...
+#5 78.70 Setting up libgraphite2-3:amd64 (1.3.14-1ubuntu0.1) ...
+#5 78.79 Setting up liblcms2-2:amd64 (2.12~rc1-2ubuntu0.1) ...
+#5 78.85 Setting up python3-setuptools-whl (59.6.0-1.2ubuntu0.22.04.3) ...
+#5 78.90 Setting up libpsl5:amd64 (0.21.0-1.2build2) ...
+#5 78.96 Setting up java-common (0.72build2) ...
+#5 79.10 Setting up libglib2.0-0:amd64 (2.72.4-0ubuntu2.11) ...
+#5 79.17 No schema files found: doing nothing.
+#5 79.20 Setting up libbrotli1:amd64 (1.0.9-2ubuntu0.1) ...
+#5 79.29 Setting up libsqlite3-0:amd64 (3.37.2-2ubuntu0.10) ...
+#5 79.37 Setting up libnghttp2-14:amd64 (1.43.0-1ubuntu0.5) ...
+#5 79.44 Setting up less (590-1ubuntu0.22.04.3) ...
+#5 79.55 Setting up libsasl2-modules-db:amd64 (2.1.27+dfsg2-3ubuntu1.4) ...
+#5 79.61 Setting up libasound2-data (1.2.6.1-1ubuntu1.4) ...
+#5 79.71 Setting up libnspr4:amd64 (2:4.35-0ubuntu0.22.04.1) ...
+#5 79.80 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2build4) ...
+#5 79.88 Setting up libavahi-common-data:amd64 (0.8-5ubuntu5.5) ...
+#5 79.94 Setting up libdbus-1-3:amd64 (1.12.20-2ubuntu4.3) ...
+#5 80.01 Setting up libpng16-16:amd64 (1.6.37-3ubuntu0.7) ...
+#5 80.10 Setting up tini (0.19.0-1) ...
+#5 80.16 Setting up fonts-dejavu-core (2.37-2build1) ...
+#5 80.49 Setting up libpcsclite1:amd64 (1.9.5-3ubuntu1) ...
+#5 80.55 Setting up ucf (3.0043) ...
+#5 80.81 Setting up libjpeg-turbo8:amd64 (2.1.2-0ubuntu1) ...
+#5 80.87 Setting up libsasl2-2:amd64 (2.1.27+dfsg2-3ubuntu1.4) ...
+#5 80.94 Setting up libssh-4:amd64 (0.9.6-2ubuntu0.22.04.9) ...
+#5 81.00 Setting up libmd0:amd64 (1.0.4-1build1) ...
+#5 81.06 Setting up libasound2:amd64 (1.2.6.1-1ubuntu1.4) ...
+#5 81.12 Setting up libmpdec3:amd64 (2.5.1-2build2) ...
+#5 81.18 Setting up openssl (3.0.2-0ubuntu1.31) ...
+#5 81.28 Setting up libbsd0:amd64 (0.11.5-1) ...
+#5 81.34 Setting up readline-common (8.1.2-1) ...
+#5 81.42 Setting up libjpeg8:amd64 (8c-2ubuntu10) ...
+#5 81.49 Setting up fontconfig-config (2.13.1-4.2ubuntu5) ...
+#5 82.63 Setting up libreadline8:amd64 (8.1.2-1) ...
+#5 82.71 Setting up netcat-openbsd (1.218-4ubuntu1) ...
+#5 82.78 update-alternatives: using /bin/nc.openbsd to provide /bin/nc (nc) in auto mode
+#5 82.78 update-alternatives: warning: skip creation of /usr/share/man/man1/nc.1.gz because associated file 
+/usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+#5 82.78 update-alternatives: warning: skip creation of /usr/share/man/man1/netcat.1.gz because associated file 
+/usr/share/man/man1/nc_openbsd.1.gz (of link group nc) doesn't exist
+#5 82.82 Setting up libavahi-common3:amd64 (0.8-5ubuntu5.5) ...
+#5 82.89 Setting up libnss3:amd64 (2:3.98-0ubuntu0.22.04.5) ...
+#5 82.94 Setting up libldap-2.5-0:amd64 (2.5.20+dfsg-0ubuntu0.22.04.1) ...
+#5 83.00 Setting up libpython3.10-stdlib:amd64 (3.10.12-1~22.04.19) ...
+#5 83.06 Setting up ca-certificates (20261130ubuntu0.22.04.1) ...
+#5 84.18 Clearing symlinks in /etc/ssl/certs...
+#5 84.18 done.
+#5 84.18 Updating certificates in /etc/ssl/certs...
+#5 85.62 112 added, 0 removed; done.
+#5 85.79 Setting up libfreetype6:amd64 (2.11.1+dfsg-1ubuntu0.4) ...
+#5 85.87 Setting up libcurl4:amd64 (7.81.0-1ubuntu1.30) ...
+#5 85.93 Setting up libharfbuzz0b:amd64 (2.7.4-1ubuntu3.2) ...
+#5 86.01 Setting up curl (7.81.0-1ubuntu1.30) ...
+#5 86.07 Setting up libfontconfig1:amd64 (2.13.1-4.2ubuntu5) ...
+#5 86.19 Setting up libavahi-client3:amd64 (0.8-5ubuntu5.5) ...
+#5 86.26 Setting up libpython3-stdlib:amd64 (3.10.6-1~22.04.1) ...
+#5 86.31 Setting up python3.10 (3.10.12-1~22.04.19) ...
+#5 87.49 Setting up python3-pip-whl (22.0.2+dfsg-1ubuntu0.7) ...
+#5 87.61 Setting up python3 (3.10.6-1~22.04.1) ...
+#5 87.89 Setting up libcups2:amd64 (2.4.1op1-1ubuntu4.24) ...
+#5 87.98 Setting up python3-lib2to3 (3.10.8-1~22.04) ...
+#5 88.32 Setting up python3-distutils (3.10.8-1~22.04) ...
+#5 88.76 Setting up python3.10-venv (3.10.12-1~22.04.19) ...
+#5 88.93 Setting up python3-venv (3.10.6-1~22.04.1) ...
+#5 89.01 Setting up openjdk-17-jre-headless:amd64 (17.0.21.1+2-1~22.04.1) ...
+#5 89.62 update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/java to provide /usr/bin/java (java) in 
+auto mode
+#5 89.65 update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage 
+(jpackage) in auto mode
+#5 89.66 update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/keytool to provide /usr/bin/keytool 
+(keytool) in auto mode
+#5 89.68 update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry 
+(rmiregistry) in auto mode
+#5 89.71 update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in 
+auto mode
+#5 89.77 Setting up ca-certificates-java (20190909ubuntu1.5) ...
+#5 89.94 head: cannot open '/etc/ssl/certs/java/cacerts' for reading: No such file or directory
+#5 90.43 Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
+#5 90.45 Adding debian:SZAFIR_ROOT_CA2.pem
+#5 90.46 Adding debian:e-Szigno_Root_CA_2017.pem
+#5 90.47 Adding debian:SECOM_TLS_ECC_Root_CA_2024.pem
+#5 90.48 Adding debian:SecureSign_Root_CA14.pem
+#5 90.49 Adding debian:BJCA_Global_Root_CA2.pem
+#5 90.50 Adding debian:UCA_Global_G2_Root.pem
+#5 90.52 Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
+#5 90.53 Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
+#5 90.54 Adding debian:SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
+#5 90.55 Adding debian:TWCA_Global_Root_CA.pem
+#5 90.57 Adding debian:GlobalSign_Root_R46.pem
+#5 90.57 Adding debian:TrustAsia_TLS_ECC_Root_CA.pem
+#5 90.59 Adding debian:Certum_Trusted_Network_CA_2.pem
+#5 90.62 Adding debian:OISTE_Server_Root_RSA_G1.pem
+#5 90.63 Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
+#5 90.65 Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
+#5 90.66 Adding debian:DigiCert_Assured_ID_Root_G3.pem
+#5 90.69 Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
+#5 90.71 Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
+#5 90.71 Adding debian:Certum_EC-384_CA.pem
+#5 90.71 Adding debian:SecureSign_Root_CA15.pem
+#5 90.73 Adding debian:vTrus_Root_CA.pem
+#5 90.74 Adding debian:COMODO_RSA_Certification_Authority.pem
+#5 90.75 Adding debian:TrustAsia_Global_Root_CA_G4.pem
+#5 90.77 Adding debian:CFCA_EV_ROOT.pem
+#5 90.78 Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
+#5 90.79 Adding debian:NAVER_Global_Root_Certification_Authority.pem
+#5 90.80 Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
+#5 90.82 Adding debian:SECOM_TLS_RSA_Root_CA_2024.pem
+#5 90.84 Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
+#5 90.85 Adding debian:USERTrust_RSA_Certification_Authority.pem
+#5 90.86 Adding debian:Amazon_Root_CA_3.pem
+#5 90.87 Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
+#5 90.89 Adding debian:ISRG_Root_X2.pem
+#5 90.90 Adding debian:certSIGN_Root_CA_G2.pem
+#5 90.92 Adding debian:GTS_Root_R1.pem
+#5 90.93 Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
+#5 90.94 Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
+#5 90.95 Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
+#5 90.97 Adding debian:TunTrust_Root_CA.pem
+#5 90.98 Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
+#5 91.01 Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
+#5 91.03 Adding debian:NetLock_Arany_=Class_Gold=_F┼ætan├║s├¡tv├íny.pem
+#5 91.05 Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
+#5 91.05 Adding debian:OISTE_Server_Root_ECC_G1.pem
+#5 91.06 Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
+#5 91.08 Adding debian:TrustAsia_Global_Root_CA_G3.pem
+#5 91.09 Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
+#5 91.09 Adding debian:UCA_Extended_Validation_Root.pem
+#5 91.10 Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
+#5 91.12 Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
+#5 91.13 Adding debian:Telia_Root_CA_v2.pem
+#5 91.14 Adding debian:GlobalSign_Root_CA_-_R3.pem
+#5 91.15 Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
+#5 91.16 Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
+#5 91.17 Adding debian:IdenTrust_Commercial_Root_CA_1.pem
+#5 91.18 Adding debian:vTrus_ECC_Root_CA.pem
+#5 91.19 Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
+#5 91.20 Adding debian:DigiCert_Global_Root_G2.pem
+#5 91.21 Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
+#5 91.22 Adding debian:Hongkong_Post_Root_CA_3.pem
+#5 91.23 Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
+#5 91.23 Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
+#5 91.24 Adding debian:TWCA_Root_Certification_Authority.pem
+#5 91.26 Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
+#5 91.27 Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
+#5 91.27 Adding debian:USERTrust_ECC_Certification_Authority.pem
+#5 91.28 Adding debian:Certainly_Root_R1.pem
+#5 91.29 Adding debian:ISRG_Root_X1.pem
+#5 91.30 Adding debian:Actalis_Authentication_Root_CA.pem
+#5 91.31 Adding debian:QuoVadis_Root_CA_2_G3.pem
+#5 91.32 Adding debian:e-Szigno_TLS_Root_CA_2023.pem
+#5 91.33 Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
+#5 91.34 Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
+#5 91.35 Adding debian:TWCA_CYBER_Root_CA.pem
+#5 91.36 Adding debian:DigiCert_Assured_ID_Root_G2.pem
+#5 91.37 Adding debian:Security_Communication_ECC_RootCA1.pem
+#5 91.37 Adding debian:Amazon_Root_CA_4.pem
+#5 91.38 Adding debian:GTS_Root_R4.pem
+#5 91.38 Adding debian:BJCA_Global_Root_CA1.pem
+#5 91.39 Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
+#5 91.40 Adding debian:Amazon_Root_CA_1.pem
+#5 91.40 Adding debian:Certum_Trusted_Network_CA.pem
+#5 91.42 Adding debian:HiPKI_Root_CA_-_G1.pem
+#5 91.42 Adding debian:Certainly_Root_E1.pem
+#5 91.44 Adding debian:Certum_Trusted_Root_CA.pem
+#5 91.45 Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
+#5 91.45 Adding debian:DigiCert_Global_Root_G3.pem
+#5 91.46 Adding debian:GlobalSign_Root_CA_-_R6.pem
+#5 91.47 Adding debian:ANF_Secure_Server_Root_CA.pem
+#5 91.48 Adding debian:GTS_Root_R3.pem
+#5 91.49 Adding debian:GlobalSign_Root_E46.pem
+#5 91.50 Adding debian:ACCVRAIZ1.pem
+#5 91.51 Adding debian:Telia_RSA_TLS_Root_CA_v3.pem
+#5 91.52 Adding debian:TrustAsia_TLS_RSA_Root_CA.pem
+#5 91.53 Adding debian:COMODO_ECC_Certification_Authority.pem
+#5 91.53 Adding debian:Izenpe.com.pem
+#5 91.55 Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
+#5 91.56 Adding debian:CA_Disig_Root_R2.pem
+#5 91.56 Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
+#5 91.57 Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
+#5 91.58 Adding debian:Telia_EC_TLS_Root_CA_v3.pem
+#5 91.58 Adding debian:AC_RAIZ_FNMT-RCM.pem
+#5 91.60 Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
+#5 91.60 Adding debian:DigiCert_Trusted_Root_G4.pem
+#5 91.61 Adding debian:Security_Communication_RootCA2.pem
+#5 91.62 Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
+#5 91.64 Adding debian:Amazon_Root_CA_2.pem
+#5 91.64 Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
+#5 91.66 Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
+#5 91.66 Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
+#5 91.75 done.
+#5 91.80 Processing triggers for libc-bin (2.35-0ubuntu3.18) ...
+#5 91.99 Processing triggers for ca-certificates (20261130ubuntu0.22.04.1) ...
+#5 92.04 Updating certificates in /etc/ssl/certs...
+#5 93.22 0 added, 0 removed; done.
+#5 93.22 Running hooks in /etc/ca-certificates/update.d...
+#5 93.23 
+#5 93.72 done.
+#5 93.72 done.
+#5 94.10 openjdk version "17.0.21.1" 2026-11-17
+#5 94.10 OpenJDK Runtime Environment (build 17.0.21.1+2-1-22.04.1-Ubuntu)
+#5 94.20 Python 3.10.12
+#5 DONE 99.3s
+
+#6 exporting to image
+#6 exporting layers
+#6 exporting layers 20.4s done
+#6 exporting manifest sha256:09f01495e3ccae20c60db9043ccae3eea4d9c59d30acda46d82c1e0c8a5f94f8
+#6 exporting manifest sha256:09f01495e3ccae20c60db9043ccae3eea4d9c59d30acda46d82c1e0c8a5f94f8 0.2s done
+#6 exporting config sha256:6288e0505dc9c5a4f522041a23a151f4af71de5f2387cb4bdcddb53af899b64e
+#6 exporting config sha256:6288e0505dc9c5a4f522041a23a151f4af71de5f2387cb4bdcddb53af899b64e 0.2s done
+#6 exporting attestation manifest sha256:70ba96535287edee11831c8d4dc843b08f233821d37b8a41d82587a2d3815c54
+#6 exporting attestation manifest sha256:70ba96535287edee11831c8d4dc843b08f233821d37b8a41d82587a2d3815c54 0.1s done
+#6 exporting manifest list sha256:76d7e08d5dbda0b9c010499d58eaafb050993f90b81b8dc0327f539a3d736bf3 0.1s done
+#6 naming to docker.io/sctp/base-jre17:1.0 0.0s done
+#6 unpacking to docker.io/sctp/base-jre17:1.0
+#6 unpacking to docker.io/sctp/base-jre17:1.0 6.9s done
+#6 DONE 28.2s

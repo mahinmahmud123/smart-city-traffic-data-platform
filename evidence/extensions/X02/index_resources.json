@@ -1,0 +1,9 @@
+{
+    "timestamp_utc":  "2026-12-18T01:13:50.9858445Z",
+    "elapsed_seconds":  22.86,
+    "host_free_ram_gib":  1.6,
+    "disk_free_gib":  21.79,
+    "embedding_model":  "BAAI/bge-small-en-v1.5",
+    "db_path":  "data/extensions/discovery/qdrant_local",
+    "manifest":  "outputs/extensions/discovery/index_manifest.json"
+}

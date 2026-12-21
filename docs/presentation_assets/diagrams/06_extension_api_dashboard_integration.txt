@@ -1,0 +1,10 @@
+ verified core artifacts                     local extension outputs
+ (HDFS /silver, read-back copies,   +---------------------------------------+
+  contracts, reports, benchmarks,   | X01 graph builder  -> outputs/extensions/graph/
+  evidence)                         | X02 discovery      -> persistent local Qdrant
+        |                           | X03 FastAPI (127.0.0.1:8000) <- extension pages
+        +---------------------------+---------------------------------------+
+                                    |
+                                    v
+             Streamlit dashboard (127.0.0.1:8501): pages 1-5 core,
+             page 6 graph artifacts, pages 7-8 via REST API

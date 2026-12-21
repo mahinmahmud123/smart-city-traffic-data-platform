@@ -1,0 +1,29 @@
+2026-12-16 10:50:11,375 INFO sctp.streaming.replay_producer Exporting /silver/uci_traffic_clean from HDFS via container sctp-student-namenode-1
+2026-12-16 10:50:27,634 INFO sctp.streaming.replay_producer Loaded 1000 genuine Silver events offsets [12000, 12999) replay_id=02c24d6b9c680d841b50b8f6
+2026-12-16 10:50:27,685 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: connecting to localhost:29092 [('::1', 29092, 0, 0) IPv6]
+2026-12-16 10:50:27,686 INFO kafka.conn Probing node bootstrap-0 broker version
+2026-12-16 10:50:27,688 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: Connection complete.
+2026-12-16 10:50:27,824 INFO kafka.conn Broker version identified as 2.6.0
+2026-12-16 10:50:27,824 INFO kafka.conn Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-12-16 10:50:27,825 INFO kafka.conn Probing node bootstrap-0 broker version
+2026-12-16 10:50:27,933 INFO kafka.conn Broker version identified as 2.6.0
+2026-12-16 10:50:27,934 INFO kafka.conn Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-12-16 10:50:27,952 INFO kafka.conn <BrokerConnection node_id=1 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: connecting to localhost:29092 [('::1', 29092, 0, 0) IPv6]
+2026-12-16 10:50:27,953 INFO kafka.conn Probing node 1 broker version
+2026-12-16 10:50:27,953 INFO kafka.conn <BrokerConnection node_id=1 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: Connection complete.
+2026-12-16 10:50:27,954 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connected> [IPv6 ('::1', 29092, 0, 0)]>: Closing connection. 
+2026-12-16 10:50:28,063 INFO kafka.conn Broker version identified as 2.6.0
+2026-12-16 10:50:28,063 INFO kafka.conn Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-12-16 10:50:28,071 INFO kafka.conn <BrokerConnection node_id=1 host=localhost:29092 <connected> [IPv6 ('::1', 29092, 0, 0)]>: Closing connection. 
+2026-12-16 10:50:28,077 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: connecting to localhost:29092 [('::1', 29092, 0, 0) IPv6]
+2026-12-16 10:50:28,078 INFO kafka.conn Probing node bootstrap-0 broker version
+2026-12-16 10:50:28,079 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: Connection complete.
+2026-12-16 10:50:28,186 INFO kafka.conn Broker version identified as 2.6.0
+2026-12-16 10:50:28,186 INFO kafka.conn Set configuration api_version=(2, 6, 0) to skip auto check_version requests on startup
+2026-12-16 10:50:28,189 INFO sctp.streaming.replay_producer Producing 1000 genuine events + 0 injected test records to traffic.events at rate 1000/s
+2026-12-16 10:50:28,219 INFO kafka.conn <BrokerConnection node_id=1 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: connecting to localhost:29092 [('::1', 29092, 0, 0) IPv6]
+2026-12-16 10:50:28,219 INFO kafka.conn <BrokerConnection node_id=1 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: Connection complete.
+2026-12-16 10:50:28,222 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connected> [IPv6 ('::1', 29092, 0, 0)]>: Closing connection. 
+2026-12-16 10:50:29,804 INFO kafka.producer.kafka Closing the Kafka producer with 4294967.0 secs timeout.
+2026-12-16 10:50:29,806 INFO kafka.conn <BrokerConnection node_id=1 host=localhost:29092 <connected> [IPv6 ('::1', 29092, 0, 0)]>: Closing connection. 
+2026-12-16 10:50:29,809 INFO sctp.streaming.replay_producer Producer finished: acked=1000 failed=0 injected=0

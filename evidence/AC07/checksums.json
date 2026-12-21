@@ -1,0 +1,91 @@
+{
+  "generated_at_utc": "2026-12-16T03:54:03.800248Z",
+  "hash_algorithm": "SHA-256",
+  "products": {
+    "road_image_manifest_v1": {
+      "dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "road_image_manifest_v1.parquet",
+          "sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+          "size_bytes": 669101
+        }
+      ],
+      "hdfs_path": "/gold/products/road_image_manifest_v1",
+      "sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+      "total_bytes": 669101
+    },
+    "traffic_features_v1": {
+      "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "temporal_split=test/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+          "sha256": "ec91ae9bb92bd6382221962f63e91d0681cb6093e9f9b67a86c95b6e1c815a34",
+          "size_bytes": 119791
+        },
+        {
+          "relative_path": "temporal_split=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+          "sha256": "9edb8891420dbf09a1977d7cc9131b5aa8a9e8a5fe99a181841597d5278f6087",
+          "size_bytes": 365723
+        }
+      ],
+      "hdfs_path": "/gold/products/traffic_features_v1",
+      "sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "total_bytes": 485514
+    },
+    "traffic_hourly_v1": {
+      "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "direction=westbound/part-00000-51cd3343-a212-4134-9149-a2aa64530ff2.c000.snappy.parquet",
+          "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+          "size_bytes": 389879
+        }
+      ],
+      "hdfs_path": "/gold/products/traffic_hourly_v1",
+      "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+      "total_bytes": 389879
+    },
+    "traffic_window_metrics_v1": {
+      "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "traffic_window_metrics_v1.parquet",
+          "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+          "size_bytes": 208211
+        }
+      ],
+      "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+      "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "total_bytes": 208211
+    }
+  },
+  "streaming_staging_source": {
+    "hdfs_path": "/gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet",
+    "local_materialization_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "preserved": true,
+    "published_product_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "sha256_post_publication": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "sha256_pre_publication": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "generated_at_utc": "2026-12-16T12:44:53.533719Z",
+  "inventory_version": "1.0.0",
+  "notes": [
+    "Counts are reported per source and are never summed across incompatible grains.",
+    "Taxi trips are not road-sensor counts; KITTI labels are not images."
+  ],
+  "source_count": 4,
+  "sources": [
+    {
+      "acquisition_pattern": "file-based batch download (ZIP containing one CSV)",
+      "acquisition_status": "success",
+      "coverage": {
+        "first_timestamp_local": "2012-10-02 09:00:00",
+        "last_timestamp_local": "2018-09-30 23:00:00",
+        "spatial": "I-94 westbound, ATR station 301 between Minneapolis and St Paul, Minnesota",
+        "timezone": "Local CST per UCI documentation; this project applies a fixed UTC-06:00 interpretation and retains the original timestamp text."
+      },
+      "distinct_business_records": null,
+      "known_limitations": [
+        "One road segment and direction only; not a city-wide network.",
+        "CST handling is a documented fixed-offset interpretation, not a full tz database reconstruction.",
+        "Bundled weather columns are part of the UCI file and are not an independent API ingestion."
+      ],
+      "license": "CC BY 4.0",
+      "official_page": "https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+      "retrieved_at_utc": "2026-12-16T12:44:27.479226Z",
+      "row_count": 48204,
+      "schema_field_count": 9,
+      "source_id": "uci_metro_traffic",
+      "source_name": "UCI Metro Interstate Traffic Volume"
+    },
+    {
+      "acquisition_pattern": "independent HTTP API request (JSON, reanalysis archive)",
+      "acquisition_status": "success",
+      "coverage": {
+        "first_timestamp_local": "2012-10-02T00:00",
+        "last_timestamp_local": "2018-09-30T23:00",
+        "spatial_resolution_note": "Reanalysis grid point nearest the requested coordinate.",
+        "timezone": "America/Chicago"
+      },
+      "distinct_business_records": null,
+      "known_limitations": [
+        "Model/grid resolution changes over time and is not a station measurement.",
+        "Requested coordinates are a reference point, not the sensor location.",
+        "API terms must be rechecked before redistribution."
+      ],
+      "license": "Open-Meteo data are provided under the current Open-Meteo terms (non-commercial API use; review before publication).",
+      "official_page": "https://open-meteo.com/en/docs/historical-weather-api",
+      "retrieved_at_utc": "2026-12-16T12:44:28.254769Z",
+      "row_count": 52560,
+      "schema_field_count": 9,
+      "source_id": "open_meteo_archive",
+      "source_name": "Open-Meteo Historical Weather API"
+    },
+    {
+      "acquisition_pattern": "file-based Parquet batch download",
+      "acquisition_status": "success",
+      "coverage": {
+        "max_timestamp": "2024-02-01T00:01:15",
+        "min_timestamp": "2002-12-31T22:59:39",
+        "null_time_values": 0,
+        "spatial": "NYC taxi zones (PULocationID / DOLocationID)",
+        "time_column": "tpep_pickup_datetime"
+      },
+      "distinct_business_records": null,
+      "known_limitations": [
+        "TLC states that trip data are supplied by technology providers and are not guaranteed accurate.",
+        "Location IDs reference the TLC taxi zone lookup, not the I-94 corridor.",
+        "The file is a single month (not a complete year)."
+      ],
+      "license": "NYC TLC Trip Record Data; NYC.gov terms of use. Not created by TLC; no accuracy warranty.",
+      "official_page": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+      "retrieved_at_utc": "2026-12-16T12:44:28.309555Z",
+      "row_count": 2964624,
+      "schema_field_count": 19,
+      "source_id": "nyc_tlc_trips",
+      "source_name": "NYC TLC Yellow Taxi Trip Records"
+    },
+    {
+      "acquisition_pattern": "official label archives (file download); images require registration",
+      "acquisition_status": "partial_metadata_only",
+      "coverage": {
+        "expected_images": 7481,
+        "images_downloaded": 0,
+        "label_files_acquired": 7481,
+        "spatial": "Karlsruhe, Germany (KITTI driving scenes)",
+        "split": "training"
+      },
+      "distinct_business_records": null,
+      "known_limitations": [
+        "Only label metadata is acquired; no image pixels are downloaded or redistributed.",
+        "The official image archive is 12 GB and the KITTI site requires registered access.",
+        "Image-level size/format/hash fields remain null until a licensed local copy exists.",
+        "This manifest is not a claim that CV training data are available in the submission."
+      ],
+      "license": "KITTI benchmarks are for research use. Image download and benchmark submission require registration. Only label metadata is acquired here; image pixels are not redistributed.",
+      "official_page": "https://www.cvlibs.net/datasets/kitti/eval_object.php",
+      "retrieved_at_utc": "2026-12-16T12:44:29.999607Z",
+      "row_count": 7481,
+      "schema_field_count": 0,
+      "source_id": "kitti_object_detection",
+      "source_name": "KITTI Object Detection"
+    }
+  ]
+}

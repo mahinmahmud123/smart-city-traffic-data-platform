@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-12-19T01:22:58Z",
+  "width": 1920,
+  "height": 1080,
+  "capture_mode": "viewport screenshot at 1920x1080 with expanded sidebar and closed expanders",
+  "captures": [
+    {
+      "file": "overview.png",
+      "page": "Overview",
+      "url": "http://127.0.0.1:8501/?page=Overview",
+      "wait_text": "sources and ingestion coverage",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 499458,
+      "sha256": "c5c2d35655ccd3b920db7c2366369132315ae256326cebaa6b18e417ab63324a",
+      "captured_at_utc": "2026-12-19T01:23:11Z"
+    },
+    {
+      "file": "traffic_analytics.png",
+      "page": "Traffic Analytics",
+      "url": "http://127.0.0.1:8501/?page=Traffic%20Analytics",
+      "wait_text": "temporal & filter workspace",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 447692,
+      "sha256": "eaf7ea5f99f5df64c5cf1945c16a390e930470a3883969d574bc887eb40fd5c2",
+      "captured_at_utc": "2026-12-19T01:23:39Z"
+    },
+    {
+      "file": "streaming_analytics.png",
+      "page": "Streaming Analytics",
+      "url": "http://127.0.0.1:8501/?page=Streaming%20Analytics",
+      "wait_text": "historical kafka / flink event replay",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 537612,
+      "sha256": "f2b97f65fd598d8525d3fbd3365650fcf42ba753bb62a57b33341ec19e151cf9",
+      "captured_at_utc": "2026-12-19T01:23:53Z"
+    },
+    {
+      "file": "data_products.png",
+      "page": "Data Products",
+      "url": "http://127.0.0.1:8501/?page=Data%20Products",
+      "wait_text": "official t07 product cards (exactly four)",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 521668,
+      "sha256": "290531255dbe49ffe6557b58012bd0ac368f2e73c4095ebc551d547aaa8c87c6",
+      "captured_at_utc": "2026-12-19T01:24:07Z"
+    },
+    {
+      "file": "quality_performance.png",
+      "page": "Quality & Performance",
+      "url": "http://127.0.0.1:8501/?page=Quality%20%26%20Performance",
+      "wait_text": "source reconciliation and quality rules",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 376119,
+      "sha256": "1cdf7e5cfd72982ade6ec185290e2f655cbf7db46fdf06bf48c1f1338bfc3ac1",
+      "captured_at_utc": "2026-12-19T01:24:21Z"
+    },
+    {
+      "file": "mobility_graph_analytics.png",
+      "page": "Mobility Graph Analytics",
+      "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+      "wait_text": "interactive force-layout graph",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 452288,
+      "sha256": "1ad058470fa26711bf52dcaa274d529ee68b337b5b7c8322da8db84e55e33879",
+      "captured_at_utc": "2026-12-19T01:24:36Z"
+    },
+    {
+      "file": "semantic_data_discovery.png",
+      "page": "Semantic Data Discovery",
+      "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+      "wait_text": "recorded retrieval evaluation",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 430747,
+      "sha256": "f864dbee5601314b2393d881c04575488672224d57e190cd4d06cdae7a21c9c1",
+      "captured_at_utc": "2026-12-19T01:24:48Z"
+    },
+    {
+      "file": "api_explorer.png",
+      "page": "API Explorer",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "live responses from the local service",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 463947,
+      "sha256": "113ac01d2e8b22b04b548d68b383dc953dcf25d22a6c451bb85532c87c5824f2",
+      "captured_at_utc": "2026-12-19T01:24:59Z"
+    }
+  ]
+}

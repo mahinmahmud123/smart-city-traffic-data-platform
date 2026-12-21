@@ -1,0 +1,6 @@
+sctp/dashboard:1.0 | 830258a2340f | 1.28GB
+sctp/flink:1.20.5 | 3083529adaf9 | 2.58GB
+sctp/kafka:4.4.0 | 822b03fad832 | 747MB
+sctp/spark:4.3.0 | 57f319a800ac | 1.66GB
+sctp/hadoop:3.5.0 | a9f21d8c60ed | 2.41GB
+sctp/base-jre17:1.0 | e7d745da20b5 | 470MB

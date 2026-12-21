@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-12-21T02:31:07.8935824Z",
+  "project_root": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015",
+  "docker": {
+    "engine_running": true,
+    "server_version": "29.9.3",
+    "context": "desktop-linux"
+  },
+  "containers": [
+    "sctp-student-flink-jobmanager-1 | Exited (137) 4 days ago",
+    "sctp-student-flink-taskmanager-1 | Exited (137) 4 days ago",
+    "sctp-student-kafka-1 | Exited (137) 4 days ago",
+    "sctp-student-spark-worker1-1 | Exited (143) 5 days ago",
+    "sctp-student-spark-master-1 | Exited (143) 5 days ago",
+    "sctp-student-namenode-1 | Up 12 minutes (healthy)",
+    "sctp-student-datanode1-1 | Up 12 minutes",
+    "sctp-student-datanode2-1 | Up 12 minutes",
+    "sctp-student-datanode3-1 | Up 12 minutes"
+  ],
+  "hdfs": {
+    "healthy": true,
+    "safemode": "Safe mode is OFF",
+    "live_datanodes": 3
+  },
+  "spark": {
+    "master_running": false,
+    "worker_running": false,
+    "alive_workers": 0,
+    "cores": 0,
+    "url": "http://localhost:18080/"
+  },
+  "streaming": {
+    "kafka_running": false,
+    "jobmanager_running": false,
+    "taskmanager_running": false,
+    "taskmanagers": 0,
+    "flink_url": "http://localhost:18083/"
+  },
+  "api": {
+    "healthy": true,
+    "url": "http://127.0.0.1:8000",
+    "docs": "http://127.0.0.1:8000/docs",
+    "payload": {
+      "api_version": "v1",
+      "generated_at_utc": "2026-12-21T02:31:06.510824Z",
+      "data": {
+        "service": "sctp-rest-api",
+        "version": "1.0.0",
+        "api_version": "v1",
+        "status": "ok",
+        "read_only": true,
+        "project_root_present": true,
+        "official_products": 4,
+        "graph_available": true,
+        "discovery_manifest_present": true,
+        "discovery_open": true
+      }
+    }
+  },
+  "dashboard": {
+    "healthy": true,
+    "url": "http://127.0.0.1:8501"
+  },
+  "products": {
+    "count": 4,
+    "names": [
+      "traffic_hourly_v1",
+      "traffic_features_v1",
+      "road_image_manifest_v1",
+      "traffic_window_metrics_v1"
+    ],
+    "rows": [
+      40565,
+      40565,
+      7481,
+      13000
+    ]
+  },
+  "volumes": {
+    "count": 7,
+    "names": [
+      "sctp-student_flink_checkpoints",
+      "sctp-student_flink_savepoints",
+      "sctp-student_hdfs_datanode1",
+      "sctp-student_hdfs_datanode2",
+      "sctp-student_hdfs_datanode3",
+      "sctp-student_hdfs_namenode",
+      "sctp-student_kafka_data"
+    ]
+  },
+  "discovery": {
+    "available": true,
+    "query": "traffic volume by hour",
+    "count": 3,
+    "model": "BAAI/bge-small-en-v1.5",
+    "top_result": {
+      "rank": 1,
+      "score": 0.7714873052729003,
+      "doc_id": "42c7adc6633c3e36-0012-d5cf29e79b00",
+      "text": "Source: docs/DATA_PRODUCT_CATALOGUE.md\nCategory: product_catalogue\nProduct: platform\n\n=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet` | 365,723 | `9edb8891420dbf09a1977d7cc9131b5aa8a9e8a5fe99a181841597d5278f6087` |\n\n**Known limitations:**\n\n- Inherits all traffic_hourly_v1 limitations (single I-94 westbound road, no speed, fixed UTC-06:00 interpretation).\n- traffic_volume_target is the observed volume during the indexed hour; it is a label, not a feature available at prediction time.\n- lag_1_hour_volume is only the immediately preceding hour or null when that hour is absent; no future value or full-dataset statistic is used.\n- Temporal split is chronological approximate 80/20 with the recorded UTC cutoff, never random; it is not a cross-road or cross-city generalisation benchmark.\n- No weather features, longer lags, or rolling windows are included.\n\n**Consumer read instructions:**",
+      "source_filename": "DATA_PRODUCT_CATALOGUE.md",
+      "source_path": "docs/DATA_PRODUCT_CATALOGUE.md",
+      "document_category": "product_catalogue",
+      "product_name": "platform",
+      "schema_fields": [],
+      "version": "1.0.0",
+      "source_sha256": "c17e6e56177a31e543ac8199eb99ca3feda91a7ed6de5e3dd8dc4ac3372e8d39",
+      "chunk_index": 12,
+      "chunk_count": 30,
+      "embedding_model": "BAAI/bge-small-en-v1.5"
+    }
+  },
+  "resources": {
+    "ram_total_gib": 7.92,
+    "ram_available_gib": 0.72,
+    "disk_free_gib": 20.2,
+    "heavy_guard_gib": 1.5
+  },
+  "heavy_profiles_started_by_launcher": [],
+  "host_processes_started_by_launcher": [],
+  "note": "No Spark batch, streaming replay, product rebuild, or Qdrant index rebuild was executed by this launcher."
+}

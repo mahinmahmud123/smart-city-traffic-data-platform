@@ -1,0 +1,41 @@
+== Parsed Logical Plan ==
+'Sort ['trips DESC NULLS LAST], true
++- 'Aggregate ['PULocationID], ['PULocationID AS pickup_location_id#998, 'COUNT(1) AS trips#999, 'ROUND('AVG('trip_distance), 3) AS avg_distance_miles#1000]
+   +- 'UnresolvedRelation [benchmark_trips], [], false
+
+== Analyzed Logical Plan ==
+pickup_location_id: int, trips: bigint, avg_distance_miles: double
+Sort [trips#999L DESC NULLS LAST], true
++- Aggregate [PULocationID#990], [PULocationID#990 AS pickup_location_id#998, count(1) AS trips#999L, round(avg(trip_distance#993), 3) AS avg_distance_miles#1000]
+   +- SubqueryAlias benchmark_trips
+      +- View (`benchmark_trips`, [tpep_pickup_datetime#988, tpep_dropoff_datetime#989, PULocationID#990, DOLocationID#991, passenger_count#992L, trip_distance#993, fare_amount#994, total_amount#995, payment_type#996L, pickup_date#997])
+         +- Relation [tpep_pickup_datetime#988,tpep_dropoff_datetime#989,PULocationID#990,DOLocationID#991,passenger_count#992L,trip_distance#993,fare_amount#994,total_amount#995,payment_type#996L,pickup_date#997] parquet
+
+== Optimized Logical Plan ==
+Sort [trips#999L DESC NULLS LAST], true
++- Aggregate [PULocationID#990], [PULocationID#990 AS pickup_location_id#998, count(1) AS trips#999L, round(avg(trip_distance#993), 3) AS avg_distance_miles#1000]
+   +- Project [PULocationID#990, trip_distance#993]
+      +- Relation [tpep_pickup_datetime#988,tpep_dropoff_datetime#989,PULocationID#990,DOLocationID#991,passenger_count#992L,trip_distance#993,fare_amount#994,total_amount#995,payment_type#996L,pickup_date#997] parquet
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 2
+   +- *(3) Sort [trips#999L DESC NULLS LAST], true, 0
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 1
+            +- Exchange rangepartitioning(trips#999L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=539]
+               +- *(2) HashAggregate(keys=[PULocationID#990], functions=[count(1), avg(trip_distance#993)], output=[pickup_location_id#998, trips#999L, avg_distance_miles#1000])
+                  +- AQEShuffleRead coalesced
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(PULocationID#990, 8), ENSURE_REQUIREMENTS, [plan_id=510]
+                           +- *(1) HashAggregate(keys=[PULocationID#990], functions=[partial_count(1), partial_avg(trip_distance#993)], output=[PULocationID#990, count#1006L, sum#1007, count#1008L])
+                              +- *(1) ColumnarToRow
+                                 +- FileScan parquet [PULocationID#990,trip_distance#993] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/benchmark/bench-20261216T003223Z/tlc_parquet_unpa..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<PULocationID:int,trip_distance:double>
++- == Initial Plan ==
+   Sort [trips#999L DESC NULLS LAST], true, 0
+   +- Exchange rangepartitioning(trips#999L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=490]
+      +- HashAggregate(keys=[PULocationID#990], functions=[count(1), avg(trip_distance#993)], output=[pickup_location_id#998, trips#999L, avg_distance_miles#1000])
+         +- Exchange hashpartitioning(PULocationID#990, 8), ENSURE_REQUIREMENTS, [plan_id=487]
+            +- HashAggregate(keys=[PULocationID#990], functions=[partial_count(1), partial_avg(trip_distance#993)], output=[PULocationID#990, count#1006L, sum#1007, count#1008L])
+               +- FileScan parquet [PULocationID#990,trip_distance#993] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/benchmark/bench-20261216T003223Z/tlc_parquet_unpa..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<PULocationID:int,trip_distance:double>

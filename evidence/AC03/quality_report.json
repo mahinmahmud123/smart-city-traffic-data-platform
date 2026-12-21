@@ -1,0 +1,103 @@
+{
+  "generated_at_utc": "2026-12-16T00:51:36.129384Z",
+  "tlc": {
+    "accepted_rows": 2926120,
+    "business_key": [
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "PULocationID",
+      "DOLocationID"
+    ],
+    "distinct_business_records": 2926120,
+    "duplicate_rows": 133,
+    "input_rows": 2964624,
+    "quarantined_rows": 38371,
+    "reasons": {
+      "implausible_duration": 16,
+      "invalid_fare_amount": 37454,
+      "invalid_trip_distance": 25,
+      "nonpositive_duration": 870,
+      "pickup_outside_period": 18
+    },
+    "reconciliation_passed": true,
+    "rules": [
+      {
+        "rule": "valid_timestamps",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "pickup_inside_published_month",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "positive_trip_duration",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "trip_distance_0_500_miles",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "fare_amount_0_2000_usd",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "location_id_1_265",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "duplicate_composite_business_key",
+        "severity": "duplicate"
+      }
+    ],
+    "source_id": "nyc_tlc_trips"
+  },
+  "uci": {
+    "accepted_rows": 40565,
+    "duplicate_rows": 7629,
+    "input_rows": 48204,
+    "quarantined_rows": 10,
+    "reasons": {
+      "invalid_temperature": 10
+    },
+    "reconciliation_passed": true,
+    "rules": [
+      {
+        "rule": "required_schema",
+        "severity": "fatal"
+      },
+      {
+        "rule": "valid_local_timestamp",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "traffic_volume_nonnegative_and_bounded",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "temperature_kelvin_range_200_340",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "rain_snow_nonnegative",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "cloud_cover_0_100",
+        "severity": "quarantine"
+      },
+      {
+        "rule": "duplicate_road_hour",
+        "severity": "duplicate"
+      }
+    ],
+    "source_id": "uci_metro_traffic",
+    "source_sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e"
+  },
+  "weather": {
+    "accepted_rows": 52560,
+    "notes": "Reanalysis weather; profiled separately and not joined to traffic as a factual alignment.",
+    "readback_rows": 52560,
+    "source_id": "open_meteo_archive"
+  }
+}

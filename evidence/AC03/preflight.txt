@@ -1,0 +1,35 @@
+# T03 resource preflight — 2026-12-15
+# Captured before starting any container for the Spark batch phase.
+
+host_total_gib=7.92
+host_available_after_closing_chrome_gib=1.92
+host_free_gib=0.65
+docker_vm_mem_bytes=4063928320
+docker_vm_cpus=8
+free_c_gib=11.33
+project_images_gib=8.769
+hdfs_volumes_gib=0.004
+containers_before=none_running_four_exited
+
+## Source files (local)
+uci_csv_mb=3.09
+uci_zip_mb=0.39
+open_meteo_csv_mb=2.39
+open_meteo_json_mb=2.59
+tlc_parquet_mb=47.65
+kitti_labels_zip_mb=5.34
+kitti_manifest_csv_mb=2.55
+kitti_label_files=7481
+
+## Estimated HDFS growth
+datasets_total_mb=54.1
+three_replica_multiplier=3
+estimated_hdfs_raw_mb=162
+silver_gold_headroom_gb=1.0
+
+## Decision
+Available host RAM is above the 1.5 GiB gate after closing the browser.
+Free disk 11.33 GiB is above the 8 GiB reserve.
+Existing project images are reused; no image rebuild is required.
+Existing HDFS volumes are preserved.
+Proceed with storage upload and Spark batch execution.

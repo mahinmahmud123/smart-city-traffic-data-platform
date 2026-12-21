@@ -1,0 +1,1425 @@
+{
+  "additional_datasets": {
+    "tlc_daily_zone_v1": {
+      "engine": "PySpark batch (Spark 4.3.0)",
+      "hdfs_path": "/gold/products/tlc_daily_zone_v1",
+      "hdfs_uri": "hdfs://namenode:9000/gold/products/tlc_daily_zone_v1",
+      "known_limitations": [
+        "NYC yellow taxi trip demand is not road-sensor vehicle counts and is not joined to I-94 traffic.",
+        "Not contract-validated as a T07 mandatory product; no official T07 schema exists for it."
+      ],
+      "layer": "gold",
+      "name": "tlc_daily_zone_v1",
+      "note": "Extra analytical dataset from T03 and listed for inventory completeness only. It is NYC taxi demand, unrelated to I-94 traffic sensor counts, and is never a substitute for any of the four mandatory T07 products.",
+      "observed_file_count": 32,
+      "official_t07_product": false,
+      "row_count": 6947,
+      "source_provenance": "nyc_tlc_trips (NYC yellow taxi trips 2024-01); T03 daily zone aggregation",
+      "status": "additional_analytical_dataset_preserved_not_assessed_as_t07_product"
+    }
+  },
+  "baseline_preservation": {
+    "baseline_file": "evidence/AC07/hdfs_baseline_manifest.json",
+    "tlc_daily_zone_v1": {
+      "file_count": 32,
+      "unchanged": true
+    },
+    "traffic_features_v1": {
+      "baseline_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "baseline_file_count": 3,
+      "readback_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "readback_file_count": 3,
+      "unchanged": true
+    },
+    "traffic_hourly_v1": {
+      "baseline_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "baseline_file_count": 2,
+      "readback_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "readback_file_count": 2,
+      "unchanged": true
+    },
+    "traffic_window_metrics_v1_staging": {
+      "baseline_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "post_publication_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "pre_publication_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "unchanged": true
+    }
+  },
+  "catalogue_version": "1.0.0",
+  "evidence_paths": {
+    "baseline_snapshot": "evidence/AC07/hdfs_baseline_manifest.json",
+    "checksums": "evidence/AC07/checksums.json",
+    "contract_validation": "evidence/AC07/contract_validation.json",
+    "hdfs_fsck": "evidence/AC07/hdfs_gold_products_fsck.txt",
+    "hdfs_listing": "evidence/AC07/hdfs_gold_products_listing.txt",
+    "kitti_limitations": "evidence/AC07/kitti_limitations.json",
+    "lineage": "evidence/AC07/lineage.json",
+    "metadata": "evidence/AC07/metadata/",
+    "publication_log": "evidence/AC07/publication_log.jsonl",
+    "readback": "evidence/AC07/product_readback_verification.json",
+    "readback_copies": "evidence/AC07/readback_copies/",
+    "reports": "evidence/AC07/reports/",
+    "schemas": "evidence/AC07/schemas/"
+  },
+  "generated_at_utc": "2026-12-16T03:54:03.800248Z",
+  "products": {
+    "road_image_manifest_v1": {
+      "business_key": [
+        "image_id"
+      ],
+      "consumer_read_instructions": {
+        "consumer_notes": [
+          "Product version: 1.0.0; contract: contracts/road_image_manifest_v1.schema.json.",
+          "Read all Parquet part files as one dataset; do not rely on row order.",
+          "Validate against the contract and use the recorded business key for deduplication/joins.",
+          "Manifest is metadata-only; join licensed KITTI image_2 files by image_id/image_path_relative only after supplying a licensed copy.",
+          "Filter image_available=true before expecting pixel files; every row here has image_available=false."
+        ],
+        "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+        "hdfs_path": "/gold/products/road_image_manifest_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/road_image_manifest_v1",
+        "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/road_image_manifest_v1 /tmp/road_image_manifest_v1 && docker cp sctp-student-namenode-1:/tmp/road_image_manifest_v1 ./road_image_manifest_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./road_image_manifest_v1').schema)\"",
+        "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/road_image_manifest_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+      },
+      "contract": "contracts/road_image_manifest_v1.schema.json",
+      "contract_title": "road_image_manifest_v1",
+      "created_at_source": "T07 publication build timestamp",
+      "created_at_utc": "2026-12-16T03:54:03.800248Z",
+      "engine": "PyArrow (host-side publication from acquired KITTI label metadata)",
+      "grain": "one row per KITTI training image id (metadata-only manifest; no image pixels)",
+      "known_limitations": [
+        "Metadata-only manifest: KITTI image pixels are not downloaded, stored, or redistributed; image_available=false and file_size_bytes/sha256 are null for all 7,481 rows.",
+        "KITTI image download requires registration and a roughly 12 GB image archive; this project acquired only the official object-detection training label archive (7,481 label files).",
+        "image_path_relative records the expected relative path when licensed image files are supplied; it does not assert that image_2/000000.png exists in this project.",
+        "KITTI contains Karlsruhe driving-scene imagery metadata and is unrelated to the I-94 traffic sensor; it must not be joined as traffic counts.",
+        "The KITTI development kit is not acquired (devkit_available=false)."
+      ],
+      "layer": "gold",
+      "lineage": [
+        {
+          "from": "kitti_object_detection (acquired label metadata + data/raw/kitti/label_2)",
+          "operation": "typed metadata-only Parquet publication with independent label-file verification",
+          "to": "road_image_manifest_v1"
+        }
+      ],
+      "official_t07_product": true,
+      "product_name": "road_image_manifest_v1",
+      "publication": {
+        "action": "unchanged_existing_identical",
+        "archive_path": null,
+        "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+        "run_id": "publish-20261216T035224Z-6c6802dc"
+      },
+      "published_at_utc": "2026-12-16T03:54:03.800248Z",
+      "quality_validation": {
+        "business_rule_checks_passed": 23,
+        "business_rule_checks_total": 23,
+        "contract_validation": {
+          "contract": "road_image_manifest_v1",
+          "contract_file": "road_image_manifest_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 7481,
+          "rows_failed": 0
+        },
+        "failed_checks": [],
+        "independent_hdfs_readback": true,
+        "observed_metrics": {
+          "distinct_image_ids": 7481,
+          "image_available_false_rows": 7481,
+          "image_available_true_rows": 0,
+          "image_files_present": false,
+          "images_downloaded": 0,
+          "kitti_official_page": "https://www.cvlibs.net/datasets/kitti/eval_object.php",
+          "kitti_registration_url": "https://www.cvlibs.net/datasets/kitti/user_login.php",
+          "label_archive_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+          "label_available_true_rows": 7481,
+          "label_bytes_verified": 4239487,
+          "label_files_verified": 7481,
+          "row_count": 7481,
+          "source_csv_sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+          "total_objects": 51865
+        },
+        "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+        "status": "passed"
+      },
+      "record_count": 7481,
+      "schema": {
+        "additional_properties_allowed": false,
+        "columns": [
+          {
+            "constraints": {
+              "pattern": "^[0-9]{6}$"
+            },
+            "contract_type": "string",
+            "name": "image_id",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "image_path_relative",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "label_path_relative",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": [
+              "integer",
+              "null"
+            ],
+            "name": "file_size_bytes",
+            "nullable_in_contract": true,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": false
+          },
+          {
+            "constraints": {},
+            "contract_type": "string",
+            "name": "image_format",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": false
+          },
+          {
+            "constraints": {
+              "const": "kitti_object_detection"
+            },
+            "contract_type": "string",
+            "name": "origin",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "string",
+            "name": "license_note",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": false
+          },
+          {
+            "constraints": {},
+            "contract_type": "string",
+            "name": "split",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "boolean",
+            "name": "image_available",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "bool",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "boolean",
+            "name": "label_available",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "bool",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "contract_type": [
+              "string",
+              "null"
+            ],
+            "name": "sha256",
+            "nullable_in_contract": true,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": false
+          },
+          {
+            "constraints": {
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "contract_type": [
+              "string",
+              "null"
+            ],
+            "name": "label_sha256",
+            "nullable_in_contract": true,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": false
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": "integer",
+            "name": "object_count",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "string",
+            "name": "object_classes",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": false
+          },
+          {
+            "constraints": {
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+            },
+            "contract_type": "string",
+            "name": "product_version",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          }
+        ],
+        "required_fields": [
+          "image_id",
+          "image_path_relative",
+          "label_path_relative",
+          "origin",
+          "split",
+          "image_available",
+          "label_available",
+          "object_count",
+          "product_version"
+        ]
+      },
+      "source_provenance": {
+        "acquisition_status": "partial_metadata_only",
+        "expected_images": 7481,
+        "image_availability": false,
+        "images_downloaded": 0,
+        "ingestion_manifest": "data/manifests/kitti_object_detection.manifest.json",
+        "label_archive": "data/raw/kitti/data_object_label_2.zip",
+        "label_archive_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+        "label_availability": true,
+        "label_directory": "data/raw/kitti/label_2",
+        "label_files_acquired": 7481,
+        "labels_archive_download_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_label_2.zip",
+        "manifest_only": true,
+        "official_source_page": "https://www.cvlibs.net/datasets/kitti/eval_object.php",
+        "registration_url": "https://www.cvlibs.net/datasets/kitti/user_login.php",
+        "retrieved_at_utc": "2026-12-15T00:38:56.504901Z",
+        "source_csv": "data/raw/kitti/road_image_manifest_source.csv",
+        "source_csv_sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+        "source_id": "kitti_object_detection",
+        "source_license": "KITTI benchmarks are for research use. Image download and benchmark submission require registration. Only label metadata is acquired here; image pixels are not redistributed.",
+        "source_name": "KITTI Object Detection benchmark - training labels only",
+        "transformation": "Typed Parquet conversion of acquired KITTI label metadata CSV; label file paths, object counts, classes, and SHA-256 digests verified independently against data/raw/kitti/label_2."
+      },
+      "status": "published_and_verified",
+      "storage": {
+        "compression": "snappy",
+        "dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+        "file_count": 2,
+        "files": [
+          {
+            "relative_path": "_SUCCESS",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size_bytes": 0
+          },
+          {
+            "relative_path": "road_image_manifest_v1.parquet",
+            "sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+            "size_bytes": 669101
+          }
+        ],
+        "format": "Parquet",
+        "hdfs_path": "/gold/products/road_image_manifest_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/road_image_manifest_v1",
+        "parquet_file_count": 1,
+        "partitioning": "none (single Parquet file in product directory)",
+        "sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+        "sha256_definition": "SHA-256 of the single Parquet data file bytes",
+        "total_bytes": 669101
+      },
+      "student_id": "231091015",
+      "task": "T07 / AC07",
+      "units": {
+        "file_size_bytes": "bytes (null because image bytes are unavailable)",
+        "image_id": "six-digit zero-padded KITTI training image id",
+        "image_path_relative": "expected image path relative to a licensed KITTI root (image not present here)",
+        "label_path_relative": "label path relative to the KITTI label directory",
+        "object_count": "count of labelled objects parsed from the label file"
+      },
+      "version": "1.0.0"
+    },
+    "traffic_features_v1": {
+      "business_key": [
+        "road_id",
+        "window_start_utc"
+      ],
+      "consumer_read_instructions": {
+        "consumer_notes": [
+          "Product version: 1.0.0; contract: contracts/traffic_features_v1.schema.json.",
+          "Read all Parquet part files as one dataset; do not rely on row order.",
+          "Validate against the contract and use the recorded business key for deduplication/joins.",
+          "Use temporal_split (train/test) and the recorded temporal_split_note cutoff for chronological evaluation.",
+          "Traffic_volume_target is the label; lag_1_hour_available indicates whether lag_1_hour_volume is usable."
+        ],
+        "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+        "hdfs_path": "/gold/products/traffic_features_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_features_v1",
+        "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/traffic_features_v1 /tmp/traffic_features_v1 && docker cp sctp-student-namenode-1:/tmp/traffic_features_v1 ./traffic_features_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./traffic_features_v1').schema)\"",
+        "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/traffic_features_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+      },
+      "contract": "contracts/traffic_features_v1.schema.json",
+      "contract_title": "traffic_features_v1",
+      "created_at_source": "spark_batch_summary.finished_at_utc",
+      "created_at_utc": "2026-12-16T00:51:36.724377Z",
+      "engine": "PySpark batch (Spark 4.3.0)",
+      "grain": "one row per road_id and UTC hour (feature row; temporal_split partition train/test)",
+      "known_limitations": [
+        "Inherits all traffic_hourly_v1 limitations (single I-94 westbound road, no speed, fixed UTC-06:00 interpretation).",
+        "traffic_volume_target is the observed volume during the indexed hour; it is a label, not a feature available at prediction time.",
+        "lag_1_hour_volume is only the immediately preceding hour or null when that hour is absent; no future value or full-dataset statistic is used.",
+        "Temporal split is chronological approximate 80/20 with the recorded UTC cutoff, never random; it is not a cross-road or cross-city generalisation benchmark.",
+        "No weather features, longer lags, or rolling windows are included."
+      ],
+      "layer": "gold",
+      "lineage": [
+        {
+          "from": "traffic_hourly_v1",
+          "operation": "time features, prior-hour lag, chronological 80/20 split",
+          "to": "traffic_features_v1"
+        }
+      ],
+      "official_t07_product": true,
+      "product_name": "traffic_features_v1",
+      "publication": {
+        "action": "verified_existing_batch_output_preserved_untouched",
+        "archive_path": null,
+        "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+        "run_id": "publish-20261216T035224Z-6c6802dc"
+      },
+      "published_at_utc": "2026-12-16T03:54:03.800248Z",
+      "quality_validation": {
+        "business_rule_checks_passed": 19,
+        "business_rule_checks_total": 19,
+        "contract_validation": {
+          "contract": "traffic_features_v1",
+          "contract_file": "traffic_features_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 40565,
+          "rows_failed": 0
+        },
+        "failed_checks": [],
+        "independent_hdfs_readback": true,
+        "observed_metrics": {
+          "directions": [
+            "westbound"
+          ],
+          "distinct_business_keys": 40565,
+          "lag_1_hour_available_rows": 37974,
+          "lag_1_hour_null_rows": 2591,
+          "max_train_window_start_utc": "2017-10-13T13:00:00Z",
+          "min_test_window_start_utc": "2017-10-13T14:00:00Z",
+          "roads": [
+            "I94-WB"
+          ],
+          "row_count": 40565,
+          "target_sum": 133504961,
+          "temporal_split_counts": {
+            "test": 8437,
+            "train": 32128
+          },
+          "temporal_split_cutoff_utc": "2017-10-13T14:00:00Z"
+        },
+        "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+        "status": "passed"
+      },
+      "record_count": 40565,
+      "schema": {
+        "additional_properties_allowed": false,
+        "columns": [
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "road_id",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "enum": [
+                "westbound",
+                "eastbound",
+                "unknown"
+              ]
+            },
+            "contract_type": "string",
+            "name": "direction",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "format": "date-time"
+            },
+            "contract_type": "string",
+            "name": "window_start_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "timestamp[ns]",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "maximum": 23,
+              "minimum": 0
+            },
+            "contract_type": "integer",
+            "name": "hour_of_day_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int32",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "maximum": 7,
+              "minimum": 1
+            },
+            "contract_type": "integer",
+            "name": "day_of_week_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int32",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "maximum": 12,
+              "minimum": 1
+            },
+            "contract_type": "integer",
+            "name": "month_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int32",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "boolean",
+            "name": "is_weekend_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "bool",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "contract_type": "string",
+            "name": "traffic_volume_category",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": "integer",
+            "name": "traffic_volume_target",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": [
+              "integer",
+              "null"
+            ],
+            "name": "lag_1_hour_volume",
+            "nullable_in_contract": true,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "boolean",
+            "name": "lag_1_hour_available",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "bool",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "target_definition",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "temporal_split_note",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+            },
+            "contract_type": "string",
+            "name": "product_version",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "enum": [
+                "train",
+                "test"
+              ]
+            },
+            "contract_type": "string",
+            "name": "temporal_split",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "dictionary<values=string, indices=int32, ordered=0>",
+            "required_by_contract": true
+          }
+        ],
+        "required_fields": [
+          "road_id",
+          "direction",
+          "window_start_utc",
+          "hour_of_day_utc",
+          "day_of_week_utc",
+          "month_utc",
+          "is_weekend_utc",
+          "traffic_volume_category",
+          "traffic_volume_target",
+          "lag_1_hour_volume",
+          "lag_1_hour_available",
+          "target_definition",
+          "temporal_split",
+          "temporal_split_note",
+          "product_version"
+        ]
+      },
+      "source_provenance": {
+        "batch_summary_file": "outputs/reports/spark_batch_summary.json",
+        "lineage_file": "outputs/reports/lineage.json",
+        "official_source_page": "https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+        "producer_job": "spark_traffic_pipeline",
+        "source_id": "uci_metro_traffic",
+        "source_license": "CC BY 4.0",
+        "source_name": "UCI Metro Interstate Traffic Volume",
+        "source_rows_accepted": 40565,
+        "spark_application_id": "app-20261216003712-0005",
+        "spark_version": "4.3.0",
+        "transformation": "Derive UTC calendar features, previous-hour lag from the hourly product (null when absent), and a chronological approximate 80/20 split.",
+        "upstream_edge": "traffic_hourly_v1 -> traffic_features_v1",
+        "upstream_product": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+        "upstream_silver_path": "hdfs://namenode:9000/silver/uci_traffic_clean"
+      },
+      "status": "published_and_verified",
+      "storage": {
+        "compression": "snappy",
+        "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+        "file_count": 3,
+        "files": [
+          {
+            "relative_path": "_SUCCESS",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size_bytes": 0
+          },
+          {
+            "relative_path": "temporal_split=test/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+            "sha256": "ec91ae9bb92bd6382221962f63e91d0681cb6093e9f9b67a86c95b6e1c815a34",
+            "size_bytes": 119791
+          },
+          {
+            "relative_path": "temporal_split=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+            "sha256": "9edb8891420dbf09a1977d7cc9131b5aa8a9e8a5fe99a181841597d5278f6087",
+            "size_bytes": 365723
+          }
+        ],
+        "format": "Parquet",
+        "hdfs_path": "/gold/products/traffic_features_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_features_v1",
+        "parquet_file_count": 2,
+        "partitioning": "temporal_split=train and temporal_split=test",
+        "sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+        "sha256_definition": "SHA-256 of the canonical dataset manifest over sorted [relative_path, file_sha256] pairs",
+        "total_bytes": 485514
+      },
+      "student_id": "231091015",
+      "task": "T07 / AC07",
+      "units": {
+        "day_of_week_utc": "ISO day of week 1=Monday..7=Sunday",
+        "hour_of_day_utc": "UTC hour 0-23",
+        "is_weekend_utc": "boolean; true for Saturday/Sunday in UTC",
+        "lag_1_hour_volume": "vehicles per hour (immediately preceding UTC hour; null when absent)",
+        "month_utc": "UTC month 1-12",
+        "traffic_volume_target": "vehicles per hour (observed volume during the indexed UTC hour)",
+        "window_start_utc": "UTC hour start"
+      },
+      "version": "1.0.0"
+    },
+    "traffic_hourly_v1": {
+      "business_key": [
+        "road_id",
+        "window_start_utc"
+      ],
+      "consumer_read_instructions": {
+        "consumer_notes": [
+          "Product version: 1.0.0; contract: contracts/traffic_hourly_v1.schema.json.",
+          "Read all Parquet part files as one dataset; do not rely on row order.",
+          "Validate against the contract and use the recorded business key for deduplication/joins.",
+          "window_start_utc is the UTC hour start; traffic_unit is vehicles_per_hour.",
+          "average_speed_kmh is always null and must not be treated as zero speed."
+        ],
+        "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+        "hdfs_path": "/gold/products/traffic_hourly_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+        "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/traffic_hourly_v1 /tmp/traffic_hourly_v1 && docker cp sctp-student-namenode-1:/tmp/traffic_hourly_v1 ./traffic_hourly_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./traffic_hourly_v1').schema)\"",
+        "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/traffic_hourly_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+      },
+      "contract": "contracts/traffic_hourly_v1.schema.json",
+      "contract_title": "traffic_hourly_v1",
+      "created_at_source": "spark_batch_summary.finished_at_utc",
+      "created_at_utc": "2026-12-16T00:51:36.724377Z",
+      "engine": "PySpark batch (Spark 4.3.0)",
+      "grain": "one row per road_id and UTC hour (direction partition westbound)",
+      "known_limitations": [
+        "Covers one westbound I-94 segment (I94-WB) in Minnesota; not a city-wide road network.",
+        "average_speed_kmh is null for every row because the UCI source does not publish speed.",
+        "Local source timestamps are interpreted as fixed UTC-06:00 (CST) without daylight-saving adjustment; this interpretation is recorded in source_timezone.",
+        "Traffic volume is not joined to weather in this product; the UCI road and Open-Meteo grid point are different observation semantics."
+      ],
+      "layer": "gold",
+      "lineage": [
+        {
+          "from": "uci_traffic_clean",
+          "operation": "group by road and UTC hour; sum hourly volume",
+          "to": "traffic_hourly_v1"
+        }
+      ],
+      "official_t07_product": true,
+      "product_name": "traffic_hourly_v1",
+      "publication": {
+        "action": "verified_existing_batch_output_preserved_untouched",
+        "archive_path": null,
+        "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+        "run_id": "publish-20261216T035224Z-6c6802dc"
+      },
+      "published_at_utc": "2026-12-16T03:54:03.800248Z",
+      "quality_validation": {
+        "business_rule_checks_passed": 15,
+        "business_rule_checks_total": 15,
+        "contract_validation": {
+          "contract": "traffic_hourly_v1",
+          "contract_file": "traffic_hourly_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 40565,
+          "rows_failed": 0
+        },
+        "failed_checks": [],
+        "independent_hdfs_readback": true,
+        "observed_metrics": {
+          "average_speed_kmh_non_null_rows": 0,
+          "directions": [
+            "westbound"
+          ],
+          "distinct_business_keys": 40565,
+          "max_traffic_volume_total": 7280,
+          "max_window_start_utc": "2018-10-01T05:00:00Z",
+          "min_observation_count": 1,
+          "min_traffic_volume_total": 0,
+          "min_window_start_utc": "2012-10-02T15:00:00Z",
+          "roads": [
+            "I94-WB"
+          ],
+          "row_count": 40565
+        },
+        "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+        "status": "passed"
+      },
+      "record_count": 40565,
+      "schema": {
+        "additional_properties_allowed": false,
+        "columns": [
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "road_id",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "road_name",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "district",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "format": "date-time"
+            },
+            "contract_type": "string",
+            "name": "window_start_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "timestamp[ns]",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": "integer",
+            "name": "traffic_volume_total",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 1
+            },
+            "contract_type": "integer",
+            "name": "observation_count",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": [
+              "number",
+              "null"
+            ],
+            "name": "average_speed_kmh",
+            "nullable_in_contract": true,
+            "parquet_field_nullable": true,
+            "parquet_type": "double",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "const": "vehicles_per_hour"
+            },
+            "contract_type": "string",
+            "name": "traffic_unit",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "const": "uci_metro_traffic"
+            },
+            "contract_type": "string",
+            "name": "source_id",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "source_license",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "source_timezone",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+            },
+            "contract_type": "string",
+            "name": "product_version",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": false,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "enum": [
+                "westbound",
+                "eastbound",
+                "unknown"
+              ]
+            },
+            "contract_type": "string",
+            "name": "direction",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "dictionary<values=string, indices=int32, ordered=0>",
+            "required_by_contract": true
+          }
+        ],
+        "required_fields": [
+          "road_id",
+          "road_name",
+          "district",
+          "direction",
+          "window_start_utc",
+          "traffic_volume_total",
+          "observation_count",
+          "average_speed_kmh",
+          "traffic_unit",
+          "source_id",
+          "source_license",
+          "source_timezone",
+          "product_version"
+        ]
+      },
+      "source_provenance": {
+        "batch_summary_file": "outputs/reports/spark_batch_summary.json",
+        "lineage_file": "outputs/reports/lineage.json",
+        "official_source_page": "https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+        "producer_job": "spark_traffic_pipeline",
+        "source_id": "uci_metro_traffic",
+        "source_license": "CC BY 4.0",
+        "source_name": "UCI Metro Interstate Traffic Volume",
+        "source_rows_accepted": 40565,
+        "spark_application_id": "app-20261216003712-0005",
+        "spark_version": "4.3.0",
+        "transformation": "Group accepted UCI observations by road and UTC hour; sum hourly traffic volume and observation_count.",
+        "upstream_edge": "uci_traffic_clean -> traffic_hourly_v1",
+        "upstream_silver_path": "hdfs://namenode:9000/silver/uci_traffic_clean"
+      },
+      "status": "published_and_verified",
+      "storage": {
+        "compression": "snappy",
+        "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+        "file_count": 2,
+        "files": [
+          {
+            "relative_path": "_SUCCESS",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size_bytes": 0
+          },
+          {
+            "relative_path": "direction=westbound/part-00000-51cd3343-a212-4134-9149-a2aa64530ff2.c000.snappy.parquet",
+            "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+            "size_bytes": 389879
+          }
+        ],
+        "format": "Parquet",
+        "hdfs_path": "/gold/products/traffic_hourly_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+        "parquet_file_count": 1,
+        "partitioning": "direction=westbound",
+        "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+        "sha256_definition": "SHA-256 of the single Parquet data file bytes",
+        "total_bytes": 389879
+      },
+      "student_id": "231091015",
+      "task": "T07 / AC07",
+      "units": {
+        "average_speed_kmh": "km/h (null in every row; source has no speed)",
+        "observation_count": "count of accepted UCI observations contributing to the hour",
+        "traffic_volume_total": "vehicles per hour (sum of accepted UCI observations in that hour)",
+        "window_start_utc": "UTC hour start"
+      },
+      "version": "1.0.0"
+    },
+    "traffic_window_metrics_v1": {
+      "business_key": [
+        "road_id",
+        "window_start_utc"
+      ],
+      "consumer_read_instructions": {
+        "consumer_notes": [
+          "Product version: 1.0.0; contract: contracts/traffic_window_metrics_v1.schema.json.",
+          "Read all Parquet part files as one dataset; do not rely on row order.",
+          "Validate against the contract and use the recorded business key for deduplication/joins.",
+          "Treat delivery_guarantee as at-least-once; use (road_id, window_start_utc) as the unique key.",
+          "late_event_count is null by contract; the one open-tail event is not in this product."
+        ],
+        "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+        "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_window_metrics_v1",
+        "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/traffic_window_metrics_v1 /tmp/traffic_window_metrics_v1 && docker cp sctp-student-namenode-1:/tmp/traffic_window_metrics_v1 ./traffic_window_metrics_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./traffic_window_metrics_v1').schema)\"",
+        "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/traffic_window_metrics_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+      },
+      "contract": "contracts/traffic_window_metrics_v1.schema.json",
+      "contract_title": "traffic_window_metrics_v1",
+      "created_at_source": "max(materialized_at_utc) from materialized streaming rows",
+      "created_at_utc": "2026-12-16T02:55:39.539934Z",
+      "engine": "PyFlink 1.20.5 + Kafka (T04 materialization, published byte-for-byte)",
+      "grain": "one row per road_id and five-minute event-time window",
+      "known_limitations": [
+        "Derived from historical replay of 13,000 genuine contributing UCI-derived Silver events (12,000 initial + 1,000 backfill) plus 1 injected valid event; it is not live traffic.",
+        "Kafka sink guarantee is at-least-once (delivery_guarantee=at_least_once_kafka_sink), never exactly-once; the materialized product has one row per (road_id, window_start_utc) with 0 duplicate emissions collapsed in the final run.",
+        "Expired late events are routed to traffic.events.late and are not counted back; late_event_count is null by contract.",
+        "One accepted open-tail event at 2014-06-08T04:00:00Z remains buffered in Flink window state and is intentionally excluded from the 13,000 materialized rows.",
+        "Covers only I94-WB and five-minute event-time windows; empty windows are absent rather than filled with zeroes."
+      ],
+      "layer": "gold",
+      "lineage": [
+        {
+          "from": "uci_traffic_clean -> traffic.events (Kafka historical replay)",
+          "operation": "PyFlink five-minute event-time windows, at-least-once Kafka sink, dedupe/collapse, HDFS staging",
+          "to": "traffic_window_metrics_v1"
+        }
+      ],
+      "official_t07_product": true,
+      "product_name": "traffic_window_metrics_v1",
+      "publication": {
+        "action": "unchanged_existing_identical",
+        "archive_path": null,
+        "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+        "run_id": "publish-20261216T035224Z-6c6802dc"
+      },
+      "published_at_utc": "2026-12-16T03:54:03.800248Z",
+      "quality_validation": {
+        "business_rule_checks_passed": 24,
+        "business_rule_checks_total": 24,
+        "contract_validation": {
+          "contract": "traffic_window_metrics_v1",
+          "contract_file": "traffic_window_metrics_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 13000,
+          "rows_failed": 0
+        },
+        "failed_checks": [],
+        "independent_hdfs_readback": true,
+        "observed_metrics": {
+          "delivery_guarantee": "at_least_once_kafka_sink",
+          "distinct_business_keys": 13000,
+          "late_event_count_non_null_rows": 0,
+          "materialized_at_utc_max": "2026-12-16T02:55:39.539934Z",
+          "max_event_count": 1,
+          "min_event_count": 1,
+          "open_tail_materialized": false,
+          "open_tail_window": "2014-06-08T04:00:00Z",
+          "road_ids": [
+            "I94-WB"
+          ],
+          "row_count": 13000,
+          "sum_event_count": 13000,
+          "sum_traffic_count_total": 42529890,
+          "window_start_max_utc": "2014-06-08T03:00:00Z",
+          "window_start_min_utc": "2012-10-02T15:00:00Z"
+        },
+        "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+        "status": "passed"
+      },
+      "record_count": 13000,
+      "schema": {
+        "additional_properties_allowed": false,
+        "columns": [
+          {
+            "constraints": {
+              "const": "at_least_once_kafka_sink"
+            },
+            "contract_type": "string",
+            "name": "delivery_guarantee",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "const": "live_flink"
+            },
+            "contract_type": "string",
+            "name": "engine_status",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 1
+            },
+            "contract_type": "integer",
+            "name": "event_count",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "late_data_policy",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": [
+              "integer",
+              "null"
+            ],
+            "name": "late_event_count",
+            "nullable_in_contract": true,
+            "parquet_field_nullable": true,
+            "parquet_type": "null",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+            },
+            "contract_type": "string",
+            "name": "product_version",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minLength": 1
+            },
+            "contract_type": "string",
+            "name": "road_id",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "const": "historical_source_replay"
+            },
+            "contract_type": "string",
+            "name": "source_label",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "minimum": 0
+            },
+            "contract_type": "integer",
+            "name": "traffic_count_total",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {},
+            "contract_type": "integer",
+            "name": "watermark_ms",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "int64",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "format": "date-time"
+            },
+            "contract_type": "string",
+            "name": "window_end_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "format": "date-time"
+            },
+            "contract_type": "string",
+            "name": "window_start_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          },
+          {
+            "constraints": {
+              "format": "date-time"
+            },
+            "contract_type": "string",
+            "name": "materialized_at_utc",
+            "nullable_in_contract": false,
+            "parquet_field_nullable": true,
+            "parquet_type": "string",
+            "required_by_contract": true
+          }
+        ],
+        "required_fields": [
+          "road_id",
+          "window_start_utc",
+          "window_end_utc",
+          "event_count",
+          "traffic_count_total",
+          "late_event_count",
+          "late_data_policy",
+          "source_label",
+          "watermark_ms",
+          "engine_status",
+          "product_version",
+          "delivery_guarantee",
+          "materialized_at_utc"
+        ]
+      },
+      "source_provenance": {
+        "ac04_local_parquet": "outputs/streaming/traffic_window_metrics_v1.parquet",
+        "ac04_summary_file": "evidence/AC04/streaming_summary.json",
+        "delivery_guarantee": "at_least_once_kafka_sink",
+        "delivery_guarantee_statement": "at-least-once Kafka sink; not exactly-once",
+        "producer_counts": {
+          "accepted_buffered_in_open_windows_at_end": 1,
+          "backfill_acked": 1000,
+          "genuine_source_events_contributing": 12999,
+          "initial_replay_acked": 12008,
+          "injected_valid_contributing": 1
+        },
+        "replay_topics": [
+          "traffic.events",
+          "traffic.window.metrics",
+          "traffic.events.invalid",
+          "traffic.events.late",
+          "traffic.events.duplicate"
+        ],
+        "source_id": "uci_metro_traffic",
+        "source_label": "historical_source_replay",
+        "source_license": "CC BY 4.0",
+        "source_name": "UCI Metro Interstate Traffic Volume via Silver replay",
+        "source_staging_file": "/gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet",
+        "source_staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+        "streaming_engine": "Apache Flink 1.20.5 (PyFlink) with Kafka connector 3.4.0-1.20",
+        "streaming_engine_status": "live_flink",
+        "transformation": "Byte-for-byte copy of verified T04 HDFS staging Parquet to the official Gold product path; streaming was not rerun and staging was preserved.",
+        "upstream_silver_path": "/silver/uci_traffic_clean"
+      },
+      "status": "published_and_verified",
+      "storage": {
+        "compression": "snappy",
+        "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+        "file_count": 2,
+        "files": [
+          {
+            "relative_path": "_SUCCESS",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size_bytes": 0
+          },
+          {
+            "relative_path": "traffic_window_metrics_v1.parquet",
+            "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+            "size_bytes": 208211
+          }
+        ],
+        "format": "Parquet",
+        "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+        "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_window_metrics_v1",
+        "parquet_file_count": 1,
+        "partitioning": "none (single Parquet file in product directory)",
+        "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+        "sha256_definition": "SHA-256 of the single Parquet data file bytes",
+        "total_bytes": 208211
+      },
+      "student_id": "231091015",
+      "task": "T07 / AC07",
+      "units": {
+        "event_count": "count of unique contributing events in the five-minute window",
+        "late_event_count": "events (null by contract; late events go to traffic.events.late)",
+        "materialized_at_utc": "UTC materialization timestamp",
+        "traffic_count_total": "sum of traffic_count observations in the window",
+        "watermark_ms": "event-time watermark in epoch milliseconds",
+        "window_end_utc": "UTC event-time window end (exclusive; start + 5 minutes)",
+        "window_start_utc": "UTC event-time window start (inclusive)"
+      },
+      "version": "1.0.0"
+    }
+  },
+  "project": "smart-city-traffic-data-platform",
+  "readback_verification": {
+    "all_passed": true,
+    "file": "evidence/AC07/product_readback_verification.json",
+    "generated_at_utc": "2026-12-16T03:54:03.657137Z",
+    "method": "Fresh `docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products ...` snapshot into a host temporary directory, then PyArrow full read (`pq.read_table`), full-row JSON-contract validation (`limit=None`, all rows), product-specific business-rule checks, source comparison, and SHA-256 of the actual downloaded bytes. No Spark, Kafka, or Flink service was started and no producer in-memory state was trusted.",
+    "passed_count": 4
+  },
+  "replacement_policy": {
+    "default_on_difference": "Refuse with PublicationConflictError; no overwrite.",
+    "documented_replacement": "With explicit --replace-existing, archive the old HDFS directory under /gold/products/_archive/<product>/<UTC-timestamp>_<id>/ then atomically rename the verified staged replacement into place.",
+    "idempotent": "An identical existing HDFS product is left untouched (`unchanged_existing_identical`).",
+    "verified_batch_products": "traffic_hourly_v1 and traffic_features_v1 are verified in place and never rewritten by the publisher; only metadata is added under /gold/products/_catalog/."
+  },
+  "student_id": "231091015",
+  "task": "T07 / AC07 - four consumable data products",
+  "validation": {
+    "all_passed": true,
+    "generated_at_utc": "2026-12-16T03:54:03.800248Z",
+    "products_validated": [
+      "traffic_hourly_v1",
+      "traffic_features_v1",
+      "road_image_manifest_v1",
+      "traffic_window_metrics_v1"
+    ],
+    "results": {
+      "road_image_manifest_v1": {
+        "business_rule_checks_passed": 23,
+        "business_rule_checks_total": 23,
+        "contract": "road_image_manifest_v1",
+        "contract_file": "road_image_manifest_v1.schema.json",
+        "failures": [],
+        "passed": true,
+        "product_name": "road_image_manifest_v1",
+        "readback_verified": true,
+        "rows_checked": 7481,
+        "rows_failed": 0
+      },
+      "traffic_features_v1": {
+        "business_rule_checks_passed": 19,
+        "business_rule_checks_total": 19,
+        "contract": "traffic_features_v1",
+        "contract_file": "traffic_features_v1.schema.json",
+        "failures": [],
+        "passed": true,
+        "product_name": "traffic_features_v1",
+        "readback_verified": true,
+        "rows_checked": 40565,
+        "rows_failed": 0
+      },
+      "traffic_hourly_v1": {
+        "business_rule_checks_passed": 15,
+        "business_rule_checks_total": 15,
+        "contract": "traffic_hourly_v1",
+        "contract_file": "traffic_hourly_v1.schema.json",
+        "failures": [],
+        "passed": true,
+        "product_name": "traffic_hourly_v1",
+        "readback_verified": true,
+        "rows_checked": 40565,
+        "rows_failed": 0
+      },
+      "traffic_window_metrics_v1": {
+        "business_rule_checks_passed": 24,
+        "business_rule_checks_total": 24,
+        "contract": "traffic_window_metrics_v1",
+        "contract_file": "traffic_window_metrics_v1.schema.json",
+        "failures": [],
+        "passed": true,
+        "product_name": "traffic_window_metrics_v1",
+        "readback_verified": true,
+        "rows_checked": 13000,
+        "rows_failed": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+Found 1 items
+-rw-r--r--   3 root supergroup     208211 2026-12-16 02:56 /gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet

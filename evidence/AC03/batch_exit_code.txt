@@ -1,0 +1,6 @@
+command=scripts/30_run_batch.ps1 -Mode full
+observed_wrapper_exit_code=0
+observed_script_exit_code=0
+app_id=app-20261216003712-0005
+elapsed_seconds=877.782
+note=The NativeCommandError lines in the console were PowerShell 5.1 stderr reporting of docker compose container status; the script and wrapper exited with code 0.

@@ -1,0 +1,44 @@
+﻿{
+    "checked_at_utc":  "2026-12-19T01:30:00Z",
+    "api_base":  "http://127.0.0.1:8000",
+    "health_before_search":  {
+                                 "discovery_manifest_present":  true,
+                                 "discovery_open":  false,
+                                 "status":  "ok"
+                             },
+    "search_request":  {
+                           "endpoint":  "/api/v1/discovery/search",
+                           "q":  "Kafka outage savepoint recovery streaming duplicate resend",
+                           "top_k":  3
+                       },
+    "search_outcome":  {
+                           "http_ok":  true,
+                           "count":  3,
+                           "embedding_model":  "BAAI/bge-small-en-v1.5",
+                           "latency_ms":  1085.9,
+                           "top_results":  [
+                                               {
+                                                   "rank":  1,
+                                                   "score":  0.8222,
+                                                   "source_path":  "docs/STREAMING_RECOVERY_REPORT.md",
+                                                   "category":  "streaming"
+                                               },
+                                               {
+                                                   "rank":  2,
+                                                   "score":  0.8022,
+                                                   "source_path":  "docs/STREAMING_RECOVERY_REPORT.md",
+                                                   "category":  "streaming"
+                                               },
+                                               {
+                                                   "rank":  3,
+                                                   "score":  0.7918,
+                                                   "source_path":  "docs/STREAMING_DESIGN.md",
+                                                   "category":  "streaming"
+                                               }
+                                           ]
+                       },
+    "health_after_search":  {
+                                "discovery_open":  true,
+                                "discovery_manifest_present":  true
+                            }
+}

@@ -1,0 +1,5 @@
+Safe mode is OFF
+Rack: /default-rack
+   172.18.0.4:9866 (sctp-student-datanode2-1.sctp-student_default) In Service
+   172.18.0.5:9866 (sctp-student-datanode1-1.sctp-student_default) In Service
+   172.18.0.3:9866 (sctp-student-datanode3-1.sctp-student_default) In Service

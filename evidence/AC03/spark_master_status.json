@@ -1,0 +1,145 @@
+{
+    "url":  "spark://spark-master:7077",
+    "workers":  [
+                    {
+                        "id":  "worker-20261215034811-172.18.0.7-36409",
+                        "host":  "172.18.0.7",
+                        "port":  36409,
+                        "webuiaddress":  "http://172.18.0.7:8081",
+                        "cores":  2,
+                        "coresused":  0,
+                        "coresfree":  2,
+                        "memory":  1000,
+                        "memoryused":  0,
+                        "memoryfree":  1000,
+                        "resources":  {
+
+                                      },
+                        "resourcesused":  {
+
+                                          },
+                        "resourcesfree":  {
+
+                                          },
+                        "state":  "ALIVE",
+                        "lastheartbeat":  1797381385142
+                    }
+                ],
+    "aliveworkers":  1,
+    "cores":  2,
+    "coresused":  0,
+    "memory":  1000,
+    "memoryused":  0,
+    "resources":  [
+                      {
+
+                      }
+                  ],
+    "resourcesused":  [
+                          {
+
+                          }
+                      ],
+    "activeapps":  [
+
+                   ],
+    "completedapps":  [
+                          {
+                              "id":  "app-20261215034853-0000",
+                              "starttime":  1797306533923,
+                              "name":  "sctp-batch-t03",
+                              "cores":  2,
+                              "user":  "root",
+                              "memoryperexecutor":  900,
+                              "memoryperslave":  900,
+                              "resourcesperexecutor":  [
+
+                                                       ],
+                              "resourcesperslave":  [
+
+                                                    ],
+                              "submitdate":  "Tue Dec 15 03:48:53 GMT 2026",
+                              "state":  "FINISHED",
+                              "duration":  421701
+                          },
+                          {
+                              "id":  "app-20261215035904-0001",
+                              "starttime":  1797307144516,
+                              "name":  "sctp-batch-t03",
+                              "cores":  2,
+                              "user":  "root",
+                              "memoryperexecutor":  750,
+                              "memoryperslave":  750,
+                              "resourcesperexecutor":  [
+
+                                                       ],
+                              "resourcesperslave":  [
+
+                                                    ],
+                              "submitdate":  "Tue Dec 15 03:59:04 GMT 2026",
+                              "state":  "FINISHED",
+                              "duration":  622217
+                          },
+                          {
+                              "id":  "app-20261215041207-0002",
+                              "starttime":  1797307927747,
+                              "name":  "sctp-batch-t03",
+                              "cores":  2,
+                              "user":  "root",
+                              "memoryperexecutor":  750,
+                              "memoryperslave":  750,
+                              "resourcesperexecutor":  [
+
+                                                       ],
+                              "resourcesperslave":  [
+
+                                                    ],
+                              "submitdate":  "Tue Dec 15 04:12:07 GMT 2026",
+                              "state":  "FINISHED",
+                              "duration":  890672
+                          },
+                          {
+                              "id":  "app-20261215043003-0003",
+                              "starttime":  1797309003459,
+                              "name":  "sctp-batch-t03",
+                              "cores":  2,
+                              "user":  "root",
+                              "memoryperexecutor":  750,
+                              "memoryperslave":  750,
+                              "resourcesperexecutor":  [
+
+                                                       ],
+                              "resourcesperslave":  [
+
+                                                    ],
+                              "submitdate":  "Tue Dec 15 04:30:03 GMT 2026",
+                              "state":  "FINISHED",
+                              "duration":  1401798
+                          },
+                          {
+                              "id":  "app-20261216003309-0004",
+                              "starttime":  1797381189926,
+                              "name":  "sctp-benchmark",
+                              "cores":  2,
+                              "user":  "root",
+                              "memoryperexecutor":  750,
+                              "memoryperslave":  750,
+                              "resourcesperexecutor":  [
+
+                                                       ],
+                              "resourcesperslave":  [
+
+                                                    ],
+                              "submitdate":  "Wed Dec 16 00:33:09 GMT 2026",
+                              "state":  "FINISHED",
+                              "duration":  169694
+                          }
+                      ],
+    "activedrivers":  [
+
+                      ],
+    "completeddrivers":  [
+
+                         ],
+    "status":  "ALIVE"
+}

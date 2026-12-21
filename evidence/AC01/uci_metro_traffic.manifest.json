@@ -1,0 +1,86 @@
+{
+  "acquisition_pattern": "file-based batch download (ZIP containing one CSV)",
+  "acquisition_status": "success",
+  "business_key": "date_time (one documented road segment and westbound direction)",
+  "citation": "Hogue, J. (2019). Metro Interstate Traffic Volume [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5X60B",
+  "coverage": {
+    "first_timestamp_local": "2012-10-02 09:00:00",
+    "last_timestamp_local": "2018-09-30 23:00:00",
+    "spatial": "I-94 westbound, ATR station 301 between Minneapolis and St Paul, Minnesota",
+    "timezone": "Local CST per UCI documentation; this project applies a fixed UTC-06:00 interpretation and retains the original timestamp text."
+  },
+  "distinct_business_keys": 40575,
+  "download_url": "https://archive.ics.uci.edu/static/public/492/metro+interstate+traffic+volume.zip",
+  "files": [
+    {
+      "file_name": "metro_interstate_traffic_volume.zip",
+      "file_path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/raw/uci/metro_interstate_traffic_volume.zip",
+      "file_size_bytes": 405547,
+      "label": "official_archive",
+      "profiled_at_utc": "2026-12-15T00:38:53.670840Z",
+      "sha256": "b99aeabcbd6cc86f642da3a79d90883425798f58abd3b3302da2fa19dda73768"
+    },
+    {
+      "file_name": "Metro_Interstate_Traffic_Volume.csv",
+      "file_path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/raw/uci/Metro_Interstate_Traffic_Volume.csv",
+      "file_size_bytes": 3237208,
+      "label": "decompressed_source",
+      "profiled_at_utc": "2026-12-15T00:38:53.694252Z",
+      "sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e"
+    }
+  ],
+  "known_limitations": [
+    "One road segment and direction only; not a city-wide network.",
+    "CST handling is a documented fixed-offset interpretation, not a full tz database reconstruction.",
+    "Bundled weather columns are part of the UCI file and are not an independent API ingestion."
+  ],
+  "license": "CC BY 4.0",
+  "official_page": "https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+  "profile": {
+    "duplicate_timestamps": 7629,
+    "holiday_value_counts": {
+      "Christmas Day": 6,
+      "Columbus Day": 5,
+      "Labor Day": 7,
+      "Martin Luther King Jr Day": 6,
+      "Memorial Day": 5,
+      "New Years Day": 6,
+      "None": 48143,
+      "Thanksgiving Day": 6,
+      "Veterans Day": 5,
+      "Washingtons Birthday": 5
+    },
+    "missing_traffic_volume": 0,
+    "negative_traffic_volume": 0,
+    "weather_main_distribution": {
+      "Clear": 13391,
+      "Clouds": 15164,
+      "Drizzle": 1821,
+      "Fog": 912,
+      "Haze": 1360,
+      "Mist": 5950,
+      "Rain": 5672,
+      "Smoke": 20,
+      "Snow": 2876,
+      "Squall": 4,
+      "Thunderstorm": 1034
+    }
+  },
+  "profile_sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+  "profiled_at_utc": "2026-12-15T00:38:53.718039Z",
+  "retrieved_at_utc": "2026-12-15T00:38:53.065985Z",
+  "row_count": 48204,
+  "schema": [
+    "holiday",
+    "temp",
+    "rain_1h",
+    "snow_1h",
+    "clouds_all",
+    "weather_main",
+    "weather_description",
+    "date_time",
+    "traffic_volume"
+  ],
+  "source_id": "uci_metro_traffic",
+  "source_name": "UCI Metro Interstate Traffic Volume"
+}

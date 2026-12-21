@@ -1,0 +1,2337 @@
+
+==> Starting SCTP REST API at http://127.0.0.1:8000
+    Read-only GET API. Docs: http://127.0.0.1:8000/docs ; OpenAPI: http://127.0.0.1:8000/openapi.json. Press Ctrl+C to stop.
+INFO:     127.0.0.1:65384 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65385 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65386 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65469 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65470 - "GET /api/v1/discovery/search?q=Kafka%20outage%20savepoint%20recovery%20streaming%20duplicate%20resend&top_k=3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65471 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50332 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50332 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62826 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62826 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62691 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62691 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59781 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59781 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64281 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64281 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64382 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64382 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62105 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62105 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58496 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58496 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57924 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57925 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57926 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52142 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60006 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60007 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60007 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60008 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53271 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64585 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64586 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54690 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54691 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54692 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54693 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54694 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54695 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57729 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57730 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53158 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53158 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55408 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57289 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57289 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57291 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58986 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58987 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60846 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60986 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60987 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51356 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51356 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52010 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52010 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62163 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58182 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58182 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61243 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61243 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57035 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57035 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54612 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54612 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53920 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57296 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57296 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61991 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61991 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61534 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61534 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55588 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55588 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61834 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61834 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64146 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64146 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54122 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54122 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56521 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56521 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51412 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53858 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64180 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51799 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49715 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63519 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55111 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55111 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51025 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51025 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59036 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59036 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58522 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58522 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63622 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63622 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55376 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64690 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60965 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51657 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51657 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63815 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63815 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54441 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54441 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49160 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49160 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52018 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52018 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52105 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52105 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59919 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59919 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52074 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52074 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52179 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52179 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57568 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57568 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60752 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60752 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56014 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56014 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58397 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58397 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52759 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52759 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53270 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53270 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63985 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63985 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65091 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65091 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51963 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51963 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59890 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59890 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64061 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64061 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59591 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59591 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52244 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52244 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63713 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63713 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54698 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54698 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51023 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51023 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60821 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60821 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60850 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60850 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50343 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50343 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49250 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49250 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64261 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64261 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52535 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52535 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60505 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60505 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49736 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49736 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54011 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54011 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59916 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50288 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52114 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52115 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53018 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53018 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63549 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63549 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58213 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58213 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50393 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50393 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53855 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53855 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64001 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64001 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57425 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57425 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54947 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54947 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60617 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60617 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60565 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60565 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65300 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65300 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62285 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62285 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63840 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63840 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61392 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61392 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59634 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59634 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59327 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59327 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61438 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61438 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60879 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60879 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59456 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59456 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56448 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56448 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49990 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55070 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55070 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62380 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62380 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57916 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65442 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65442 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49213 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49213 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53921 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53921 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50891 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50891 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49361 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49362 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61267 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61267 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49857 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49857 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52092 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52092 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65093 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65093 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50560 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50560 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51381 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51381 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58256 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58256 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63645 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63645 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49677 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49677 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50728 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50728 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53546 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53546 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65049 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65049 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62588 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62588 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63467 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52943 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52943 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59980 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59980 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62326 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62326 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53805 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53805 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57755 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57755 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55374 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55374 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63640 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63640 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54022 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54022 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57677 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57677 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51870 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51870 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52274 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52274 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50897 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50897 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58767 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58767 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53962 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53962 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60367 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60367 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49672 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54484 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54484 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56169 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56169 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60068 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60068 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54736 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54736 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54538 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54538 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52454 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52454 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61778 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58122 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58122 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58124 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56888 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56889 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58894 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58894 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54589 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53523 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53524 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65138 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65138 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65139 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65140 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55551 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56700 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64951 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64951 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54126 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54129 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54129 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54814 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62345 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62353 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52157 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52157 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58316 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64131 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63652 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56028 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56028 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56030 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57251 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56486 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49840 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50534 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50535 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50535 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50536 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54748 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61604 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60256 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60256 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59102 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53359 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53360 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63670 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64378 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64378 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64380 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60243 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60244 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60245 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60246 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60247 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60248 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60249 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51831 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54743 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54743 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55806 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64728 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64728 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50680 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50680 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49863 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49863 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56447 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56447 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53707 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53707 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64519 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51527 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51527 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53694 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53694 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52041 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52041 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49161 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49161 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65005 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65005 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58382 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52034 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52034 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60377 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60377 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49393 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54185 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54185 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56888 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53476 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63303 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63303 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49722 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58308 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58308 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55643 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51810 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51810 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51428 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51429 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54640 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54640 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51765 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51765 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55568 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55569 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59593 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59593 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58751 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58752 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58753 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58754 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58755 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58756 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58757 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59548 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59549 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55841 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55842 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52567 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52567 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51230 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60726 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57022 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55335 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51538 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56275 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56275 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59996 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58254 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58254 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58257 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49321 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51885 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51885 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55636 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55636 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61089 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61089 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64729 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64729 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58777 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58777 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61133 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55687 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55688 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55688 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51898 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55164 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56533 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50372 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50372 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59259 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59261 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59262 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59263 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59264 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59265 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59266 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59267 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52187 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52187 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52188 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58791 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58791 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51117 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51117 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54823 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54823 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59360 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59360 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52738 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52738 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60896 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60896 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61628 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61628 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55114 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55114 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60959 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60959 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51726 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51726 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61621 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61621 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56819 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56819 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61883 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61883 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52490 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60711 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60711 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52025 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52025 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55221 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55221 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63941 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63941 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58152 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58152 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50395 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50395 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61799 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61799 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60239 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60239 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60141 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60141 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57448 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57448 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58657 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58657 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50566 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50566 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60505 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60505 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64581 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64581 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61099 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61099 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57135 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57135 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59668 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59668 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55968 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55968 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59815 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59815 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60401 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60401 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55329 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55329 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60126 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60126 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52845 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52845 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63988 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50516 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50516 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57551 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57551 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57691 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57691 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53165 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53165 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59908 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59908 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61661 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61661 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50699 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50699 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57795 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57795 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60161 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60161 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53514 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53514 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63442 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63442 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61195 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61195 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50577 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50577 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56322 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56322 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51363 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51546 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51546 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53283 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53283 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60229 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60229 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57216 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57216 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55888 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55888 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53496 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53496 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58704 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58704 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49849 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49849 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57717 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57717 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50243 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50243 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58391 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58391 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57308 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57308 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57265 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57265 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63485 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63485 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52347 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52347 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59072 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59072 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63487 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63487 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49271 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49271 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58420 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58420 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56828 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65490 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62654 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62654 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57403 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57403 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50344 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50344 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63689 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63689 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64824 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64824 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57455 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57455 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61676 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61676 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58494 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58494 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50784 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50784 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62552 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62552 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65408 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63159 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63159 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50546 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50546 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54987 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54987 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52221 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52221 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61341 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61341 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52832 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61774 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61774 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53087 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53087 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64722 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64722 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51194 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51477 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51477 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60471 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60471 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54413 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54413 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58091 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58091 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65116 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65116 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60913 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60914 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57467 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64237 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64237 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57888 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57888 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57624 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57624 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60650 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60650 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49839 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52896 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52896 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53278 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53278 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62286 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62286 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53147 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53147 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60366 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53052 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53052 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51304 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51304 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56418 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56418 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56420 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61322 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61322 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51699 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51699 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61287 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61287 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53786 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64151 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52099 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52099 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59594 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54966 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53954 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51253 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50703 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50704 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62588 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62589 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62590 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62591 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62592 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62593 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62594 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52707 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52707 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55263 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55263 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51493 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51493 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58477 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58477 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62655 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62655 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62205 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62205 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64452 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64452 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62008 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59211 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58527 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59969 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59969 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61804 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61782 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54465 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61507 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61508 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58769 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58770 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58771 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58772 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58773 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58774 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58775 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55930 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55930 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54844 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54844 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57765 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59718 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59718 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62507 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62507 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57151 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62380 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62380 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60701 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60701 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50063 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50063 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62295 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58376 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58376 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60445 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60445 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60689 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65411 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59474 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59474 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53548 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50312 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64112 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64113 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64114 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64115 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64116 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64117 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64118 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64119 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64120 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64949 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64950 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65110 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65110 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51025 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61778 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64208 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64208 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49685 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49686 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49687 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49688 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49689 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49690 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49691 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60131 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60132 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53569 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56897 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52717 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64578 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64580 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60769 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60769 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63679 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53491 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51604 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64304 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62491 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61131 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61132 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61133 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61134 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61135 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61136 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64421 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64421 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60197 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64030 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53157 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52529 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65354 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56369 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56369 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58356 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58357 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52698 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52699 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52700 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52702 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52703 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52704 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52705 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63683 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65478 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65298 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51103 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51103 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58987 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60498 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53591 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61522 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61523 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57265 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57266 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57267 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57268 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57269 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57270 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57271 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60244 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60244 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59360 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59360 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57400 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49922 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64529 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55727 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56532 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63207 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63207 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64425 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52420 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52421 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65157 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65158 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65159 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65160 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65162 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65163 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62736 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62736 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52469 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54128 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54128 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53076 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52191 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52191 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58506 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50124 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50124 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62551 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62551 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62596 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55462 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49904 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58408 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61392 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64351 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62559 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49206 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49207 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55637 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55638 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55639 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55640 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55641 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55642 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55643 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54939 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54939 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52435 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52435 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57795 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57795 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53264 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53264 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60650 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60650 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54320 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59105 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55182 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63732 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63732 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59894 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57910 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57814 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55679 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55680 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58768 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50131 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50132 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50133 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50134 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50135 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50136 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50137 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55627 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56606 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56606 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49390 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58059 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51826 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51827 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60779 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61517 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61517 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63214 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51995 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59112 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60321 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60322 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56994 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56995 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65131 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65132 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65133 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65134 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65135 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55337 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54956 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54959 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54959 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59442 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54581 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60661 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59268 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51032 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51032 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56461 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49905 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49906 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54329 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54330 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54331 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54332 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54333 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58272 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56758 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56758 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64445 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64239 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64360 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64360 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50364 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61231 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61232 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58026 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58027 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58028 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58029 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58030 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58032 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51086 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51086 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57517 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62714 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62714 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62252 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62252 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62375 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52409 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62967 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52353 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52354 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65002 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65004 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65005 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65006 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65007 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65008 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65009 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65010 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65011 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65012 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65013 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65014 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65221 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65221 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52508 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52508 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64208 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53279 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53279 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61799 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61799 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63222 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63222 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60771 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60771 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60239 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50587 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57149 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57149 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57150 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53885 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53887 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53888 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53889 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53890 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59484 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59484 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52714 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52714 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63134 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63134 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61904 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61904 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61387 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61387 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54581 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49672 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54937 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54937 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61798 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61798 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62448 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62448 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55011 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55011 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53454 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53454 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62490 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51874 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51875 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51876 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51877 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51878 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51879 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51880 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51881 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51882 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51883 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51885 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51886 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55449 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55449 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55990 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55990 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62810 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62810 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55516 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55516 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49225 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49225 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49272 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49272 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63068 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63068 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50911 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50911 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60096 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60096 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52938 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52938 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61782 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61782 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64454 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64454 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49168 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56266 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59113 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59113 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57060 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59098 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59098 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52228 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52228 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62734 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62734 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56434 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56434 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57222 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57222 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59562 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59562 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60850 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60850 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49238 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49238 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62136 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62136 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57031 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64177 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64177 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56017 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56017 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51725 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51725 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51442 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51442 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49676 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49676 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57307 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57307 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50334 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53130 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55832 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60556 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60558 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60559 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60560 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64290 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59455 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61612 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61612 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50105 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50430 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50430 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64220 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56283 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56283 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56284 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58348 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58348 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60395 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60396 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55571 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55571 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56548 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56550 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56551 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56552 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56553 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59665 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59665 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61716 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61717 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61718 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61719 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61720 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61721 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61722 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61723 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61724 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61725 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61726 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61727 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61728 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52901 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55741 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55741 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56563 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56563 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59175 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59175 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50413 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59628 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59629 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52597 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52597 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56696 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56697 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55516 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58499 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52458 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52458 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53705 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56744 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57766 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60332 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60333 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63138 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63139 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63140 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63142 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63143 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63145 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63146 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65175 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63044 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63044 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49939 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49940 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62437 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62437 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62716 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62716 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64460 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64460 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59311 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59312 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60715 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60715 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65214 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65375 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65376 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65381 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65386 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65388 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65389 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55525 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55526 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55527 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55528 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55530 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55531 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52774 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52775 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53050 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60588 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60588 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54219 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54219 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53386 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53386 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53833 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53833 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52126 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52126 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49766 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49766 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54679 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54679 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52839 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60407 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60407 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52397 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52397 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57051 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57051 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53771 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53771 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53074 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53074 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64173 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64173 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64582 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64582 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62236 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62236 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53353 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53353 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51591 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51591 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60481 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60481 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52379 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52379 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49193 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49193 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49777 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49777 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61831 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61831 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54340 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54340 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61029 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61029 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57927 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57927 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55179 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55179 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53600 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53600 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57795 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57795 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54088 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54088 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58675 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58675 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54183 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54183 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61706 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53516 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53516 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58640 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58640 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51619 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51619 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55610 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55610 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61374 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61374 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63753 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63753 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53037 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53037 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54274 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54274 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56256 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56256 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65110 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65110 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58468 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58468 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53098 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53098 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59215 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59215 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64755 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64755 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52173 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52173 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59207 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59207 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57560 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57560 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55891 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55891 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52709 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52709 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62528 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62528 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58330 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58330 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57428 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57428 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56238 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56238 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51907 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51907 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56472 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56472 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62046 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62046 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58791 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58791 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63599 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63599 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53515 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53515 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56406 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56406 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60679 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60679 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52128 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52128 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62866 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62866 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56102 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56102 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62997 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62997 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58573 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58573 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63646 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63646 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52005 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52005 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58774 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58774 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51902 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51902 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53645 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53645 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53794 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53794 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63621 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63621 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63388 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63388 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64401 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64401 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50314 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57981 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57981 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59947 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59947 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52172 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52172 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51077 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51077 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54342 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54342 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54491 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54491 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57894 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57894 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52500 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52500 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63600 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63600 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62848 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62848 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51446 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55027 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55027 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57987 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57988 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60810 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60810 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49386 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49386 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61469 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61469 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57241 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57241 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55243 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55243 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54961 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54961 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56729 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56729 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56342 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56342 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63501 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63501 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61546 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61552 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61552 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58669 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58669 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60055 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55203 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59891 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59891 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58020 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58973 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63072 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52807 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52807 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49681 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49684 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49187 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59396 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54715 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54716 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54717 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54718 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54719 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54720 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54721 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52548 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55441 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54646 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59451 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59451 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52921 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57533 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57533 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51855 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62242 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61264 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61264 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63780 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63780 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51313 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51313 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57190 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50781 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50781 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53675 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53675 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56695 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56695 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53901 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53901 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60310 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60310 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56617 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52920 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52920 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53746 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50756 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59472 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59472 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56700 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60122 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52108 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52108 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59689 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59690 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53116 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53117 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53118 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53119 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53120 - "GET /api/v1/graph/metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53121 - "GET /api/v1/benchmarks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53122 - "GET /api/v1/quality/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53992 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53992 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64149 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64149 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55324 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55324 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61615 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61615 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53933 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53933 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60090 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60090 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63060 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56071 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56071 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52972 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52972 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63786 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63786 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64950 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64950 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64950 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64950 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62630 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62630 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53901 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53901 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53871 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53871 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53333 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53333 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62197 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62197 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63714 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63714 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50540 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50540 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53591 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53591 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53177 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53177 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55520 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55520 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65337 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65337 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62627 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62627 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56085 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56085 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63481 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63481 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54816 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54816 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63157 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63157 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62439 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62439 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58515 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58515 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50929 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50929 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50385 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50385 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60397 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60397 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50582 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50582 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65274 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65274 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58676 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58676 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49904 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49904 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49693 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49693 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50268 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50268 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55178 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55178 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61366 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61366 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62946 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62946 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55192 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55192 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60104 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60104 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51959 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51959 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50840 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50840 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60754 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60754 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57030 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57030 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61928 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61928 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63657 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63657 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57926 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57926 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57622 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57622 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53706 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53706 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55510 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62820 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62820 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49920 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49920 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52536 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52536 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55027 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55027 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57041 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57041 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59211 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59211 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63255 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63255 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54164 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54164 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55325 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55325 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63993 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63993 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51443 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51443 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52194 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49907 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49907 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54133 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54133 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65084 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65084 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63591 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63591 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64782 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64782 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57792 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57792 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62429 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62429 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50061 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50061 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63507 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63507 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55710 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55710 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63592 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63592 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58784 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58784 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61666 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50579 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50579 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56890 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56890 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63203 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63203 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62654 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62654 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50949 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50949 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54423 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54423 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61958 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61958 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53194 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53194 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62094 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62094 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56804 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56804 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52027 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52027 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65188 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65188 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61861 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61861 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55363 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55363 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53982 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53982 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50299 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50299 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54974 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54974 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53879 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53879 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49203 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49203 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62252 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62252 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51458 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51458 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51760 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51760 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52307 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52307 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50088 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50064 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64694 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64694 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53578 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53578 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61073 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61073 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53689 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53689 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57372 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57372 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53528 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53528 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54400 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54400 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61779 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61779 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61631 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61631 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54240 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54240 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49967 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49967 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62713 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62713 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56039 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56039 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59802 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59802 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54465 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54465 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51426 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51426 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60374 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60374 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63651 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63651 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52222 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52222 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64807 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64807 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54263 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54263 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63017 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63017 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58159 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58159 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63442 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63442 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64334 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64334 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49904 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49904 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64270 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64270 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53683 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53807 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53807 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58556 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58556 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62916 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50791 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50791 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64446 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52441 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52441 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63590 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63590 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53610 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53610 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54266 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54266 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65288 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65288 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55711 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55711 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49910 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49910 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65403 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65403 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50393 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50393 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54314 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60269 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60269 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56868 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56868 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50781 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50781 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56420 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56420 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50939 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50939 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49220 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49220 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62854 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62854 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63233 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63233 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60197 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60197 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52357 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52357 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60729 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60729 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56020 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56020 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50314 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50314 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63525 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63525 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53168 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53168 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52891 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52891 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57518 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57518 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55705 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55705 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65107 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65107 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62348 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62348 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54046 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54046 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59387 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59387 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50291 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50291 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54344 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54344 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58585 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58585 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62361 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62361 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58210 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58210 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55422 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55422 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57213 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57213 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52122 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52122 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54870 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54870 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65414 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65414 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63720 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63720 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50621 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50621 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62192 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62192 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60748 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60748 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55856 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55856 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62712 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62712 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63037 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63037 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58179 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58179 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59921 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59921 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57249 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57249 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55372 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55372 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64947 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64947 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59133 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59133 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62524 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62524 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55503 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55503 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63577 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63577 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51467 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51467 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61746 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61746 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53948 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53948 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49672 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49672 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49401 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49401 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59626 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60195 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60195 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54473 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54473 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65157 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65157 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56137 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56137 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63661 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63661 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64055 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64055 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59064 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59064 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64696 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64696 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51996 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51996 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59032 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59032 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53527 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53527 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58623 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58623 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60072 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60072 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51511 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51511 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53578 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53578 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62772 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62772 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57000 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57000 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65260 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52701 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52701 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64130 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64130 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62109 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62109 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62152 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62152 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63630 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63630 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57766 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57766 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62133 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62133 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64951 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64951 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57965 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57965 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63073 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63073 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51003 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51003 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52332 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52332 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65202 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65202 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56860 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56860 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54645 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54645 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59475 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59475 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62199 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62199 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53355 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53355 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60321 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60321 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52601 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52601 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63965 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63965 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54666 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54666 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62641 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62641 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49957 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49957 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63824 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63824 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59008 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59008 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58880 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58880 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55295 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55295 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52779 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52779 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50065 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50065 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57598 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57598 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56385 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56385 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54935 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54935 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65213 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65213 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62817 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62817 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64691 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60002 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60002 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61632 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61632 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65405 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65405 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60682 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60682 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51190 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51190 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49673 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51069 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51069 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50348 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65038 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51668 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54830 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54830 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57465 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57465 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52936 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52936 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60117 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60117 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49671 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49671 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55160 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55160 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50751 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50751 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63021 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63021 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53260 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53260 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63113 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63113 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56596 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56596 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54627 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54627 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57843 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57843 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54065 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54065 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52801 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52801 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65444 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65444 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57134 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57134 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57366 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57366 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52369 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52369 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60421 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60421 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57881 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57881 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62220 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62222 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62583 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62584 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62585 - "GET /api/v1/discovery/search?q=Which+report+explains+quarantined+TLC+rows+and+data+quality+checks%3F&top_k=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56604 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56607 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56608 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56608 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61098 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62669 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62669 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61832 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63613 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63613 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60178 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60178 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55101 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55101 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50229 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50229 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53827 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53827 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50325 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50325 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52832 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52832 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57767 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57767 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62989 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62989 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61221 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61221 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58626 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58626 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51270 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51270 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51025 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51025 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53791 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53791 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62813 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62813 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62245 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62245 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57774 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57774 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58460 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58460 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51292 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51292 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60002 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60002 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50148 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50148 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62786 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62786 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61212 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61212 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53446 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56727 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56727 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65139 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65139 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65388 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65388 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50476 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50476 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60123 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60123 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49907 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49907 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55809 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55809 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50738 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50738 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59492 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59492 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63940 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63940 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55304 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55304 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63153 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63153 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65298 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65298 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51696 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51696 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59396 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59396 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49675 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49675 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57627 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57627 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51174 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53501 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53501 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57586 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63588 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63588 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54163 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54163 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62988 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62988 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54409 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54409 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58261 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58261 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54424 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54424 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55142 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55142 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50523 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50523 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59524 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59524 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63462 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63462 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60909 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60909 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61995 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61995 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57404 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57404 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58240 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62545 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62545 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62211 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62211 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54277 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54277 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51880 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51880 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60738 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60738 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60300 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60300 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62185 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62185 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56227 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56227 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:61174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61174 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50822 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50822 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50519 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50519 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60788 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60788 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55101 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55101 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58031 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58031 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60597 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60597 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63693 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63693 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49794 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62916 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62916 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55240 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55240 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54833 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54833 - "GET /v1/models HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55099 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55100 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55101 - "GET /api/v1/products HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53831 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53831 - "GET /v1/models HTTP/1.1" 404 Not Found

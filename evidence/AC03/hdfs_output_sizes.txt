@@ -1,0 +1,8 @@
+1.5 M    4.5 M    /silver/uci_traffic_clean
+893.8 K  2.6 M    /silver/weather_hourly_clean
+83.1 M   249.4 M  /silver/tlc_trips_clean
+380.7 K  1.1 M    /gold/products/traffic_hourly_v1
+474.1 K  1.4 M    /gold/products/traffic_features_v1
+221.4 K  664.3 K  /gold/products/tlc_daily_zone_v1
+8.4 K    25.3 K   /gold/analytics
+428.9 K  1.3 M    /gold/quality

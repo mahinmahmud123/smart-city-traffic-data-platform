@@ -1,0 +1,84 @@
+{
+  "bootstrap": "localhost:29092",
+  "distinct_genuine_event_ids": 12000,
+  "elapsed_seconds": 24.016,
+  "first_genuine_event_id": "uci-silver-9ee20f860de19278da84",
+  "generated_at_utc": "2026-12-16T02:41:28.734011Z",
+  "genuine_event_time_range": [
+    "2012-10-02T15:00:00Z",
+    "2014-04-22T04:00:00Z"
+  ],
+  "injected_counts": {
+    "duplicate_event_id": 1,
+    "expired_late_event": 1,
+    "invalid_numeric_negative": 1,
+    "invalid_numeric_type": 1,
+    "invalid_timestamp": 1,
+    "malformed_json": 1,
+    "missing_required_field_traffic_count": 1,
+    "out_of_order_within_watermark": 1
+  },
+  "injected_test_case_ids": [
+    "injected-out-of-order-000001",
+    "uci-silver-e5e80bea9f9703bb093f",
+    "injected-late-event-000001",
+    "injected-malformed-json",
+    "injected-missing-required-field",
+    "injected-invalid-timestamp",
+    "injected-invalid-numeric-negative",
+    "injected-invalid-numeric-type"
+  ],
+  "injected_test_records": 8,
+  "last_genuine_event_id": "uci-silver-e5e80bea9f9703bb093f",
+  "normal_events_planned": 12000,
+  "note": "Genuine events are historical UCI Silver observations replayed with original event times; injected records set is_injected_test_record=true.",
+  "producer_retry_attempts": 0,
+  "rate_limit_events_per_second": 1000.0,
+  "replay_id": "45e35f9e6bc5247d42d31dda",
+  "source": {
+    "event_time_range": [
+      "2012-10-02T15:00:00Z",
+      "2014-04-22T04:00:00Z"
+    ],
+    "limit": 12000,
+    "source_columns": [
+      "holiday",
+      "temp",
+      "rain_1h",
+      "snow_1h",
+      "clouds_all",
+      "weather_main",
+      "weather_description",
+      "date_time",
+      "event_time_utc",
+      "traffic_volume",
+      "traffic_volume_value",
+      "temperature_kelvin",
+      "rain_1h_mm",
+      "snow_1h_mm",
+      "cloud_cover_pct",
+      "road_id",
+      "road_name",
+      "district",
+      "source_id",
+      "source_timezone",
+      "traffic_unit",
+      "direction"
+    ],
+    "source_dataset_dir": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\silver_uci_export",
+    "source_hdfs_path": "/silver/uci_traffic_clean",
+    "source_parquet_files": 8,
+    "source_total_rows": 40565,
+    "start_offset": 0
+  },
+  "source_label": "historical_source_replay",
+  "source_range": {
+    "end_offset_exclusive": 12000,
+    "start_offset": 0
+  },
+  "started_at_utc": "2026-12-16T02:40:42.754267Z",
+  "topic": "traffic.events",
+  "total_messages_acked": 12008,
+  "total_messages_failed": 0,
+  "total_messages_planned": 12008
+}

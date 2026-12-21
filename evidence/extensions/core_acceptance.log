@@ -1,0 +1,16 @@
+{
+  "verified": 9,
+  "partial": 0,
+  "pending": 0,
+  "total": 9
+}
+AC01: verified  Repeatable multi-source ingestion
+AC02: verified  Verifiable distributed storage readable by Spark
+AC03: verified  Correct Spark transformations
+AC04: verified  Correct event-time windows and recovery
+AC05: verified  Data rules identify and handle relevant anomalies
+AC06: verified  Reproducible performance comparison
+AC07: verified  Four consumable data products
+AC08: verified  Recoverable key pipeline
+AC09: verified  Traceable visualisation and demonstration
+exit=0

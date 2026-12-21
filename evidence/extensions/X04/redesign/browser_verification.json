@@ -1,0 +1,866 @@
+{
+  "generated_at_utc": "2026-12-19T01:22:58Z",
+  "dashboard_url": "http://127.0.0.1:8501",
+  "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "viewports_checked": [
+    "1920x1080",
+    "1600x900",
+    "1366x768",
+    "1280x720"
+  ],
+  "pages": [
+    {
+      "key": "overview",
+      "label": "Overview",
+      "url": "http://127.0.0.1:8501/?page=Overview",
+      "wait_text": "sources and ingestion coverage",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 0,
+        "metric_cards": 5,
+        "arch_cards": 4,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "overview",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:23:05 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "overview.png",
+        "page": "Overview",
+        "url": "http://127.0.0.1:8501/?page=Overview",
+        "wait_text": "sources and ingestion coverage",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 499458,
+        "sha256": "c5c2d35655ccd3b920db7c2366369132315ae256326cebaa6b18e417ab63324a",
+        "captured_at_utc": "2026-12-19T01:23:11Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "traffic_analytics",
+      "label": "Traffic Analytics",
+      "url": "http://127.0.0.1:8501/?page=Traffic%20Analytics",
+      "wait_text": "temporal & filter workspace",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 7,
+          "max_chart_right": 1828,
+          "min_chart_width": 692,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 7,
+          "max_chart_right": 1520,
+          "min_chart_width": 544,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 7,
+          "max_chart_right": 1346,
+          "min_chart_width": 487,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 7,
+          "max_chart_right": 1260,
+          "min_chart_width": 444,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 7,
+        "metric_cards": 10,
+        "arch_cards": 0,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "traffic analytics",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:23:17 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "traffic_analytics.png",
+        "page": "Traffic Analytics",
+        "url": "http://127.0.0.1:8501/?page=Traffic%20Analytics",
+        "wait_text": "temporal & filter workspace",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 447692,
+        "sha256": "eaf7ea5f99f5df64c5cf1945c16a390e930470a3883969d574bc887eb40fd5c2",
+        "captured_at_utc": "2026-12-19T01:23:39Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "streaming_analytics",
+      "label": "Streaming Analytics",
+      "url": "http://127.0.0.1:8501/?page=Streaming%20Analytics",
+      "wait_text": "historical kafka / flink event replay",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 3,
+          "max_chart_right": 1828,
+          "min_chart_width": 692,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 3,
+          "max_chart_right": 1520,
+          "min_chart_width": 544,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 3,
+          "max_chart_right": 1346,
+          "min_chart_width": 487,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 3,
+          "max_chart_right": 1260,
+          "min_chart_width": 444,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 3,
+        "metric_cards": 9,
+        "arch_cards": 0,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "streaming analytics",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:23:45 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "streaming_analytics.png",
+        "page": "Streaming Analytics",
+        "url": "http://127.0.0.1:8501/?page=Streaming%20Analytics",
+        "wait_text": "historical kafka / flink event replay",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 537612,
+        "sha256": "f2b97f65fd598d8525d3fbd3365650fcf42ba753bb62a57b33341ec19e151cf9",
+        "captured_at_utc": "2026-12-19T01:23:53Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "data_products",
+      "label": "Data Products",
+      "url": "http://127.0.0.1:8501/?page=Data%20Products",
+      "wait_text": "official t07 product cards (exactly four)",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 0,
+        "metric_cards": 5,
+        "arch_cards": 0,
+        "product_cards": 5,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "data products",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:23:59 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "data_products.png",
+        "page": "Data Products",
+        "url": "http://127.0.0.1:8501/?page=Data%20Products",
+        "wait_text": "official t07 product cards (exactly four)",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 521668,
+        "sha256": "290531255dbe49ffe6557b58012bd0ac368f2e73c4095ebc551d547aaa8c87c6",
+        "captured_at_utc": "2026-12-19T01:24:07Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "quality_performance",
+      "label": "Quality & Performance",
+      "url": "http://127.0.0.1:8501/?page=Quality%20%26%20Performance",
+      "wait_text": "source reconciliation and quality rules",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 9,
+          "max_chart_right": 1828,
+          "min_chart_width": 692,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 9,
+          "max_chart_right": 1520,
+          "min_chart_width": 544,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 9,
+          "max_chart_right": 1346,
+          "min_chart_width": 487,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 9,
+          "max_chart_right": 1260,
+          "min_chart_width": 444,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 9,
+        "metric_cards": 6,
+        "arch_cards": 0,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "quality & performance",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:24:13 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "quality_performance.png",
+        "page": "Quality & Performance",
+        "url": "http://127.0.0.1:8501/?page=Quality%20%26%20Performance",
+        "wait_text": "source reconciliation and quality rules",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 376119,
+        "sha256": "1cdf7e5cfd72982ade6ec185290e2f655cbf7db46fdf06bf48c1f1338bfc3ac1",
+        "captured_at_utc": "2026-12-19T01:24:21Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "mobility_graph_analytics",
+      "label": "Mobility Graph Analytics",
+      "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+      "wait_text": "interactive force-layout graph",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 7,
+          "max_chart_right": 1828,
+          "min_chart_width": 692,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 7,
+          "max_chart_right": 1520,
+          "min_chart_width": 544,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 7,
+          "max_chart_right": 1346,
+          "min_chart_width": 487,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 7,
+          "max_chart_right": 1260,
+          "min_chart_width": 444,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 7,
+        "metric_cards": 10,
+        "arch_cards": 0,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "mobility graph analytics",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:24:27 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "mobility_graph_analytics.png",
+        "page": "Mobility Graph Analytics",
+        "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+        "wait_text": "interactive force-layout graph",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 452288,
+        "sha256": "1ad058470fa26711bf52dcaa274d529ee68b337b5b7c8322da8db84e55e33879",
+        "captured_at_utc": "2026-12-19T01:24:36Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "semantic_data_discovery",
+      "label": "Semantic Data Discovery",
+      "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+      "wait_text": "recorded retrieval evaluation",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 1,
+          "max_chart_right": 1828,
+          "min_chart_width": 1400,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 1,
+          "max_chart_right": 1520,
+          "min_chart_width": 1104,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 1,
+          "max_chart_right": 1346,
+          "min_chart_width": 990,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 1,
+          "max_chart_right": 1260,
+          "min_chart_width": 904,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 1,
+        "metric_cards": 15,
+        "arch_cards": 0,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "semantic data discovery",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:24:42 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "semantic_data_discovery.png",
+        "page": "Semantic Data Discovery",
+        "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+        "wait_text": "recorded retrieval evaluation",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 430747,
+        "sha256": "f864dbee5601314b2393d881c04575488672224d57e190cd4d06cdae7a21c9c1",
+        "captured_at_utc": "2026-12-19T01:24:48Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    },
+    {
+      "key": "api_explorer",
+      "label": "API Explorer",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "live responses from the local service",
+      "viewports": {
+        "1920x1080": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1920,
+          "scroll_width": 1920,
+          "scroll_height": 1080,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1600x900": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1600,
+          "scroll_width": 1600,
+          "scroll_height": 900,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1366x768": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1366,
+          "scroll_width": 1366,
+          "scroll_height": 768,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        },
+        "1280x720": {
+          "ok": true,
+          "problems": [],
+          "inner_width": 1280,
+          "scroll_width": 1280,
+          "scroll_height": 720,
+          "chart_count": 0,
+          "max_chart_right": null,
+          "min_chart_width": null,
+          "sidebar_visible": true,
+          "sidebar_right": 336
+        }
+      },
+      "problems": [],
+      "primary_checks_ok": true,
+      "ui_summary": {
+        "charts": 0,
+        "metric_cards": 20,
+        "arch_cards": 0,
+        "product_cards": 0,
+        "search_cards": 0,
+        "radio_count": 8,
+        "trace_buttons": 1,
+        "active_label": "api explorer",
+        "group_pseudo": [
+          "PLATFORM",
+          "none",
+          "none",
+          "none",
+          "none",
+          "INTELLIGENCE",
+          "none",
+          "DEVELOPER"
+        ],
+        "sidebar_visible": true,
+        "brand_visible": true,
+        "command_text": "dashboard refresh 2026-12-19 01:24:54 utc session render time only \u00b7 reloads reset this clock verified data snapshot 2026-12-16t00:51:36.724377z recorded pipeline run \u00b7 not a live freshness probe live service check rest api online \u00b7 pipeline not live real get /health probe \u00b7 spark/kafka/flink not monitored; recorded evidence only"
+      },
+      "capture": {
+        "file": "api_explorer.png",
+        "page": "API Explorer",
+        "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+        "wait_text": "live responses from the local service",
+        "width": 1920,
+        "height": 1080,
+        "bytes": 463947,
+        "sha256": "113ac01d2e8b22b04b548d68b383dc953dcf25d22a6c451bb85532c87c5824f2",
+        "captured_at_utc": "2026-12-19T01:24:59Z"
+      },
+      "trace_expander_ok": true,
+      "ok": true
+    }
+  ],
+  "captures": [
+    {
+      "file": "overview.png",
+      "page": "Overview",
+      "url": "http://127.0.0.1:8501/?page=Overview",
+      "wait_text": "sources and ingestion coverage",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 499458,
+      "sha256": "c5c2d35655ccd3b920db7c2366369132315ae256326cebaa6b18e417ab63324a",
+      "captured_at_utc": "2026-12-19T01:23:11Z"
+    },
+    {
+      "file": "traffic_analytics.png",
+      "page": "Traffic Analytics",
+      "url": "http://127.0.0.1:8501/?page=Traffic%20Analytics",
+      "wait_text": "temporal & filter workspace",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 447692,
+      "sha256": "eaf7ea5f99f5df64c5cf1945c16a390e930470a3883969d574bc887eb40fd5c2",
+      "captured_at_utc": "2026-12-19T01:23:39Z"
+    },
+    {
+      "file": "streaming_analytics.png",
+      "page": "Streaming Analytics",
+      "url": "http://127.0.0.1:8501/?page=Streaming%20Analytics",
+      "wait_text": "historical kafka / flink event replay",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 537612,
+      "sha256": "f2b97f65fd598d8525d3fbd3365650fcf42ba753bb62a57b33341ec19e151cf9",
+      "captured_at_utc": "2026-12-19T01:23:53Z"
+    },
+    {
+      "file": "data_products.png",
+      "page": "Data Products",
+      "url": "http://127.0.0.1:8501/?page=Data%20Products",
+      "wait_text": "official t07 product cards (exactly four)",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 521668,
+      "sha256": "290531255dbe49ffe6557b58012bd0ac368f2e73c4095ebc551d547aaa8c87c6",
+      "captured_at_utc": "2026-12-19T01:24:07Z"
+    },
+    {
+      "file": "quality_performance.png",
+      "page": "Quality & Performance",
+      "url": "http://127.0.0.1:8501/?page=Quality%20%26%20Performance",
+      "wait_text": "source reconciliation and quality rules",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 376119,
+      "sha256": "1cdf7e5cfd72982ade6ec185290e2f655cbf7db46fdf06bf48c1f1338bfc3ac1",
+      "captured_at_utc": "2026-12-19T01:24:21Z"
+    },
+    {
+      "file": "mobility_graph_analytics.png",
+      "page": "Mobility Graph Analytics",
+      "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+      "wait_text": "interactive force-layout graph",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 452288,
+      "sha256": "1ad058470fa26711bf52dcaa274d529ee68b337b5b7c8322da8db84e55e33879",
+      "captured_at_utc": "2026-12-19T01:24:36Z"
+    },
+    {
+      "file": "semantic_data_discovery.png",
+      "page": "Semantic Data Discovery",
+      "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+      "wait_text": "recorded retrieval evaluation",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 430747,
+      "sha256": "f864dbee5601314b2393d881c04575488672224d57e190cd4d06cdae7a21c9c1",
+      "captured_at_utc": "2026-12-19T01:24:48Z"
+    },
+    {
+      "file": "api_explorer.png",
+      "page": "API Explorer",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "live responses from the local service",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 463947,
+      "sha256": "113ac01d2e8b22b04b548d68b383dc953dcf25d22a6c451bb85532c87c5824f2",
+      "captured_at_utc": "2026-12-19T01:24:59Z"
+    }
+  ],
+  "interactions": {
+    "sidebar_click_overview_to_api_explorer": {
+      "clicked": true,
+      "ok": true,
+      "error": null
+    }
+  },
+  "api_online_browser": true,
+  "all_primary_checks_ok": true,
+  "all_viewports_ok": true,
+  "all_ok": true
+}

@@ -1,0 +1,592 @@
+﻿Container image build log
+Recorded: 2026-12-15T09:12:58.5686336+08:00
+Strategy: official Apache binary distributions on ubuntu:22.04 (Docker Hub unreachable)
+Images: sctp/base-jre17:1.0, sctp/hadoop:3.5.0, sctp/spark:4.3.0, sctp/kafka:4.4.0, sctp/flink:1.20.5, sctp/dashboard:1.0
+
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.51kB 0.0s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/library/ubuntu:22.04
+#2 DONE 0.1s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#4 [1/2] FROM docker.io/library/ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+#4 resolve docker.io/library/ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
+#4 resolve docker.io/library/ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb 0.1s done
+#4 DONE 0.2s
+System.Management.Automation.RemoteException
+#5 [2/2] RUN sed -i "s|http://archive.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g;             s|http://security.ubuntu.com/ubuntu|http://mirrors.tuna.tsinghua.edu.cn/ubuntu|g" /etc/apt/sources.list     && apt-get update     && apt-get install -y --no-install-recommends         openjdk-17-jre-headless         python3         python3-venv         ca-certificates         curl         procps         netcat-openbsd         less         tini     && rm -rf /var/lib/apt/lists/*     && java -version 2>&1 | head -n 2     && python3 --version
+#5 CACHED
+System.Management.Automation.RemoteException
+#6 exporting to image
+#6 exporting layers done
+#6 exporting manifest sha256:09f01495e3ccae20c60db9043ccae3eea4d9c59d30acda46d82c1e0c8a5f94f8 0.0s done
+#6 exporting config sha256:6288e0505dc9c5a4f522041a23a151f4af71de5f2387cb4bdcddb53af899b64e 0.0s done
+#6 exporting attestation manifest sha256:e0367da873e6daf44491fcd504ca1d03c18fb8f29fb2782d220b0be4ad903b1a
+#6 exporting attestation manifest sha256:e0367da873e6daf44491fcd504ca1d03c18fb8f29fb2782d220b0be4ad903b1a 0.1s done
+#6 exporting manifest list sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79 0.1s done
+#6 naming to docker.io/sctp/base-jre17:1.0
+#6 naming to docker.io/sctp/base-jre17:1.0 0.5s done
+#6 unpacking to docker.io/sctp/base-jre17:1.0
+#6 unpacking to docker.io/sctp/base-jre17:1.0 0.7s done
+#6 DONE 1.9s
+BUILD OK: sctp/base-jre17:1.0 in 8.5s
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 927B 0.0s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/sctp/base-jre17:1.0
+#2 DONE 0.1s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#4 [1/3] FROM docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#4 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79 0.1s done
+#4 DONE 0.2s
+System.Management.Automation.RemoteException
+#5 [2/3] RUN curl -fsSL --retry 3 --retry-delay 2         "https://mirrors.tuna.tsinghua.edu.cn/apache/hadoop/common/hadoop-3.5.0/hadoop-3.5.0.tar.gz"         -o /tmp/hadoop.tar.gz     && tar -xzf /tmp/hadoop.tar.gz -C /opt     && mv "/opt/hadoop-3.5.0" /opt/hadoop     && rm -f /tmp/hadoop.tar.gz     && mkdir -p /hadoop/dfs/name /hadoop/dfs/data     && /opt/hadoop/bin/hdfs version
+#5 198.4 Hadoop 3.5.0
+#5 198.5 Source code repository https://github.com/apache/hadoop.git -r dbcc7cd797100e6b32cd84f85b53a5193a5f9af0
+#5 198.5 Compiled by cnauroth on 2026-03-24T16:56Z
+#5 198.5 Compiled on platform linux-x86_64
+#5 198.5 Compiled with protoc 3.25.5
+#5 198.5 From source with checksum 64582ed0a62a169c39a19c734a8f33b5
+#5 198.5 This command was run using /opt/hadoop/share/hadoop/common/hadoop-common-3.5.0.jar
+#5 DONE 202.3s
+System.Management.Automation.RemoteException
+#6 [3/3] WORKDIR /opt/hadoop
+#6 DONE 1.2s
+System.Management.Automation.RemoteException
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 96.6s done
+#7 exporting manifest sha256:180920555f4b1873c54823f7599a8178e0563489b5fd3964aeb3b80eae3331d4
+#7 exporting manifest sha256:180920555f4b1873c54823f7599a8178e0563489b5fd3964aeb3b80eae3331d4 0.2s done
+#7 exporting config sha256:f85229c6fef8e433f42ba24d6de1b64410a9d38b916ce3fee2ab44e717da6399
+#7 exporting config sha256:f85229c6fef8e433f42ba24d6de1b64410a9d38b916ce3fee2ab44e717da6399 0.2s done
+#7 exporting attestation manifest sha256:02ffb817294d5593b581c7e89d8993799a86b8911d67a67d4c377963233a6bb6
+#7 exporting attestation manifest sha256:02ffb817294d5593b581c7e89d8993799a86b8911d67a67d4c377963233a6bb6 0.2s done
+#7 exporting manifest list sha256:a9f21d8c60ed6f9f6e881e3c9fd571fcd248f1af9bede46b430df49e0e7b2be5 0.1s done
+#7 naming to docker.io/sctp/hadoop:3.5.0 0.0s done
+#7 unpacking to docker.io/sctp/hadoop:3.5.0
+#7 unpacking to docker.io/sctp/hadoop:3.5.0 91.0s done
+#7 DONE 188.6s
+BUILD OK: sctp/hadoop:3.5.0 in 394.8s
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.10kB 0.1s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/sctp/base-jre17:1.0
+#2 DONE 0.3s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+System.Management.Automation.RemoteException
+#4 [1/3] FROM docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#4 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79 0.1s done
+#4 CACHED
+System.Management.Automation.RemoteException
+#5 [2/3] RUN curl -fsSL --retry 3 --retry-delay 2         "https://mirrors.tuna.tsinghua.edu.cn/apache/spark/spark-4.3.0/spark-4.3.0-bin-hadoop3.tgz"         -o /tmp/spark.tgz     && tar -xzf /tmp/spark.tgz -C /opt     && mv "/opt/spark-4.3.0-bin-hadoop3" /opt/spark     && rm -f /tmp/spark.tgz     && ln -s /opt/spark/bin/spark-submit /usr/local/bin/spark-submit     && /opt/spark/bin/spark-submit --version 2>&1 | head -n 8
+#5 119.0 WARNING: Using incubator modules: jdk.incubator.vector
+#5 119.0 Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+#5 119.0 26/12/15 01:21:38 WARN Utils: Your hostname, buildkitsandbox, resolves to a loopback address: 127.0.0.1; using 172.17.0.2 instead (on interface eth0)
+#5 119.0 26/12/15 01:21:38 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+#5 119.0 Welcome to
+#5 119.0       ____              __
+#5 119.0      / __/__  ___ _____/ /__
+#5 119.0     _\ \/ _ \/ _ `/ __/  '_/
+#5 DONE 119.5s
+System.Management.Automation.RemoteException
+#6 [3/3] WORKDIR /opt/spark
+#6 DONE 0.5s
+System.Management.Automation.RemoteException
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 64.7s done
+#7 exporting manifest sha256:09ad3bb98d4c497ed92c0c0e770629ffc1ea90dc02d43a888dc61736e66d7b73 0.1s done
+#7 exporting config sha256:70f52bbf7d63c4802daace493615f9cd46b2045095f6b824db9e469e6a90d946
+#7 exporting config sha256:70f52bbf7d63c4802daace493615f9cd46b2045095f6b824db9e469e6a90d946 0.1s done
+#7 exporting attestation manifest sha256:70ea4898005558d52bfe29558043223e9a79c017e15d851d6fc05ed933b4e91c
+#7 exporting attestation manifest sha256:70ea4898005558d52bfe29558043223e9a79c017e15d851d6fc05ed933b4e91c 0.1s done
+#7 exporting manifest list sha256:57f319a800ac34eddc8bd35ca768d173c2895c8692bfd0882c86626a493972de 0.1s done
+#7 naming to docker.io/sctp/spark:4.3.0 0.0s done
+#7 unpacking to docker.io/sctp/spark:4.3.0
+#7 unpacking to docker.io/sctp/spark:4.3.0 28.0s done
+#7 DONE 93.8s
+BUILD OK: sctp/spark:4.3.0 in 228.1s
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 988B 0.0s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/sctp/base-jre17:1.0
+#2 DONE 0.3s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+System.Management.Automation.RemoteException
+#4 [internal] load build context
+#4 DONE 0.0s
+System.Management.Automation.RemoteException
+#5 [1/5] FROM docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#5 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#5 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79 0.2s done
+#5 CACHED
+System.Management.Automation.RemoteException
+#4 [internal] load build context
+#4 transferring context: 2.87kB 0.1s done
+#4 DONE 0.1s
+System.Management.Automation.RemoteException
+#6 [2/5] RUN curl -fsSL --retry 3 --retry-delay 2         "https://mirrors.tuna.tsinghua.edu.cn/apache/kafka/4.4.0/kafka_2.13-4.4.0.tgz"         -o /tmp/kafka.tgz     && tar -xzf /tmp/kafka.tgz -C /opt     && mv "/opt/kafka_2.13-4.4.0" /opt/kafka     && rm -f /tmp/kafka.tgz     && mkdir -p /var/lib/kafka/data /opt/kafka/config/generated     && /opt/kafka/bin/kafka-topics.sh --version
+#6 34.72 4.4.0
+#6 DONE 36.8s
+System.Management.Automation.RemoteException
+#7 [3/5] COPY entrypoint.sh /usr/local/bin/kafka-entrypoint.sh
+#7 DONE 0.3s
+System.Management.Automation.RemoteException
+#8 [4/5] RUN chmod +x /usr/local/bin/kafka-entrypoint.sh
+#8 DONE 1.2s
+System.Management.Automation.RemoteException
+#9 [5/5] WORKDIR /opt/kafka
+#9 DONE 0.2s
+System.Management.Automation.RemoteException
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 12.9s done
+#10 exporting manifest sha256:11f0ec3983424e036de24d274f0dc3af0a08b172f01227828e03b751c8f6bd93 0.1s done
+#10 exporting config sha256:d427aa0034171108a344f3d19aea70f86c8b06678201a3ba9caa69f09d305603 0.1s done
+#10 exporting attestation manifest sha256:6338c1ab6d724e3a1089423825aa6acf19dcbcb1ad26e1e2a0752e82aff2e549 0.1s done
+#10 exporting manifest list sha256:822b03fad832e196183ca5fa47e9ed5ed4ea8b04e349ca46c0606faa713dc95d 0.1s done
+#10 naming to docker.io/sctp/kafka:4.4.0 0.0s done
+#10 unpacking to docker.io/sctp/kafka:4.4.0
+#10 unpacking to docker.io/sctp/kafka:4.4.0 3.1s done
+#10 DONE 16.6s
+BUILD OK: sctp/kafka:4.4.0 in 59s
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 2.43kB 0.0s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/sctp/base-jre17:1.0
+#2 DONE 0.1s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.1s
+System.Management.Automation.RemoteException
+#4 [internal] load build context
+#4 DONE 0.0s
+System.Management.Automation.RemoteException
+#5 [1/7] FROM docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#5 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#5 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79 0.2s done
+#5 CACHED
+System.Management.Automation.RemoteException
+#4 [internal] load build context
+#4 transferring context: 35B 0.0s done
+#4 DONE 0.1s
+System.Management.Automation.RemoteException
+#6 [2/7] RUN groupadd --gid 9999 flink     && useradd --uid 9999 --gid 9999 --create-home --shell /bin/bash flink     && curl -fsSL --http1.1 --retry 5 --retry-delay 3 --retry-all-errors         --connect-timeout 20 --max-time 1800         "https://mirrors.huaweicloud.com/apache/flink/flink-1.20.5/flink-1.20.5-bin-scala_2.12.tgz"         -o /tmp/flink.tgz     && tar -xzf /tmp/flink.tgz -C /opt     && mv "/opt/flink-1.20.5" /opt/flink     && rm -f /tmp/flink.tgz     && mkdir -p /opt/flink/checkpoints /opt/flink/savepoints     && chown -R flink:flink /opt/flink
+#6 DONE 94.6s
+System.Management.Automation.RemoteException
+#7 [3/7] RUN python3 -m venv /opt/pyflink-venv     && /opt/pyflink-venv/bin/pip install --no-cache-dir --upgrade pip     && /opt/pyflink-venv/bin/pip install --no-cache-dir         --index-url https://pypi.tuna.tsinghua.edu.cn/simple         apache-flink==1.20.5     && /opt/pyflink-venv/bin/python -c "import importlib.metadata as m; print('PyFlink', m.version('apache-flink'))"
+#7 10.79 Requirement already satisfied: pip in /opt/pyflink-venv/lib/python3.10/site-packages (22.0.2)
+#7 11.70 Collecting pip
+#7 12.02   Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+#7 12.64      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 2.0/2.0 MB 3.3 MB/s eta 0:00:00
+#7 12.72 Installing collected packages: pip
+#7 12.72   Attempting uninstall: pip
+#7 12.72     Found existing installation: pip 22.0.2
+#7 13.21     Uninstalling pip-22.0.2:
+#7 13.22       Successfully uninstalled pip-22.0.2
+#7 15.47 Successfully installed pip-26.3.1
+#7 17.10 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+#7 17.94 Collecting apache-flink==1.20.5
+#7 18.06   Downloading apache_flink-1.20.5-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.8 MB)
+#7 18.44      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 2.8/2.8 MB 7.7 MB/s  0:00:00
+#7 18.60 Collecting py4j==0.10.9.7 (from apache-flink==1.20.5)
+#7 18.77   Downloading py4j-0.10.9.7-py2.py3-none-any.whl (200 kB)
+#7 19.00 Collecting python-dateutil<3,>=2.8.0 (from apache-flink==1.20.5)
+#7 19.14   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#7 19.68 Collecting apache-beam<2.49.0,>=2.43.0 (from apache-flink==1.20.5)
+#7 19.84   Downloading apache_beam-2.48.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (14.3 MB)
+#7 22.40      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 14.3/14.3 MB 5.7 MB/s  0:00:02
+#7 22.69 Collecting cloudpickle>=2.2.0 (from apache-flink==1.20.5)
+#7 22.82   Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+#7 22.96 Collecting avro-python3!=1.9.2,>=1.8.1 (from apache-flink==1.20.5)
+#7 23.15   Downloading avro-python3-1.10.2.tar.gz (38 kB)
+#7 23.24   Installing build dependencies: started
+#7 39.42   Installing build dependencies: finished with status 'done'
+#7 39.44   Getting requirements to build wheel: started
+#7 40.51   Getting requirements to build wheel: finished with status 'done'
+#7 40.53   Installing backend dependencies: started
+#7 46.71   Installing backend dependencies: finished with status 'done'
+#7 46.74   Preparing metadata (pyproject.toml): started
+#7 48.27   Preparing metadata (pyproject.toml): finished with status 'done'
+#7 48.85 Collecting pytz>=2018.3 (from apache-flink==1.20.5)
+#7 49.03   Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#7 49.95 Collecting fastavro!=1.8.0,>=1.1.0 (from apache-flink==1.20.5)
+#7 50.12   Downloading fastavro-1.12.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.2 MB)
+#7 50.58      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 3.2/3.2 MB 8.4 MB/s  0:00:00
+#7 50.80 Collecting requests>=2.26.0 (from apache-flink==1.20.5)
+#7 50.95   Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#7 51.72 Collecting protobuf>=3.19.0 (from apache-flink==1.20.5)
+#7 51.87   Downloading protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)
+#7 53.44 Collecting numpy>=1.22.4 (from apache-flink==1.20.5)
+#7 53.64   Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+#7 56.25      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 16.8/16.8 MB 6.7 MB/s  0:00:02
+#7 57.29 Collecting pandas<2.3,>=1.3.0 (from apache-flink==1.20.5)
+#7 57.56   Downloading pandas-2.2.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+#7 59.73      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 13.1/13.1 MB 6.1 MB/s  0:00:02
+#7 60.68 Collecting pyarrow<21.0.0,>=5.0.0 (from apache-flink==1.20.5)
+#7 61.20   Downloading pyarrow-20.0.0-cp310-cp310-manylinux_2_28_x86_64.whl (42.3 MB)
+#7 69.46      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 42.3/42.3 MB 5.1 MB/s  0:00:08
+#7 69.85 Collecting pemja<0.5.8,>=0.5.7 (from apache-flink==1.20.5)
+#7 69.99   Downloading pemja-0.5.7-cp310-cp310-manylinux1_x86_64.whl (64 kB)
+#7 70.15 Collecting httplib2>=0.19.0 (from apache-flink==1.20.5)
+#7 70.29   Downloading httplib2-0.32.1-py3-none-any.whl (92 kB)
+#7 70.83 Collecting ruamel.yaml>=0.18.4 (from apache-flink==1.20.5)
+#7 70.97   Downloading ruamel_yaml-0.19.1-py3-none-any.whl (118 kB)
+#7 71.32 Collecting setuptools<82.0.0,>=75.3 (from apache-flink==1.20.5)
+#7 71.47   Downloading setuptools-81.0.0-py3-none-any.whl (1.1 MB)
+#7 71.66      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 1.1/1.1 MB 5.8 MB/s  0:00:00
+#7 71.86 Collecting apache-flink-libraries<1.20.6,>=1.20.5 (from apache-flink==1.20.5)
+#7 72.04   Downloading apache_flink_libraries-1.20.5.tar.gz (232.0 MB)
+#7 116.9      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 232.0/232.0 MB 5.4 MB/s  0:00:44
+#7 129.2   Installing build dependencies: started
+#7 133.8   Installing build dependencies: finished with status 'done'
+#7 133.9   Getting requirements to build wheel: started
+#7 134.5   Getting requirements to build wheel: finished with status 'done'
+#7 134.5   Preparing metadata (pyproject.toml): started
+#7 134.9   Preparing metadata (pyproject.toml): finished with status 'done'
+#7 135.1 Collecting crcmod<2.0,>=1.7 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 135.2   Downloading crcmod-1.7.tar.gz (89 kB)
+#7 135.4   Installing build dependencies: started
+#7 140.7   Installing build dependencies: finished with status 'done'
+#7 140.7   Getting requirements to build wheel: started
+#7 141.5   Getting requirements to build wheel: finished with status 'done'
+#7 141.5   Preparing metadata (pyproject.toml): started
+#7 141.9   Preparing metadata (pyproject.toml): finished with status 'done'
+#7 143.1 Collecting orjson<4.0 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 143.2   Downloading orjson-3.13.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (130 kB)
+#7 143.4 Collecting dill<0.3.2,>=0.3.1.1 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 143.5   Downloading dill-0.3.1.1.tar.gz (151 kB)
+#7 143.6   Installing build dependencies: started
+#7 146.9   Installing build dependencies: finished with status 'done'
+#7 146.9   Getting requirements to build wheel: started
+#7 147.5   Getting requirements to build wheel: finished with status 'done'
+#7 147.5   Preparing metadata (pyproject.toml): started
+#7 148.0   Preparing metadata (pyproject.toml): finished with status 'done'
+#7 148.0 Collecting cloudpickle>=2.2.0 (from apache-flink==1.20.5)
+#7 148.1   Downloading cloudpickle-2.2.1-py3-none-any.whl (25 kB)
+#7 148.3 Collecting fasteners<1.0,>=0.3 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 148.4   Downloading fasteners-0.20-py3-none-any.whl (18 kB)
+#7 150.3 Collecting grpcio!=1.48.0,<2,>=1.33.1 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 150.5   Downloading grpcio-1.86.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
+#7 151.1      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 7.4/7.4 MB 12.0 MB/s  0:00:00
+#7 151.3 Collecting hdfs<3.0.0,>=2.1.0 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 151.4   Downloading hdfs-2.7.3.tar.gz (43 kB)
+#7 151.5   Installing build dependencies: started
+#7 153.9   Installing build dependencies: finished with status 'done'
+#7 153.9   Getting requirements to build wheel: started
+#7 154.6   Getting requirements to build wheel: finished with status 'done'
+#7 154.6   Preparing metadata (pyproject.toml): started
+#7 155.0   Preparing metadata (pyproject.toml): finished with status 'done'
+#7 155.1 Collecting httplib2>=0.19.0 (from apache-flink==1.20.5)
+#7 155.2   Downloading httplib2-0.22.0-py3-none-any.whl (96 kB)
+#7 155.2 Collecting numpy>=1.22.4 (from apache-flink==1.20.5)
+#7 155.4   Downloading numpy-1.24.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (17.3 MB)
+#7 157.1      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 17.3/17.3 MB 10.0 MB/s  0:00:01
+#7 157.3 Collecting objsize<0.7.0,>=0.6.1 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 157.5   Downloading objsize-0.6.1-py3-none-any.whl (9.3 kB)
+#7 158.5 Collecting pymongo<5.0.0,>=3.8.0 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 158.7   Downloading pymongo-4.18.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.1 MB)
+#7 158.8      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 1.1/1.1 MB 8.2 MB/s  0:00:00
+#7 159.0 Collecting proto-plus<2,>=1.7.1 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 159.2   Downloading proto_plus-1.29.0-py3-none-any.whl (50 kB)
+#7 159.2 Collecting protobuf>=3.19.0 (from apache-flink==1.20.5)
+#7 159.4   Downloading protobuf-4.23.4-cp37-abi3-manylinux2014_x86_64.whl (304 kB)
+#7 159.6 Collecting pydot<2,>=1.2.0 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 159.7   Downloading pydot-1.4.2-py2.py3-none-any.whl (21 kB)
+#7 161.3 Collecting regex>=2020.6.8 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 161.4   Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (797 kB)
+#7 161.5      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 797.6/797.6 kB 14.9 MB/s  0:00:00
+#7 161.7 Collecting typing-extensions>=3.7.0 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 161.8   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#7 162.2 Collecting zstandard<1,>=0.18.0 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 162.3   Downloading zstandard-0.25.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.6 MB)
+#7 163.2      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 5.6/5.6 MB 6.7 MB/s  0:00:00
+#7 163.2 Collecting pyarrow<21.0.0,>=5.0.0 (from apache-flink==1.20.5)
+#7 163.3   Downloading pyarrow-11.0.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (34.9 MB)
+#7 167.3      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 34.9/34.9 MB 8.8 MB/s  0:00:03
+#7 167.6 Collecting docopt (from hdfs<3.0.0,>=2.1.0->apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 167.7   Downloading docopt-0.6.2.tar.gz (25 kB)
+#7 167.8   Installing build dependencies: started
+#7 169.9   Installing build dependencies: finished with status 'done'
+#7 169.9   Getting requirements to build wheel: started
+#7 170.5   Getting requirements to build wheel: finished with status 'done'
+#7 170.5   Preparing metadata (pyproject.toml): started
+#7 170.9   Preparing metadata (pyproject.toml): finished with status 'done'
+#7 171.1 Collecting six>=1.9.0 (from hdfs<3.0.0,>=2.1.0->apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 171.2   Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#7 171.3 Collecting pyparsing!=3.0.0,!=3.0.1,!=3.0.2,!=3.0.3,<4,>=2.4.2 (from httplib2>=0.19.0->apache-flink==1.20.5)
+#7 171.4   Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+#7 171.6 Collecting tzdata>=2022.7 (from pandas<2.3,>=1.3.0->apache-flink==1.20.5)
+#7 171.7   Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#7 171.9 Collecting find-libpython (from pemja<0.5.8,>=0.5.7->apache-flink==1.20.5)
+#7 172.0   Downloading find_libpython-0.5.1-py3-none-any.whl (9.2 kB)
+#7 172.0 Collecting proto-plus<2,>=1.7.1 (from apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 172.1   Downloading proto_plus-1.28.4-py3-none-any.whl (50 kB)
+#7 172.1 INFO: pip is looking at multiple versions of proto-plus to determine which version is compatible with other requirements. This could take a while.
+#7 172.3   Downloading proto_plus-1.28.3-py3-none-any.whl (50 kB)
+#7 172.4   Downloading proto_plus-1.28.2-py3-none-any.whl (50 kB)
+#7 172.5   Downloading proto_plus-1.28.1-py3-none-any.whl (50 kB)
+#7 172.6   Downloading proto_plus-1.28.0-py3-none-any.whl (50 kB)
+#7 172.8   Downloading proto_plus-1.27.2-py3-none-any.whl (50 kB)
+#7 173.0   Downloading proto_plus-1.27.1-py3-none-any.whl (50 kB)
+#7 173.2 Collecting dnspython<3.0.0,>=2.7.0 (from pymongo<5.0.0,>=3.8.0->apache-beam<2.49.0,>=2.43.0->apache-flink==1.20.5)
+#7 173.4   Downloading dnspython-2.8.0-py3-none-any.whl (331 kB)
+#7 173.9 Collecting charset_normalizer<4,>=2 (from requests>=2.26.0->apache-flink==1.20.5)
+#7 174.0   Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#7 174.3 Collecting idna<4,>=2.5 (from requests>=2.26.0->apache-flink==1.20.5)
+#7 174.4   Downloading idna-3.22-py3-none-any.whl (70 kB)
+#7 174.6 Collecting urllib3<3,>=1.26 (from requests>=2.26.0->apache-flink==1.20.5)
+#7 174.8   Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#7 175.0 Collecting certifi>=2023.5.7 (from requests>=2.26.0->apache-flink==1.20.5)
+#7 175.1   Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#7 175.2 Building wheels for collected packages: apache-flink-libraries, crcmod, dill, hdfs, avro-python3, docopt
+#7 175.3   Building wheel for apache-flink-libraries (pyproject.toml): started
+#7 227.6   Building wheel for apache-flink-libraries (pyproject.toml): finished with status 'done'
+#7 228.6   Created wheel for apache-flink-libraries: filename=apache_flink_libraries-1.20.5-py2.py3-none-any.whl size=232086975 sha256=f358f4f4a8881a61e509da5a732160410f75ced2a4c4ae6e21f953b469febda3
+#7 228.6   Stored in directory: /tmp/pip-ephem-wheel-cache-cph9qg26/wheels/4c/29/21/021091b6dc05e661eed7ce275f885065563ee1f2796d3aa956
+#7 228.7   Building wheel for crcmod (pyproject.toml): started
+#7 229.6   Building wheel for crcmod (pyproject.toml): finished with status 'done'
+#7 229.6   Created wheel for crcmod: filename=crcmod-1.7-py3-none-any.whl size=18911 sha256=1ee2f075f53200170dc2b2ed152ddf794b9dd74eb8d60540d290ea0993571200
+#7 229.6   Stored in directory: /tmp/pip-ephem-wheel-cache-cph9qg26/wheels/78/30/21/160bc71114a7959e68ea098676241291515e71377d8db6ceea
+#7 229.6   Building wheel for dill (pyproject.toml): started
+#7 230.2   Building wheel for dill (pyproject.toml): finished with status 'done'
+#7 230.2   Created wheel for dill: filename=dill-0.3.1.1-py3-none-any.whl size=78634 sha256=cb407c37a26b6e35d32e4a83ce582fc76797fd06bdeb677328bb63f59ecaaccc
+#7 230.2   Stored in directory: /tmp/pip-ephem-wheel-cache-cph9qg26/wheels/6b/3c/18/3311786f95f247a276519c88e9eae22f27ddc9a839ffde0371
+#7 230.2   Building wheel for hdfs (pyproject.toml): started
+#7 230.8   Building wheel for hdfs (pyproject.toml): finished with status 'done'
+#7 230.8   Created wheel for hdfs: filename=hdfs-2.7.3-py3-none-any.whl size=34431 sha256=962d5acaa21d90de980e9194e5d8b3787271065591a8bac5470f8b9887bf9f4c
+#7 230.8   Stored in directory: /tmp/pip-ephem-wheel-cache-cph9qg26/wheels/7e/1b/11/0a51970aaa93064cd38c3fb5c57dce7faa64abc38ef00f9a13
+#7 230.8   Building wheel for avro-python3 (pyproject.toml): started
+#7 231.4   Building wheel for avro-python3 (pyproject.toml): finished with status 'done'
+#7 231.4   Created wheel for avro-python3: filename=avro_python3-1.10.2-py3-none-any.whl size=43993 sha256=7b86ee8efb2a847b7bb1e935d121343759a7e2895e892bd5a5fba90b7ab2ec08
+#7 231.4   Stored in directory: /tmp/pip-ephem-wheel-cache-cph9qg26/wheels/a2/1b/76/503884aa0fc5640a2a0e4a6a6bda1847e38e72fe3aab2df267
+#7 231.4   Building wheel for docopt (pyproject.toml): started
+#7 232.0   Building wheel for docopt (pyproject.toml): finished with status 'done'
+#7 232.0   Created wheel for docopt: filename=docopt-0.6.2-py2.py3-none-any.whl size=13781 sha256=0ccd599de4b19bef83add2926b8a47db851eb2b396a78ea6f6cd52eab30a978f
+#7 232.0   Stored in directory: /tmp/pip-ephem-wheel-cache-cph9qg26/wheels/64/c4/9e/f0871619d76c4c023953046527c4419afbaedce1f74cba7e33
+#7 232.0 Successfully built apache-flink-libraries crcmod dill hdfs avro-python3 docopt
+#7 232.5 Installing collected packages: pytz, py4j, docopt, crcmod, zstandard, urllib3, tzdata, typing-extensions, six, setuptools, ruamel.yaml, regex, pyparsing, protobuf, orjson, objsize, numpy, idna, find-libpython, fasteners, fastavro, dnspython, dill, cloudpickle, charset_normalizer, certifi, avro-python3, apache-flink-libraries, requests, python-dateutil, pymongo, pydot, pyarrow, proto-plus, pemja, httplib2, grpcio, pandas, hdfs, apache-beam, apache-flink
+#7 235.2   Attempting uninstall: setuptools
+#7 235.2     Found existing installation: setuptools 59.6.0
+#7 235.3     Uninstalling setuptools-59.6.0:
+#7 235.4       Successfully uninstalled setuptools-59.6.0
+#7 284.0 
+#7 284.0 Successfully installed apache-beam-2.48.0 apache-flink-1.20.5 apache-flink-libraries-1.20.5 avro-python3-1.10.2 certifi-2026.11.20 charset_normalizer-3.5.3 cloudpickle-2.2.1 crcmod-1.7 dill-0.3.1.1 dnspython-2.8.0 docopt-0.6.2 fastavro-1.12.2 fasteners-0.20 find-libpython-0.5.1 grpcio-1.86.1 hdfs-2.7.3 httplib2-0.22.0 idna-3.22 numpy-1.24.4 objsize-0.6.1 orjson-3.13.0 pandas-2.2.3 pemja-0.5.7 proto-plus-1.27.1 protobuf-4.23.4 py4j-0.10.9.7 pyarrow-11.0.0 pydot-1.4.2 pymongo-4.18.3 pyparsing-3.3.3 python-dateutil-2.9.0.post0 pytz-2026.6 regex-2026.9.29 requests-2.34.2 ruamel.yaml-0.19.1 setuptools-81.0.0 six-1.17.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 zstandard-0.25.0
+#7 286.8 PyFlink 1.20.5
+#7 DONE 291.6s
+System.Management.Automation.RemoteException
+#8 [4/7] RUN curl -fsSL --http1.1 --retry 5 --retry-delay 3 --retry-all-errors         --connect-timeout 20         --output /opt/flink/lib/flink-sql-connector-kafka-3.4.0-1.20.jar         "https://maven.aliyun.com/repository/public/org/apache/flink/flink-sql-connector-kafka/3.4.0-1.20/flink-sql-connector-kafka-3.4.0-1.20.jar"     && chown flink:flink /opt/flink/lib/flink-sql-connector-kafka-3.4.0-1.20.jar     && ls -l /opt/flink/lib/flink-sql-connector-kafka-3.4.0-1.20.jar
+#8 5.219 -rw-r--r-- 1 flink flink 5602516 Dec 15 01:31 /opt/flink/lib/flink-sql-connector-kafka-3.4.0-1.20.jar
+#8 DONE 5.4s
+System.Management.Automation.RemoteException
+#9 [5/7] COPY entrypoint.sh /docker-entrypoint.sh
+#9 DONE 0.3s
+System.Management.Automation.RemoteException
+#10 [6/7] RUN chmod +x /docker-entrypoint.sh
+#10 DONE 1.2s
+System.Management.Automation.RemoteException
+#11 [7/7] WORKDIR /opt/flink
+#11 DONE 0.2s
+System.Management.Automation.RemoteException
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 143.0s done
+#12 exporting manifest sha256:8c6ce38a1e72fc2ea739218ac8e8965f28b1c2e2e85306b37647f34e7da36cdc 0.1s done
+#12 exporting config sha256:22f9234713b51b79591ea7c930da0f2c99e1162870c076cb12b6f445f0d70eea
+#12 exporting config sha256:22f9234713b51b79591ea7c930da0f2c99e1162870c076cb12b6f445f0d70eea 0.1s done
+#12 exporting attestation manifest sha256:fe6e8bc513bd7316810d178187cd0a6ee2c13deb0df2a6b44fc3c702e0102cff
+#12 exporting attestation manifest sha256:fe6e8bc513bd7316810d178187cd0a6ee2c13deb0df2a6b44fc3c702e0102cff 0.3s done
+#12 exporting manifest list sha256:3083529adaf961fb4cbbe818686d935cc5c564eaa731fa47c6bf14a72f0d4167 0.1s done
+#12 naming to docker.io/sctp/flink:1.20.5 0.1s done
+#12 unpacking to docker.io/sctp/flink:1.20.5
+#12 unpacking to docker.io/sctp/flink:1.20.5 211.6s done
+#12 DONE 355.9s
+BUILD OK: sctp/flink:1.20.5 in 754.8s
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.00kB 0.1s done
+#1 DONE 0.1s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/sctp/base-jre17:1.0
+#2 DONE 0.2s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#4 [1/3] FROM docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79
+#4 resolve docker.io/sctp/base-jre17:1.0@sha256:e7d745da20b52beaf1518b7eb15e908cc7df475e480eccf83d4ab88229125c79 0.1s done
+#4 CACHED
+System.Management.Automation.RemoteException
+#5 [2/3] RUN python3 -m venv /opt/dashboard-venv     && /opt/dashboard-venv/bin/pip install --no-cache-dir --upgrade pip     && /opt/dashboard-venv/bin/pip install --no-cache-dir         --index-url https://pypi.tuna.tsinghua.edu.cn/simple         streamlit==1.41.1 plotly==5.24.1 pandas==2.2.3 pyarrow==18.1.0 PyYAML==6.0.2     && /opt/dashboard-venv/bin/python -c "import streamlit, plotly, pandas; print('dashboard deps ok')"
+#5 16.85 Requirement already satisfied: pip in /opt/dashboard-venv/lib/python3.10/site-packages (22.0.2)
+#5 17.48 Collecting pip
+#5 17.81   Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+#5 18.30      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 2.0/2.0 MB 4.1 MB/s eta 0:00:00
+#5 18.41 Installing collected packages: pip
+#5 18.41   Attempting uninstall: pip
+#5 18.41     Found existing installation: pip 22.0.2
+#5 19.29     Uninstalling pip-22.0.2:
+#5 19.33       Successfully uninstalled pip-22.0.2
+#5 25.37 Successfully installed pip-26.3.1
+#5 28.49 Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+#5 29.45 Collecting streamlit==1.41.1
+#5 29.71   Downloading streamlit-1.41.1-py2.py3-none-any.whl (9.1 MB)
+#5 31.20      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 9.1/9.1 MB 6.3 MB/s  0:00:01
+#5 31.56 Collecting plotly==5.24.1
+#5 31.75   Downloading plotly-5.24.1-py3-none-any.whl (19.1 MB)
+#5 34.37      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 19.1/19.1 MB 7.5 MB/s  0:00:02
+#5 36.48 Collecting pandas==2.2.3
+#5 36.63   Downloading pandas-2.2.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+#5 38.67      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 13.1/13.1 MB 6.8 MB/s  0:00:02
+#5 39.57 Collecting pyarrow==18.1.0
+#5 39.73   Downloading pyarrow-18.1.0-cp310-cp310-manylinux_2_28_x86_64.whl (40.1 MB)
+#5 47.60      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 40.1/40.1 MB 5.1 MB/s  0:00:07
+#5 48.29 Collecting PyYAML==6.0.2
+#5 48.43   Downloading PyYAML-6.0.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (751 kB)
+#5 48.79      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 751.2/751.2 kB 2.0 MB/s  0:00:00
+#5 49.04 Collecting altair<6,>=4.0 (from streamlit==1.41.1)
+#5 49.29   Downloading altair-5.5.0-py3-none-any.whl (731 kB)
+#5 50.91      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 731.2/731.2 kB 1.1 MB/s  0:00:01
+#5 51.22 Collecting blinker<2,>=1.0.0 (from streamlit==1.41.1)
+#5 51.41   Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#5 51.70 Collecting cachetools<6,>=4.0 (from streamlit==1.41.1)
+#5 51.92   Downloading cachetools-5.5.2-py3-none-any.whl (10 kB)
+#5 52.20 Collecting click<9,>=7.0 (from streamlit==1.41.1)
+#5 52.36   Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#5 54.88 Collecting numpy<3,>=1.23 (from streamlit==1.41.1)
+#5 55.02   Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+#5 58.10      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 16.8/16.8 MB 5.5 MB/s  0:00:03
+#5 58.43 Collecting packaging<25,>=20 (from streamlit==1.41.1)
+#5 58.58   Downloading packaging-24.2-py3-none-any.whl (65 kB)
+#5 59.60 Collecting pillow<12,>=7.1.0 (from streamlit==1.41.1)
+#5 59.80   Downloading pillow-11.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.6 MB)
+#5 60.67      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 6.6/6.6 MB 8.1 MB/s  0:00:00
+#5 61.70 Collecting protobuf<6,>=3.20 (from streamlit==1.41.1)
+#5 61.86   Downloading protobuf-5.29.6-cp38-abi3-manylinux2014_x86_64.whl (320 kB)
+#5 62.19 Collecting requests<3,>=2.27 (from streamlit==1.41.1)
+#5 62.37   Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#5 62.70 Collecting rich<14,>=10.14.0 (from streamlit==1.41.1)
+#5 62.88   Downloading rich-13.9.4-py3-none-any.whl (242 kB)
+#5 63.11 Collecting tenacity<10,>=8.1.0 (from streamlit==1.41.1)
+#5 63.29   Downloading tenacity-9.2.1-py3-none-any.whl (32 kB)
+#5 63.44 Collecting toml<2,>=0.10.1 (from streamlit==1.41.1)
+#5 63.60   Downloading toml-0.10.2-py2.py3-none-any.whl (16 kB)
+#5 63.86 Collecting typing-extensions<5,>=4.3.0 (from streamlit==1.41.1)
+#5 64.04   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#5 64.49 Collecting watchdog<7,>=2.1.5 (from streamlit==1.41.1)
+#5 64.65   Downloading watchdog-6.0.0-py3-none-manylinux2014_x86_64.whl (79 kB)
+#5 64.94 Collecting gitpython!=3.1.19,<4,>=3.0.7 (from streamlit==1.41.1)
+#5 65.13   Downloading gitpython-3.2.1-py3-none-any.whl (231 kB)
+#5 65.37 Collecting pydeck<1,>=0.8.0b4 (from streamlit==1.41.1)
+#5 65.56   Downloading pydeck-0.9.4-py2.py3-none-any.whl (13.1 MB)
+#5 67.39      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 13.1/13.1 MB 7.3 MB/s  0:00:01
+#5 67.93 Collecting tornado<7,>=6.0.3 (from streamlit==1.41.1)
+#5 68.14   Downloading tornado-6.5.10-cp39-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (467 kB)
+#5 68.45 Collecting python-dateutil>=2.8.2 (from pandas==2.2.3)
+#5 68.72   Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+#5 69.21 Collecting pytz>=2020.1 (from pandas==2.2.3)
+#5 69.35   Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+#5 69.60 Collecting tzdata>=2022.7 (from pandas==2.2.3)
+#5 69.75   Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#5 70.07 Collecting jinja2 (from altair<6,>=4.0->streamlit==1.41.1)
+#5 70.24   Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#5 70.68 Collecting jsonschema>=3.0 (from altair<6,>=4.0->streamlit==1.41.1)
+#5 71.05   Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+#5 71.45 Collecting narwhals>=1.14.2 (from altair<6,>=4.0->streamlit==1.41.1)
+#5 71.64   Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+#5 72.06 Collecting gitdb<5,>=4.0.1 (from gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.41.1)
+#5 72.25   Downloading gitdb-4.0.12-py3-none-any.whl (62 kB)
+#5 72.63 Collecting smmap<6,>=3.0.1 (from gitdb<5,>=4.0.1->gitpython!=3.1.19,<4,>=3.0.7->streamlit==1.41.1)
+#5 72.82   Downloading smmap-5.0.3-py3-none-any.whl (24 kB)
+#5 73.71 Collecting charset_normalizer<4,>=2 (from requests<3,>=2.27->streamlit==1.41.1)
+#5 73.89   Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#5 74.10 Collecting idna<4,>=2.5 (from requests<3,>=2.27->streamlit==1.41.1)
+#5 74.25   Downloading idna-3.22-py3-none-any.whl (70 kB)
+#5 74.51 Collecting urllib3<3,>=1.26 (from requests<3,>=2.27->streamlit==1.41.1)
+#5 74.68   Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#5 74.90 Collecting certifi>=2023.5.7 (from requests<3,>=2.27->streamlit==1.41.1)
+#5 75.05   Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#5 75.32 Collecting markdown-it-py>=2.2.0 (from rich<14,>=10.14.0->streamlit==1.41.1)
+#5 75.49   Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+#5 75.75 Collecting pygments<3.0.0,>=2.13.0 (from rich<14,>=10.14.0->streamlit==1.41.1)
+#5 75.90   Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+#5 76.12      ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü 1.3/1.3 MB 7.6 MB/s  0:00:00
+#5 76.64 Collecting MarkupSafe>=2.0 (from jinja2->altair<6,>=4.0->streamlit==1.41.1)
+#5 76.80   Downloading markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (20 kB)
+#5 77.05 Collecting attrs>=22.2.0 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.41.1)
+#5 77.22   Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#5 77.56 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.41.1)
+#5 77.74   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#5 77.97 Collecting referencing>=0.28.4 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.41.1)
+#5 78.15   Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#5 80.29 Collecting rpds-py>=0.25.0 (from jsonschema>=3.0->altair<6,>=4.0->streamlit==1.41.1)
+#5 80.50   Downloading rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (390 kB)
+#5 80.80 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich<14,>=10.14.0->streamlit==1.41.1)
+#5 80.96   Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#5 81.24 Collecting six>=1.6 (from python-dateutil>=2.8.2->pandas==2.2.3)
+#5 81.43   Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#5 82.44 Installing collected packages: pytz, watchdog, urllib3, tzdata, typing-extensions, tornado, toml, tenacity, smmap, six, rpds-py, PyYAML, pygments, pyarrow, protobuf, pillow, packaging, numpy, narwhals, mdurl, MarkupSafe, idna, click, charset_normalizer, certifi, cachetools, blinker, attrs, requests, referencing, python-dateutil, plotly, markdown-it-py, jinja2, gitdb, rich, pydeck, pandas, jsonschema-specifications, gitpython, jsonschema, altair, streamlit
+#5 215.3 
+#5 215.3 Successfully installed MarkupSafe-3.0.4 PyYAML-6.0.2 altair-5.5.0 attrs-26.1.0 blinker-1.9.0 cachetools-5.5.2 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 gitdb-4.0.12 gitpython-3.2.1 idna-3.22 jinja2-3.1.6 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 markdown-it-py-4.3.0 mdurl-0.1.2 narwhals-2.30.0 numpy-2.2.6 packaging-24.2 pandas-2.2.3 pillow-11.3.0 plotly-5.24.1 protobuf-5.29.6 pyarrow-18.1.0 pydeck-0.9.4 pygments-2.21.0 python-dateutil-3.0.0 pytz-2026.6 referencing-0.37.0 requests-2.34.2 rich-13.9.4 rpds-py-0.30.0 six-1.17.0 smmap-5.0.3 streamlit-1.41.1 tenacity-9.2.1 toml-0.10.2 tornado-6.5.10 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 watchdog-6.0.0
+#5 224.2 dashboard deps ok
+#5 DONE 227.4s
+System.Management.Automation.RemoteException
+#6 [3/3] WORKDIR /opt/project
+#6 DONE 3.4s
+System.Management.Automation.RemoteException
+#7 exporting to image
+#7 exporting layers
+#7 exporting layers 73.8s done
+#7 exporting manifest sha256:d171c385725d7514974a3c2141e1f043c0a587cccd27339e53bef1042ab2b3b2
+#7 exporting manifest sha256:d171c385725d7514974a3c2141e1f043c0a587cccd27339e53bef1042ab2b3b2 0.1s done
+#7 exporting config sha256:c5ba32b5f29cc25f2315d61a1977caf6a36af37e5d92fa3bf4a9123c70b9cd7e
+#7 exporting config sha256:c5ba32b5f29cc25f2315d61a1977caf6a36af37e5d92fa3bf4a9123c70b9cd7e 0.1s done
+#7 exporting attestation manifest sha256:bfe8061892088caa0d4bb8c2b349af936faff8e116a4c59c3e35c738391f8350
+#7 exporting attestation manifest sha256:bfe8061892088caa0d4bb8c2b349af936faff8e116a4c59c3e35c738391f8350 0.1s done
+#7 exporting manifest list sha256:830258a2340fe95f03ece0e76bf28e694e0800721e17812dd57c9e218abac6a7 0.1s done
+#7 naming to docker.io/sctp/dashboard:1.0 0.0s done
+#7 unpacking to docker.io/sctp/dashboard:1.0
+#7 unpacking to docker.io/sctp/dashboard:1.0 84.1s done
+#7 DONE 159.3s
+BUILD OK: sctp/dashboard:1.0 in 402.5s
+sctp/dashboard:1.0  1.28GB
+sctp/flink:1.20.5  2.58GB
+sctp/kafka:4.4.0  747MB
+sctp/spark:4.3.0  1.66GB
+sctp/hadoop:3.5.0  2.41GB
+sctp/base-jre17:1.0  470MB
+
+Build completed: 2026-12-15T09:43:48.2309881+08:00

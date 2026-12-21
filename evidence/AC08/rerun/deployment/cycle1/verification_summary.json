@@ -1,0 +1,15 @@
+{
+    "generated_at_utc":  "2026-12-16T12:53:57.8794803Z",
+    "command":  "scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke",
+    "namenode":  "sctp-student-namenode-1",
+    "live_datanodes":  3,
+    "expected_datanodes":  3,
+    "replication_factor":  3,
+    "smoke_path":  "/raw/smoke/hello_sctp.txt",
+    "smoke_content_match":  true,
+    "spark_read_ok":  false,
+    "spark_write_ok":  false,
+    "dataset_upload":  "skipped",
+    "disk_before_gib":  18.28,
+    "disk_after_gib":  18.26
+}

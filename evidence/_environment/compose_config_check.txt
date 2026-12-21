@@ -1,0 +1,4 @@
+﻿profile=storage config-exit=0
+profile=batch config-exit=0
+profile=streaming config-exit=0
+profile=dashboard config-exit=0

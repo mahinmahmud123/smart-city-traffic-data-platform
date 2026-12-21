@@ -1,0 +1,70 @@
+{
+  "bootstrap": "localhost:29092",
+  "delivery_guarantee_observed": "at_least_once_kafka_sink",
+  "distinct_window_rows": 12000,
+  "duplicate_at_least_once_emissions_collapsed": 0,
+  "duplicate_event_ids": [
+    "uci-silver-e5e80bea9f9703bb093f"
+  ],
+  "duplicate_messages_read": 1,
+  "engine_status": "live_flink",
+  "exact_duplicate_emissions_collapsed": 0,
+  "generated_at_utc": "2026-12-16T02:47:24.216162Z",
+  "hdfs_staging": {
+    "hdfs_path": "/gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet",
+    "local_staging_path": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\gold_staging\\traffic_window_metrics_v1.parquet",
+    "readback_local_path": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\hdfs_readback\\traffic_window_metrics_v1.parquet",
+    "readback_matches": true,
+    "readback_sha256": "a02a74ac1724e6840bfd10baff32addc15491c9c87af5023dbe311c439d0f183",
+    "readback_size_bytes": 194153,
+    "sha256": "a02a74ac1724e6840bfd10baff32addc15491c9c87af5023dbe311c439d0f183",
+    "size_bytes": 194153,
+    "uploaded": true
+  },
+  "invalid_breakdown": {
+    "invalid_numeric_negative": 1,
+    "invalid_numeric_type": 1,
+    "invalid_timestamp": 1,
+    "malformed_json": 1,
+    "missing_required_field_traffic_count": 1
+  },
+  "invalid_messages_read": 5,
+  "late_data_policy": "Expired late events are emitted to the late topic and are not counted back into window rows; late_event_count is null by contract.",
+  "late_event_ids": [
+    "injected-late-event-000001"
+  ],
+  "late_messages_read": 1,
+  "local_parquet_path": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\traffic_window_metrics_v1.parquet",
+  "metrics_messages_read": 12000,
+  "metrics_topic": "traffic.window.metrics",
+  "road_ids": [
+    "I94-WB"
+  ],
+  "source_label": "historical_source_replay",
+  "sum_event_count_in_window_rows": 12000,
+  "sum_traffic_count_total": 39141686,
+  "topic_beginning_offsets": {
+    "traffic.events.duplicate": 0,
+    "traffic.events.invalid": 0,
+    "traffic.events.late": 0,
+    "traffic.window.metrics": 0
+  },
+  "topic_end_offsets": {
+    "traffic.events.duplicate": 1,
+    "traffic.events.invalid": 5,
+    "traffic.events.late": 1,
+    "traffic.window.metrics": 12000
+  },
+  "topic_retained_messages": {
+    "traffic.events.duplicate": 1,
+    "traffic.events.invalid": 5,
+    "traffic.events.late": 1,
+    "traffic.window.metrics": 12000
+  },
+  "window_rows_updated_by_reemission": 0,
+  "window_rows_with_multiple_emissions": 0,
+  "window_start_range_utc": [
+    "2012-10-02T15:00:00Z",
+    "2014-04-22T03:00:00Z"
+  ]
+}

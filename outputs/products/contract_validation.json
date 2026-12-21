@@ -1,0 +1,60 @@
+{
+  "all_passed": true,
+  "generated_at_utc": "2026-12-16T03:54:03.800248Z",
+  "products_validated": [
+    "traffic_hourly_v1",
+    "traffic_features_v1",
+    "road_image_manifest_v1",
+    "traffic_window_metrics_v1"
+  ],
+  "results": {
+    "road_image_manifest_v1": {
+      "business_rule_checks_passed": 23,
+      "business_rule_checks_total": 23,
+      "contract": "road_image_manifest_v1",
+      "contract_file": "road_image_manifest_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "product_name": "road_image_manifest_v1",
+      "readback_verified": true,
+      "rows_checked": 7481,
+      "rows_failed": 0
+    },
+    "traffic_features_v1": {
+      "business_rule_checks_passed": 19,
+      "business_rule_checks_total": 19,
+      "contract": "traffic_features_v1",
+      "contract_file": "traffic_features_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "product_name": "traffic_features_v1",
+      "readback_verified": true,
+      "rows_checked": 40565,
+      "rows_failed": 0
+    },
+    "traffic_hourly_v1": {
+      "business_rule_checks_passed": 15,
+      "business_rule_checks_total": 15,
+      "contract": "traffic_hourly_v1",
+      "contract_file": "traffic_hourly_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "product_name": "traffic_hourly_v1",
+      "readback_verified": true,
+      "rows_checked": 40565,
+      "rows_failed": 0
+    },
+    "traffic_window_metrics_v1": {
+      "business_rule_checks_passed": 24,
+      "business_rule_checks_total": 24,
+      "contract": "traffic_window_metrics_v1",
+      "contract_file": "traffic_window_metrics_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "product_name": "traffic_window_metrics_v1",
+      "readback_verified": true,
+      "rows_checked": 13000,
+      "rows_failed": 0
+    }
+  }
+}

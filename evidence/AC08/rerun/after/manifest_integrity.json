@@ -1,0 +1,187 @@
+{
+  "manifests": {
+    "kitti_object_detection.manifest.json": {
+      "bytes_sha256": "2a4f334689abac2978a22ac219b6cdd8c92af21635592b5753bbea58aef07fe2",
+      "counts": {
+        "devkit_available": false,
+        "empty_label_files": 0,
+        "label_file_count": 7481,
+        "malformed_label_lines": 0,
+        "total_objects": 51865
+      },
+      "label_file_count": 7481,
+      "recorded_files": [
+        {
+          "actual_path": "data/raw/kitti/data_object_label_2.zip",
+          "actual_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+          "actual_size_bytes": 5601213,
+          "file_name": "data_object_label_2.zip",
+          "label": "official_training_labels",
+          "matches_recorded": true,
+          "recorded_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+          "recorded_size_bytes": 5601213
+        },
+        {
+          "actual_path": "data/raw/kitti/road_image_manifest_source.csv",
+          "actual_sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+          "actual_size_bytes": 2671242,
+          "file_name": "road_image_manifest_source.csv",
+          "label": "metadata_only_manifest",
+          "matches_recorded": true,
+          "recorded_sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+          "recorded_size_bytes": 2671242
+        }
+      ],
+      "recorded_files_all_match": true,
+      "row_count": null,
+      "size_bytes": 3220,
+      "source_id": "kitti_object_detection",
+      "stable_document_sha256": "5b1a4063bfade4d5cd4eb210c884515965c44a7759494ea21534862b0ce5ca11",
+      "volatile_fields_removed": [
+        "acquisition_start_utc",
+        "generated_at_utc",
+        "profiled_at_utc",
+        "retrieved_at_utc"
+      ]
+    },
+    "nyc_tlc_trips.manifest.json": {
+      "bytes_sha256": "83bd09e9ec554a99e60708563f638bf039126cb9253be123e3cd8e83503cd5d5",
+      "counts": {
+        "distinct_business_records": null,
+        "row_count": 2964624
+      },
+      "label_file_count": null,
+      "recorded_files": [
+        {
+          "actual_path": "data/raw/tlc/yellow_tripdata_2024-01.parquet",
+          "actual_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+          "actual_size_bytes": 49961641,
+          "file_name": "yellow_tripdata_2024-01.parquet",
+          "label": "official_monthly_parquet",
+          "matches_recorded": true,
+          "recorded_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+          "recorded_size_bytes": 49961641
+        }
+      ],
+      "recorded_files_all_match": true,
+      "row_count": 2964624,
+      "size_bytes": 6288,
+      "source_id": "nyc_tlc_trips",
+      "stable_document_sha256": "964cb0fa0c2248916c043834139633f5e07cb7bd13ce81c2aa9b54688fb9e9f9",
+      "volatile_fields_removed": [
+        "acquisition_start_utc",
+        "generated_at_utc",
+        "profiled_at_utc",
+        "retrieved_at_utc"
+      ]
+    },
+    "open_meteo_archive.manifest.json": {
+      "bytes_sha256": "b5b944a9e29cc8e82e0e5462901ab0bdd72768bae1361690a17ffb7174ce58dc",
+      "counts": {
+        "row_count": 52560
+      },
+      "label_file_count": null,
+      "recorded_files": [
+        {
+          "actual_path": "data/raw/open_meteo/open_meteo_response.json",
+          "actual_sha256": "593e766db03ceaa2417ffd5008bfd90dc6faf366e740e4589135bd9d38c3fd58",
+          "actual_size_bytes": 2716359,
+          "file_name": "open_meteo_response.json",
+          "label": "raw_api_response",
+          "matches_recorded": true,
+          "recorded_sha256": "593e766db03ceaa2417ffd5008bfd90dc6faf366e740e4589135bd9d38c3fd58",
+          "recorded_size_bytes": 2716359
+        },
+        {
+          "actual_path": "data/raw/open_meteo/open_meteo_hourly.csv",
+          "actual_sha256": "a685b120043ffa239a09dd05483ff3c4d159f5aadfbed3f26c5d33ec175741e2",
+          "actual_size_bytes": 2508082,
+          "file_name": "open_meteo_hourly.csv",
+          "label": "normalized_hourly_csv",
+          "matches_recorded": true,
+          "recorded_sha256": "a685b120043ffa239a09dd05483ff3c4d159f5aadfbed3f26c5d33ec175741e2",
+          "recorded_size_bytes": 2508082
+        }
+      ],
+      "recorded_files_all_match": true,
+      "row_count": 52560,
+      "size_bytes": 3722,
+      "source_id": "open_meteo_archive",
+      "stable_document_sha256": "cb2a745099ae5b1f42e96bafd3de98ca6816b813369cfab52e63da5a00410d83",
+      "volatile_fields_removed": [
+        "acquisition_start_utc",
+        "generated_at_utc",
+        "profiled_at_utc",
+        "retrieved_at_utc"
+      ]
+    },
+    "uci_metro_traffic.manifest.json": {
+      "bytes_sha256": "6efcbe49c499fb283de5e21286cddc81e218f37160893cf972f347e4ccd614ff",
+      "counts": {
+        "row_count": 48204
+      },
+      "label_file_count": null,
+      "recorded_files": [
+        {
+          "actual_path": "data/raw/uci/metro_interstate_traffic_volume.zip",
+          "actual_sha256": "b99aeabcbd6cc86f642da3a79d90883425798f58abd3b3302da2fa19dda73768",
+          "actual_size_bytes": 405547,
+          "file_name": "metro_interstate_traffic_volume.zip",
+          "label": "official_archive",
+          "matches_recorded": true,
+          "recorded_sha256": "b99aeabcbd6cc86f642da3a79d90883425798f58abd3b3302da2fa19dda73768",
+          "recorded_size_bytes": 405547
+        },
+        {
+          "actual_path": "data/raw/uci/Metro_Interstate_Traffic_Volume.csv",
+          "actual_sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+          "actual_size_bytes": 3237208,
+          "file_name": "Metro_Interstate_Traffic_Volume.csv",
+          "label": "decompressed_source",
+          "matches_recorded": true,
+          "recorded_sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+          "recorded_size_bytes": 3237208
+        }
+      ],
+      "recorded_files_all_match": true,
+      "row_count": 48204,
+      "size_bytes": 3350,
+      "source_id": "uci_metro_traffic",
+      "stable_document_sha256": "fbba06a52226f83f2959eaf6cec2fe06b3bef50468b4033c1f739932ff5b7103",
+      "volatile_fields_removed": [
+        "acquisition_start_utc",
+        "generated_at_utc",
+        "profiled_at_utc",
+        "retrieved_at_utc"
+      ]
+    }
+  },
+  "source_inventory": {
+    "bytes_sha256": "85e08c043a7a1ef786fc7b758150a8953a242844966b219457d66105a116958d",
+    "present": true,
+    "source_count": 4,
+    "sources": [
+      {
+        "retrieved_at_utc": "2026-12-16T12:44:27.479226Z",
+        "row_count": 48204,
+        "source_id": "uci_metro_traffic"
+      },
+      {
+        "retrieved_at_utc": "2026-12-16T12:44:28.254769Z",
+        "row_count": 52560,
+        "source_id": "open_meteo_archive"
+      },
+      {
+        "retrieved_at_utc": "2026-12-16T12:44:28.309555Z",
+        "row_count": 2964624,
+        "source_id": "nyc_tlc_trips"
+      },
+      {
+        "retrieved_at_utc": "2026-12-16T12:44:29.999607Z",
+        "row_count": 7481,
+        "source_id": "kitti_object_detection"
+      }
+    ],
+    "stable_document_sha256": "f369964c6a999714c598a50eca71883b427ac3b1a9e7919d643d3ce841ad722f"
+  }
+}

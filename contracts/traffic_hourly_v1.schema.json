@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sctp.example/contracts/traffic_hourly_v1.schema.json",
+  "title": "traffic_hourly_v1",
+  "description": "One row per road and UTC hour. Volume is the sum of accepted UCI observations in that hour. average_speed_kmh is null because the UCI source does not publish speed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "road_id",
+    "road_name",
+    "district",
+    "direction",
+    "window_start_utc",
+    "traffic_volume_total",
+    "observation_count",
+    "average_speed_kmh",
+    "traffic_unit",
+    "source_id",
+    "source_license",
+    "source_timezone",
+    "product_version"
+  ],
+  "properties": {
+    "road_id": { "type": "string", "minLength": 1, "examples": ["I94-WB"] },
+    "road_name": { "type": "string", "minLength": 1 },
+    "district": { "type": "string", "minLength": 1 },
+    "direction": { "type": "string", "enum": ["westbound", "eastbound", "unknown"] },
+    "window_start_utc": { "type": "string", "format": "date-time" },
+    "traffic_volume_total": { "type": "integer", "minimum": 0 },
+    "observation_count": { "type": "integer", "minimum": 1 },
+    "average_speed_kmh": { "type": ["number", "null"], "minimum": 0 },
+    "traffic_unit": { "type": "string", "const": "vehicles_per_hour" },
+    "source_id": { "type": "string", "const": "uci_metro_traffic" },
+    "source_license": { "type": "string", "minLength": 1 },
+    "source_timezone": { "type": "string", "minLength": 1 },
+    "product_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" }
+  }
+}

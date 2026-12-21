@@ -1,0 +1,40 @@
+# Storage verification stop 2026-12-15T11:30:32.3255622+08:00
+
+stop_command: docker compose -f compose.yaml -f compose.lowmem.yaml stop namenode datanode1 datanode2 datanode3
+stop_exit_code: 0
+restart_command: docker compose -f compose.yaml -f compose.lowmem.yaml up -d namenode datanode1 datanode2 datanode3
+
+## container memory before stop
+
+sctp-student-namenode-1|211.3MiB / 512MiB
+sctp-student-datanode1-1|160.9MiB / 300MiB
+sctp-student-datanode2-1|154.3MiB / 300MiB
+sctp-student-datanode3-1|160MiB / 300MiB
+host_free_gib_before=0.88
+
+## stop output
+
+ Container sctp-student-datanode2-1 Stopping 
+ Container sctp-student-datanode1-1 Stopping 
+ Container sctp-student-datanode3-1 Stopping 
+ Container sctp-student-datanode1-1 Stopped 
+ Container sctp-student-datanode2-1 Stopped 
+ Container sctp-student-datanode3-1 Stopped 
+ Container sctp-student-namenode-1 Stopping 
+ Container sctp-student-namenode-1 Stopped 
+
+## containers after stop
+
+sctp-student-namenode-1|Exited (143) 3 seconds ago
+sctp-student-datanode1-1|Exited (143) 5 seconds ago
+sctp-student-datanode2-1|Exited (143) 5 seconds ago
+sctp-student-datanode3-1|Exited (143) 5 seconds ago
+
+## preserved volumes
+
+sctp-student_hdfs_datanode1
+sctp-student_hdfs_datanode2
+sctp-student_hdfs_datanode3
+sctp-student_hdfs_namenode
+
+host_free_gib_after=0.87

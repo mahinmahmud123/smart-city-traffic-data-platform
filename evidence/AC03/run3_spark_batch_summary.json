@@ -1,0 +1,162 @@
+{
+  "app_id": "app-20261215041207-0002",
+  "elapsed_seconds": 908.039,
+  "fingerprints": {
+    "tlc_daily_zone": {
+      "hash_sum": -91559575153,
+      "rows": 6947
+    },
+    "tlc_trips_clean": {
+      "hash_sum": -2070850593792,
+      "rows": 2926120
+    },
+    "traffic_features": {
+      "hash_sum": 6502079977,
+      "rows": 40565
+    },
+    "traffic_hourly": {
+      "hash_sum": -267008904726,
+      "rows": 40565
+    },
+    "uci_traffic_clean": {
+      "hash_sum": -121895251899,
+      "rows": 40565
+    },
+    "weather_hourly_clean": {
+      "hash_sum": 39049153232,
+      "rows": 52560
+    }
+  },
+  "finished_at_utc": "2026-12-15T04:26:55.645768Z",
+  "job": "spark_traffic_pipeline",
+  "mode": "t03",
+  "outputs": {
+    "sql_root": "hdfs://namenode:9000/gold/t03_analytics/sql",
+    "tlc_daily_zone": "hdfs://namenode:9000/gold/t03_analytics/tlc_daily_zone",
+    "tlc_silver": "hdfs://namenode:9000/silver/tlc_trips_clean",
+    "traffic_features": "hdfs://namenode:9000/gold/t03_analytics/traffic_features",
+    "traffic_hourly": "hdfs://namenode:9000/gold/t03_analytics/traffic_hourly",
+    "uci_silver": "hdfs://namenode:9000/silver/uci_traffic_clean",
+    "weather_silver": "hdfs://namenode:9000/silver/weather_hourly_clean"
+  },
+  "reconciliation": {
+    "tlc": {
+      "balanced": true,
+      "duplicate": 133,
+      "input": 2964624,
+      "invalid": 38371,
+      "output": 2926120,
+      "valid": 2926120
+    },
+    "uci": {
+      "balanced": true,
+      "duplicate": 7629,
+      "input": 48204,
+      "invalid": 10,
+      "output": 40565,
+      "valid": 40565
+    },
+    "weather": {
+      "balanced": true,
+      "duplicate": 0,
+      "input": 52560,
+      "invalid": 0,
+      "output": 52560,
+      "valid": 52560
+    }
+  },
+  "spark_master": "spark://spark-master:7077",
+  "spark_version": "4.3.0",
+  "sql_analyses": {
+    "q1_hourly_volume_profile": {
+      "elapsed_seconds": 9.192,
+      "rows": 24
+    },
+    "q2_weekday_weekend": {
+      "elapsed_seconds": 7.305,
+      "rows": 2
+    },
+    "q3_monthly_traffic_distribution": {
+      "elapsed_seconds": 3.332,
+      "rows": 64
+    },
+    "q4_tlc_daily_trips": {
+      "elapsed_seconds": 7.055,
+      "rows": 31
+    },
+    "q5_tlc_weekday_weekend": {
+      "elapsed_seconds": 6.735,
+      "rows": 2
+    }
+  },
+  "stages": {
+    "tlc": {
+      "accepted_rows": 2926120,
+      "duplicate_rows": 133,
+      "input_rows": 2964624,
+      "invalid_rows": 38371,
+      "output_aggregate_rows": 6947,
+      "output_bytes": 87155881,
+      "output_files": 249,
+      "output_rows": 2926120,
+      "seconds": 557.011
+    },
+    "uci": {
+      "accepted_rows": 40565,
+      "duplicate_rows": 7629,
+      "input_rows": 48204,
+      "invalid_rows": 10,
+      "output_bytes": 1587701,
+      "output_files": 9,
+      "output_rows": 40565,
+      "seconds": 201.758
+    },
+    "weather": {
+      "accepted_rows": 52560,
+      "duplicate_rows": 0,
+      "input_rows": 52560,
+      "invalid_rows": 0,
+      "output_bytes": 915233,
+      "output_files": 8,
+      "output_rows": 52560,
+      "seconds": 20.347
+    }
+  },
+  "started_at_utc": "2026-12-15T04:11:47.605831Z",
+  "tlc": {
+    "accepted_rows": 2926120,
+    "daily_zone_rows": 6947,
+    "distinct_business_records": 2926120,
+    "distinct_target_reached": true,
+    "duplicate_rows": 133,
+    "input_rows": 2964624,
+    "quarantined_rows": 38371,
+    "reasons": {
+      "implausible_duration": 16,
+      "invalid_fare_amount": 37454,
+      "invalid_trip_distance": 25,
+      "nonpositive_duration": 870,
+      "pickup_outside_period": 18
+    },
+    "reconciliation_passed": true
+  },
+  "uci": {
+    "accepted_rows": 40565,
+    "duplicate_rows": 7629,
+    "feature_rows": 40565,
+    "hourly_rows": 40565,
+    "input_rows": 48204,
+    "quarantined_rows": 10,
+    "reasons": {
+      "invalid_temperature": 10
+    },
+    "reconciliation_passed": true,
+    "temporal_split_cutoff_utc": "2017-10-13T14:00:00+00:00"
+  },
+  "weather": {
+    "quarantined_rows": 0,
+    "readback_rows": 52560,
+    "reconciliation_passed": true,
+    "rows": 52560
+  }
+}

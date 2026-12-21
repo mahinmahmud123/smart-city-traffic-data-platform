@@ -1,0 +1,52 @@
+{
+  "generated_at_utc": "2026-12-16T03:54:03.657137Z",
+  "method": "Counts observed from fresh HDFS download + PyArrow full read in the final publication run.",
+  "products": {
+    "road_image_manifest_v1": {
+      "business_rule_checks_passed": 23,
+      "business_rule_checks_total": 23,
+      "contract_rows_checked": 7481,
+      "contract_rows_failed": 0,
+      "file_count": 2,
+      "parquet_file_count": 1,
+      "record_count": 7481,
+      "total_bytes": 669101,
+      "total_objects": 51865
+    },
+    "traffic_features_v1": {
+      "business_rule_checks_passed": 19,
+      "business_rule_checks_total": 19,
+      "contract_rows_checked": 40565,
+      "contract_rows_failed": 0,
+      "file_count": 3,
+      "parquet_file_count": 2,
+      "record_count": 40565,
+      "total_bytes": 485514
+    },
+    "traffic_hourly_v1": {
+      "business_rule_checks_passed": 15,
+      "business_rule_checks_total": 15,
+      "contract_rows_checked": 40565,
+      "contract_rows_failed": 0,
+      "file_count": 2,
+      "max_window_start_utc": "2018-10-01T05:00:00Z",
+      "min_window_start_utc": "2012-10-02T15:00:00Z",
+      "parquet_file_count": 1,
+      "record_count": 40565,
+      "total_bytes": 389879
+    },
+    "traffic_window_metrics_v1": {
+      "business_rule_checks_passed": 24,
+      "business_rule_checks_total": 24,
+      "contract_rows_checked": 13000,
+      "contract_rows_failed": 0,
+      "file_count": 2,
+      "parquet_file_count": 1,
+      "record_count": 13000,
+      "sum_event_count": 13000,
+      "sum_traffic_count_total": 42529890,
+      "total_bytes": 208211
+    }
+  },
+  "source_evidence": "evidence/AC07/product_readback_verification.json"
+}

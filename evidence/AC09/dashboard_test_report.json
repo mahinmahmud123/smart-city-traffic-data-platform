@@ -1,0 +1,264 @@
+{
+  "report_version": "1.0.0",
+  "generated_at_utc": "2026-12-17T06:19:56.755729Z",
+  "task": "T09 / AC09 - traceable visualisation and demonstration",
+  "student_id": "231091015",
+  "project": {
+    "title": "Smart City Traffic Data Platform",
+    "short_name": "SCTP",
+    "subtitle": "Distributed Traffic Analytics and Streaming Platform"
+  },
+  "passed": true,
+  "checks": {
+    "startup_log_contains_preflight_pass": true,
+    "startup_log_contains_local_bind_url": true,
+    "health_endpoint_200_ok": true,
+    "root_endpoint_200": true,
+    "all_five_page_screenshots_readable": true,
+    "unit_tests_passed": true,
+    "integration_tests_passed": true,
+    "dashboard_unit_tests_present_and_passed": true,
+    "dashboard_integration_tests_present_and_passed": true,
+    "contract_validation_all_passed": true,
+    "four_official_products": true,
+    "visualisation_files_present": true,
+    "trace_document_present": true,
+    "source_mapping_updated_no_pending": true
+  },
+  "architecture": {
+    "entrypoint": "src/visualisation/dashboard.py",
+    "compatibility_entrypoint": "src/visualisation/app.py",
+    "components": [
+      "src/visualisation/components/layout.py",
+      "src/visualisation/components/charts.py"
+    ],
+    "data_modules": [
+      "src/visualisation/data/repository.py",
+      "src/visualisation/data/transforms.py",
+      "src/visualisation/data/source_trace.py",
+      "src/visualisation/data/preflight_cli.py"
+    ],
+    "pages": [
+      "Overview",
+      "Traffic Analytics",
+      "Streaming Analytics",
+      "Data Products",
+      "Quality & Performance"
+    ],
+    "dependencies_installed_in_venv": {
+      "streamlit": "1.41.1",
+      "plotly": "5.24.1",
+      "pandas": "2.2.3",
+      "pyarrow": "18.1.0",
+      "pytest": "8.3.4",
+      "Pillow": "11.3.0",
+      "tornado": "installed with Streamlit"
+    },
+    "no_new_packages_installed": true
+  },
+  "startup": {
+    "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/90_run_dashboard.ps1 (launcher alias: scripts/95_start_dashboard.ps1)",
+    "bind_address": "127.0.0.1",
+    "port": 8501,
+    "url": "http://127.0.0.1:8501",
+    "startup_log": "evidence/AC09/dashboard_startup.log",
+    "preflight_command": ".venv\\Scripts\\python.exe -m src.visualisation.data.preflight_cli --preflight",
+    "preflight_output": "Dashboard data preflight passed: all required sources are present.",
+    "health_endpoint": "http://127.0.0.1:8501/_stcore/health",
+    "health_status": 200,
+    "health_body": "ok",
+    "root_status": 200,
+    "startup_log_excerpt": "==> Running dashboard data preflight (artifacts and contracts)\nDashboard data preflight passed: all required sources are present.\n\n==> Starting SCTP dashboard at http://127.0.0.1:8501\n    Read-only local dashboard. Press Ctrl+C to stop. No cluster service is started.\n\n  You can now view your Streamlit app in your browser.\n\n  URL: http://127.0.0.1:8501"
+  },
+  "live_resources": {
+    "listen_address": "127.0.0.1",
+    "port": 8501,
+    "pid": 27448,
+    "working_set_mib": 21.8,
+    "private_memory_mib": 429.57,
+    "cpu_seconds": 55.88,
+    "host_total_mib": 8109.05,
+    "host_free_mib": 676.96,
+    "disk_free_gib": 17,
+    "disk_used_gib": 220.5
+  },
+  "source_validation": {
+    "preflight_passed": true,
+    "catalog_generated_at_utc": "2026-12-16T03:54:03.800248Z",
+    "official_product_count": 4,
+    "products": {
+      "road_image_manifest_v1": {
+        "record_count": 7481,
+        "contract_validation_passed": true,
+        "rows_checked": 7481,
+        "rows_failed": 0,
+        "business_rule_checks_passed": 23,
+        "business_rule_checks_total": 23,
+        "independent_hdfs_readback": true,
+        "dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7"
+      },
+      "traffic_features_v1": {
+        "record_count": 40565,
+        "contract_validation_passed": true,
+        "rows_checked": 40565,
+        "rows_failed": 0,
+        "business_rule_checks_passed": 19,
+        "business_rule_checks_total": 19,
+        "independent_hdfs_readback": true,
+        "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61"
+      },
+      "traffic_hourly_v1": {
+        "record_count": 40565,
+        "contract_validation_passed": true,
+        "rows_checked": 40565,
+        "rows_failed": 0,
+        "business_rule_checks_passed": 15,
+        "business_rule_checks_total": 15,
+        "independent_hdfs_readback": true,
+        "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748"
+      },
+      "traffic_window_metrics_v1": {
+        "record_count": 13000,
+        "contract_validation_passed": true,
+        "rows_checked": 13000,
+        "rows_failed": 0,
+        "business_rule_checks_passed": 24,
+        "business_rule_checks_total": 24,
+        "independent_hdfs_readback": true,
+        "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b"
+      }
+    },
+    "additional_datasets": [
+      "tlc_daily_zone_v1"
+    ],
+    "contract_validation_all_passed": true
+  },
+  "tests": {
+    "compileall": {
+      "command": ".venv\\Scripts\\python.exe -m compileall -q src tests scripts",
+      "passed": true
+    },
+    "unit": {
+      "tests": 85,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true,
+      "seconds": 5.36
+    },
+    "integration": {
+      "tests": 52,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true,
+      "seconds": 95.16
+    },
+    "dashboard_unit_tests": {
+      "count": 17,
+      "passed": true
+    },
+    "dashboard_integration_tests": {
+      "count": 21,
+      "passed": true
+    },
+    "dashboard_test_files": [
+      "tests/unit/test_dashboard_data.py",
+      "tests/integration/test_dashboard_artifacts.py",
+      "tests/integration/test_dashboard_ui.py"
+    ],
+    "coverage": [
+      "startup/AppTest rendering",
+      "source availability preflight",
+      "catalogue exactly four products",
+      "schema/row-count/full contract validation",
+      "chart-data preparation transforms",
+      "missing files/missing columns errors",
+      "lineage edges",
+      "historical replay label and at-least-once guarantee",
+      "KITTI metadata-only disclosure",
+      "all five pages render without exceptions",
+      "exact benchmark values",
+      "feature temporal split counts"
+    ],
+    "junit": {
+      "unit": "evidence/_tests/unit_tests.xml",
+      "integration": "evidence/_tests/integration_tests.xml"
+    }
+  },
+  "screenshots": [
+    {
+      "file": "evidence/AC09/dashboard.png",
+      "page": "Overview",
+      "wait_text": "Sources and ingestion coverage / full body rendered",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 420844,
+      "sha256": "4f2e7e2597adfb43fc10f9af4dcbc76d7aa22e760b9ed1e833a3ab0b295b5802",
+      "readable": true
+    },
+    {
+      "file": "evidence/AC09/page_traffic_analytics.png",
+      "page": "Traffic Analytics",
+      "wait_text": "Feature and temporal-split table details",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 324072,
+      "sha256": "221d9f80abe924b0ef5704883fe1b8c118d7685281eb9f5dfe2f2cf66c0a9173",
+      "readable": true
+    },
+    {
+      "file": "evidence/AC09/page_streaming_analytics.png",
+      "page": "Streaming Analytics",
+      "wait_text": "Recorded delivery accounting",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 364797,
+      "sha256": "43d4118db43ed8504f5fca42114059f71e502a02f4760559ba70bdebd6cb58e4",
+      "readable": true
+    },
+    {
+      "file": "evidence/AC09/page_data_products.png",
+      "page": "Data Products",
+      "wait_text": "Additional analytical dataset (not one of the four official T07 products)",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 377131,
+      "sha256": "a45631f15f86db47d21e586e4055df16b518dfc79358c4ed61b6a3a9e501c951",
+      "readable": true
+    },
+    {
+      "file": "evidence/AC09/page_quality_performance.png",
+      "page": "Quality & Performance",
+      "wait_text": "All benchmark measurements (including excluded warm-up runs)",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 328208,
+      "sha256": "ebfaf037cfb41a34b39cd27f57bea1a1b44c6e6b8caf9007566d4c2ca371822c",
+      "readable": true
+    }
+  ],
+  "visualisation_files": [
+    "src/visualisation/dashboard.py",
+    "src/visualisation/app.py",
+    "src/visualisation/components/__init__.py",
+    "src/visualisation/components/layout.py",
+    "src/visualisation/components/charts.py",
+    "src/visualisation/data/__init__.py",
+    "src/visualisation/data/repository.py",
+    "src/visualisation/data/transforms.py",
+    "src/visualisation/data/source_trace.py",
+    "src/visualisation/data/preflight_cli.py",
+    "docs/VISUALISATION_SOURCE_TRACE.md",
+    "evidence/AC09/visualisation_sources.md",
+    "scripts/90_run_dashboard.ps1",
+    "scripts/95_start_dashboard.ps1",
+    "scripts/92_capture_dashboard.py",
+    ".streamlit/config.toml"
+  ],
+  "traceability": {
+    "registry": "src/visualisation/data/source_trace.py",
+    "document": "docs/VISUALISATION_SOURCE_TRACE.md",
+    "entry_count": 22
+  }
+}

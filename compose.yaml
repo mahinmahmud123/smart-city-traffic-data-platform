@@ -1,0 +1,232 @@
+name: sctp-student
+
+# Base topology derived from the course reference architecture and adapted for a
+# student project. Resource limits live in compose.lowmem.yaml so the mandatory
+# services are not silently replaced. Start only one heavy profile at a time:
+#   docker compose --profile batch up -d
+#   docker compose --profile streaming up -d
+
+services:
+  namenode:
+    image: sctp/hadoop:3.5.0
+    build:
+      context: deployment/hadoop
+    hostname: namenode
+    user: root
+    command: ["bash", "/opt/project/deployment/hadoop/bin/start-namenode.sh"]
+    environment:
+      HDFS_NAMENODE_USER: root
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+    volumes:
+      - ./:/opt/project:ro
+      - ./deployment/hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./deployment/hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - hdfs_namenode:/hadoop/dfs/name
+    ports:
+      - "9870:9870"
+      - "9000:9000"
+    healthcheck:
+      # Query the NameNode JMX endpoint instead of spawning a second JVM inside
+      # a 512 MB container: an `hdfs dfsadmin` healthcheck competes with the
+      # NameNode heap and can time out and mark a healthy node as unhealthy.
+      test: ["CMD-SHELL", "curl -fsS 'http://namenode:9870/jmx?qry=Hadoop:service=NameNode,name=NameNodeStatus' | grep -q active"]
+      interval: 20s
+      timeout: 10s
+      retries: 15
+      start_period: 60s
+
+  datanode1:
+    image: sctp/hadoop:3.5.0
+    build:
+      context: deployment/hadoop
+    hostname: datanode1
+    user: root
+    command: ["hdfs", "datanode"]
+    environment:
+      HDFS_DATANODE_USER: root
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+    volumes:
+      - ./deployment/hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./deployment/hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - hdfs_datanode1:/hadoop/dfs/data
+    depends_on:
+      namenode:
+        condition: service_started
+
+  datanode2:
+    image: sctp/hadoop:3.5.0
+    build:
+      context: deployment/hadoop
+    hostname: datanode2
+    user: root
+    command: ["hdfs", "datanode"]
+    environment:
+      HDFS_DATANODE_USER: root
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+    volumes:
+      - ./deployment/hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./deployment/hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - hdfs_datanode2:/hadoop/dfs/data
+    depends_on:
+      namenode:
+        condition: service_started
+
+  datanode3:
+    image: sctp/hadoop:3.5.0
+    build:
+      context: deployment/hadoop
+    hostname: datanode3
+    user: root
+    command: ["hdfs", "datanode"]
+    environment:
+      HDFS_DATANODE_USER: root
+      HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
+    volumes:
+      - ./deployment/hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./deployment/hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - hdfs_datanode3:/hadoop/dfs/data
+    depends_on:
+      namenode:
+        condition: service_started
+
+  spark-master:
+    image: sctp/spark:4.3.0
+    build:
+      context: deployment/spark
+    hostname: spark-master
+    user: root
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master", "--host", "spark-master"]
+    profiles: ["batch"]
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+      HADOOP_CONF_DIR: /opt/hadoop-conf
+      HADOOP_USER_NAME: root
+    volumes:
+      - ./:/opt/project
+      - ./deployment/hadoop/conf:/opt/hadoop-conf:ro
+    ports:
+      - "8080:8080"
+      - "7077:7077"
+    depends_on:
+      namenode:
+        condition: service_healthy
+
+  spark-worker1:
+    image: sctp/spark:4.3.0
+    build:
+      context: deployment/spark
+    hostname: spark-worker1
+    user: root
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077", "--cores", "2", "--memory", "1000m"]
+    profiles: ["batch"]
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+      HADOOP_CONF_DIR: /opt/hadoop-conf
+      HADOOP_USER_NAME: root
+    volumes:
+      - ./:/opt/project
+      - ./deployment/hadoop/conf:/opt/hadoop-conf:ro
+    ports:
+      - "8081:8081"
+    depends_on:
+      - spark-master
+
+  kafka:
+    image: sctp/kafka:4.4.0
+    build:
+      context: deployment/kafka
+    hostname: kafka
+    profiles: ["streaming"]
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,HOST://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,HOST:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      CLUSTER_ID: MkU3OEVBNTcwNTJENDM2Qk
+    ports:
+      - "29092:29092"
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+
+  flink-jobmanager:
+    image: sctp/flink:1.20.5
+    build:
+      context: deployment/flink
+      args:
+        FLINK_VERSION: 1.20.5
+        KAFKA_CONNECTOR_VERSION: 3.4.0-1.20
+    hostname: flink-jobmanager
+    profiles: ["streaming"]
+    command: jobmanager
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_INPUT_TOPIC: traffic.events
+      KAFKA_OUTPUT_TOPIC: traffic.window.metrics
+      # Python UDF workers start in /opt/flink; make the shared validation
+      # rules package (src.streaming.event_rules) importable inside Flink.
+      PYTHONPATH: /opt/project
+    volumes:
+      - ./:/opt/project:ro
+      - flink_checkpoints:/opt/flink/checkpoints
+      - flink_savepoints:/opt/flink/savepoints
+    ports:
+      - "8083:8081"
+    depends_on:
+      - kafka
+
+  flink-taskmanager:
+    image: sctp/flink:1.20.5
+    build:
+      context: deployment/flink
+      args:
+        FLINK_VERSION: 1.20.5
+        KAFKA_CONNECTOR_VERSION: 3.4.0-1.20
+    hostname: flink-taskmanager
+    profiles: ["streaming"]
+    command: taskmanager
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      KAFKA_INPUT_TOPIC: traffic.events
+      KAFKA_OUTPUT_TOPIC: traffic.window.metrics
+      # Python UDF workers start in /opt/flink; make the shared validation
+      # rules package (src.streaming.event_rules) importable inside Flink.
+      PYTHONPATH: /opt/project
+    volumes:
+      - ./:/opt/project:ro
+      - flink_checkpoints:/opt/flink/checkpoints
+      - flink_savepoints:/opt/flink/savepoints
+    depends_on:
+      - flink-jobmanager
+      - kafka
+
+  dashboard:
+    image: sctp/dashboard:1.0
+    build:
+      context: deployment/streamlit
+    profiles: ["dashboard"]
+    environment:
+      SCTP_PROJECT_ROOT: /opt/project
+    volumes:
+      - ./:/opt/project:ro
+    ports:
+      - "8501:8501"
+
+volumes:
+  hdfs_namenode:
+  hdfs_datanode1:
+  hdfs_datanode2:
+  hdfs_datanode3:
+  kafka_data:
+  flink_checkpoints:
+  flink_savepoints:
+

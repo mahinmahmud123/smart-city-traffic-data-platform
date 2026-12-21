@@ -1,0 +1,5 @@
+﻿[2026-12-21 10:41:52] [INFO] Launcher started (action=verify, forceHeavy=False).
+[2026-12-21 10:41:52] [INFO] Project root: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015
+[2026-12-21 10:41:55] [INFO] Host RAM: 7.92 GiB total, 0.73 GiB available; disk C free: 14.68 GiB.
+[2026-12-21 10:42:42] [OK] Verification written to C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\teacher_demo\verification_20261221_104155.json and C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\teacher_demo\verification_20261221_104155.md.
+[2026-12-21 10:43:27] [INFO] Launcher finished action 'verify'.

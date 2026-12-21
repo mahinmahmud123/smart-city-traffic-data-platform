@@ -1,0 +1,334 @@
+{
+  "dataset": {
+    "columns": [
+      "tpep_pickup_datetime",
+      "tpep_dropoff_datetime",
+      "PULocationID",
+      "DOLocationID",
+      "passenger_count",
+      "trip_distance",
+      "fare_amount",
+      "total_amount",
+      "payment_type"
+    ],
+    "rows": 238959,
+    "source": "nyc_tlc_trips",
+    "source_month": "2024-01",
+    "subset_end_date_exclusive": "2024-01-04",
+    "subset_start_date": "2024-01-01"
+  },
+  "environment": {
+    "application_id": "app-20261216003309-0004",
+    "executor_instances": "standalone-default",
+    "shuffle_partitions": 8,
+    "spark_master": "spark://spark-master:7077",
+    "spark_version": "4.3.0"
+  },
+  "generated_at_utc": "2026-12-16T00:35:55.932632Z",
+  "inputs": {
+    "csv_bytes": 20465042,
+    "csv_files": 5,
+    "parquet_bytes": 5158966,
+    "parquet_files": 5,
+    "partitioned_parquet_bytes": 5172922,
+    "partitioned_parquet_files": 13
+  },
+  "measurements": [
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 7.672,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 20465042,
+      "input_files": 5,
+      "notes": "warm-up; excluded from statistics",
+      "output_rows": 242,
+      "phase": "warmup",
+      "plan_path": "plans/A_csv_full_aggregation.txt",
+      "repetition": 0,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "csv"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.479,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 20465042,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 242,
+      "phase": "measured",
+      "plan_path": "plans/A_csv_full_aggregation.txt",
+      "repetition": 1,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "csv"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.311,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 20465042,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 242,
+      "phase": "measured",
+      "plan_path": "plans/A_csv_full_aggregation.txt",
+      "repetition": 2,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "csv"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.488,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 20465042,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 242,
+      "phase": "measured",
+      "plan_path": "plans/A_csv_full_aggregation.txt",
+      "repetition": 3,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "csv"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 2.894,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "warm-up; excluded from statistics",
+      "output_rows": 242,
+      "phase": "warmup",
+      "plan_path": "plans/A_parquet_full_aggregation.txt",
+      "repetition": 0,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.375,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 242,
+      "phase": "measured",
+      "plan_path": "plans/A_parquet_full_aggregation.txt",
+      "repetition": 1,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.205,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 242,
+      "phase": "measured",
+      "plan_path": "plans/A_parquet_full_aggregation.txt",
+      "repetition": 2,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.199,
+      "experiment": "A_csv_vs_parquet",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 242,
+      "phase": "measured",
+      "plan_path": "plans/A_parquet_full_aggregation.txt",
+      "repetition": 3,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 3.486,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "warm-up; excluded from statistics",
+      "output_rows": 222,
+      "phase": "warmup",
+      "plan_path": "plans/B_unpartitioned_date_filter.txt",
+      "repetition": 0,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "unpartitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.206,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 222,
+      "phase": "measured",
+      "plan_path": "plans/B_unpartitioned_date_filter.txt",
+      "repetition": 1,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "unpartitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.302,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 222,
+      "phase": "measured",
+      "plan_path": "plans/B_unpartitioned_date_filter.txt",
+      "repetition": 2,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "unpartitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.201,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5158966,
+      "input_files": 5,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 222,
+      "phase": "measured",
+      "plan_path": "plans/B_unpartitioned_date_filter.txt",
+      "repetition": 3,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "unpartitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 1.926,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5172922,
+      "input_files": 13,
+      "notes": "warm-up; excluded from statistics",
+      "output_rows": 222,
+      "phase": "warmup",
+      "plan_path": "plans/B_partitioned_date_filter.txt",
+      "repetition": 0,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "partitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.229,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5172922,
+      "input_files": 13,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 222,
+      "phase": "measured",
+      "plan_path": "plans/B_partitioned_date_filter.txt",
+      "repetition": 1,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "partitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.203,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5172922,
+      "input_files": 13,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 222,
+      "phase": "measured",
+      "plan_path": "plans/B_partitioned_date_filter.txt",
+      "repetition": 2,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "partitioned_parquet"
+    },
+    {
+      "cache_state": "uncached",
+      "dataset_rows": 238959,
+      "elapsed_seconds": 0.198,
+      "experiment": "B_partitioned_vs_unpartitioned",
+      "input_bytes": 5172922,
+      "input_files": 13,
+      "notes": "cold DataFrame cache; OS/HDFS page cache not explicitly cleared",
+      "output_rows": 222,
+      "phase": "measured",
+      "plan_path": "plans/B_partitioned_date_filter.txt",
+      "repetition": 3,
+      "run_id": "bench-20261216T003223Z",
+      "strategy": "partitioned_parquet"
+    }
+  ],
+  "method": {
+    "cache": "Spark DataFrame cache cleared; HDFS/OS page cache not explicitly dropped",
+    "query_logic_held_constant": true,
+    "repetitions": 3,
+    "source_range_held_constant": true,
+    "warmup": "one warm-up execution per strategy, excluded from statistics"
+  },
+  "plans": {
+    "A_csv_full_aggregation": "/opt/project/outputs/benchmarks/plans/A_csv_full_aggregation.txt",
+    "A_parquet_full_aggregation": "/opt/project/outputs/benchmarks/plans/A_parquet_full_aggregation.txt",
+    "B_partitioned_date_filter": "/opt/project/outputs/benchmarks/plans/B_partitioned_date_filter.txt",
+    "B_unpartitioned_date_filter": "/opt/project/outputs/benchmarks/plans/B_unpartitioned_date_filter.txt"
+  },
+  "run_id": "bench-20261216T003223Z",
+  "statistics": {
+    "A_csv_vs_parquet/csv": {
+      "max_seconds": 0.488,
+      "median_seconds": 0.479,
+      "min_seconds": 0.311,
+      "runs": [
+        0.479,
+        0.311,
+        0.488
+      ]
+    },
+    "A_csv_vs_parquet/parquet": {
+      "max_seconds": 0.375,
+      "median_seconds": 0.205,
+      "min_seconds": 0.199,
+      "runs": [
+        0.375,
+        0.205,
+        0.199
+      ]
+    },
+    "B_partitioned_vs_unpartitioned/partitioned_parquet": {
+      "max_seconds": 0.229,
+      "median_seconds": 0.203,
+      "min_seconds": 0.198,
+      "runs": [
+        0.229,
+        0.203,
+        0.198
+      ]
+    },
+    "B_partitioned_vs_unpartitioned/unpartitioned_parquet": {
+      "max_seconds": 0.302,
+      "median_seconds": 0.206,
+      "min_seconds": 0.201,
+      "runs": [
+        0.206,
+        0.302,
+        0.201
+      ]
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "generated_at_utc": "2026-12-17T04:47:44Z",
+  "task": "T08 / AC08 deployment, startup, and shutdown verification",
+  "project": "Smart City Traffic Data Platform (SCTP)",
+  "student_id": "231091015",
+  "resource_guard": {
+    "host_available_ram_gib_at_baseline": 0.88,
+    "host_ram_guard_gib": 1.5,
+    "host_ram_guard_passed": false,
+    "disk_free_gib_at_baseline": 18.29,
+    "disk_guard_gib": 8.0,
+    "disk_guard_passed": true,
+    "heavy_profiles_started_in_this_phase": [],
+    "note": "Only HDFS storage was restarted. Heavy Spark/Flink/Kafka profiles were not started because host available RAM remained below the 1.5 GiB guard. All seven named volumes were preserved; no prune, down -v, or --replace-existing was used."
+  },
+  "documented_commands": {
+    "compose_config": "docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch --profile streaming --profile dashboard config --quiet",
+    "shutdown": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1",
+    "storage_start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycleN"
+  },
+  "cycles": {
+    "cycle1": {
+      "shutdown_exit_code": 0,
+      "startup_exit_code": 0,
+      "live_datanodes": 3,
+      "smoke_content_match": true,
+      "spark_smoke_skipped": true,
+      "products_preserved": true,
+      "comparison_file": "evidence/AC08/rerun/deployment/cycle1_comparison.json"
+    },
+    "cycle2": {
+      "shutdown_exit_code": 0,
+      "startup_exit_code": 0,
+      "live_datanodes": 3,
+      "smoke_content_match": true,
+      "spark_smoke_skipped": true,
+      "products_preserved": true,
+      "comparison_file": "evidence/AC08/rerun/deployment/cycle2_comparison.json"
+    }
+  },
+  "checks": [
+    {
+      "id": "compose_config_validation",
+      "description": "Render and validate base plus low-memory Compose configuration with all profiles.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch --profile streaming --profile dashboard config --quiet",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/compose_config_check.txt"
+      ],
+      "note": "Rendered services: namenode, datanode2, datanode3, kafka, flink-jobmanager, spark-master, spark-worker1, dashboard, datanode1, flink-taskmanager. Configuration validates; only storage services were started in the deployment cycles because the host RAM guard blocked heavy Spark/Flink profiles."
+    },
+    {
+      "id": "image_availability",
+      "description": "Confirm the six project runtime images are present locally without rebuilding or pulling.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "docker image ls --format '{{.Repository}}:{{.Tag}} | {{.ID}} | {{.Size}}' 'sctp/*'",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/images_present.txt"
+      ],
+      "note": "All six project images (base, Hadoop, Spark, Kafka, Flink, dashboard) are present locally; image rebuild was not executed because existing verified images were reused."
+    },
+    {
+      "id": "profile_and_memory_configuration",
+      "description": "Static review of Compose profiles and low-memory resource caps for sequential heavy workloads.",
+      "status": "CONFIGURATION VERIFIED ONLY",
+      "command": "static inspection of compose.yaml and compose.lowmem.yaml",
+      "exit_code": null,
+      "evidence": [
+        "compose.yaml",
+        "compose.lowmem.yaml",
+        "evidence/AC08/rerun/deployment/compose_config_check.txt"
+      ],
+      "note": "Profiles batch (Spark), streaming (Kafka/Flink), and dashboard are declared; lowmem caps are NameNode 512m, DataNodes 300m each, Spark master 1200m, Spark worker 1350m, Kafka 640m, Flink JM 750m, Flink TM 1000m, dashboard 512m. Config renders validly, but the batch/streaming/dashboard profiles were not started in this resource-guard run."
+    },
+    {
+      "id": "shutdown_all_cycle1",
+      "description": "Stop all SCTP containers with scripts/99_stop_all.ps1; preserve named volumes.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/cycle1_stop.log",
+        "evidence/AC08/rerun/deployment/cycle1_after_stop_status.txt"
+      ],
+      "note": "All nine project containers stopped; all seven named volumes remained present; no volume prune or down -v was used."
+    },
+    {
+      "id": "storage_startup_cycle1",
+      "description": "Restart HDFS storage via scripts/20_start_storage.ps1 with upload and Spark smoke skipped for resource efficiency.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycle1",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/cycle1_start.log",
+        "evidence/AC08/rerun/deployment/cycle1/verification_summary.json",
+        "evidence/AC08/rerun/deployment/cycle1/hdfs_dfsadmin_report.txt",
+        "evidence/AC08/rerun/deployment/cycle1/hdfs_fsck.txt",
+        "evidence/AC08/rerun/deployment/cycle1/smoke/smoke_compare.txt"
+      ],
+      "note": "NameNode active, 3 live DataNodes, smoke content match=True; Spark smoke intentionally skipped due to RAM guard."
+    },
+    {
+      "id": "product_integrity_after_cycle1",
+      "description": "Capture read-only snapshot after cycle 1 and compare all four products with the baseline.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "python -m src.quality.rerun_verification snapshot/compare for cycle 1",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/cycle1_after/snapshot.json",
+        "evidence/AC08/rerun/deployment/cycle1_comparison.json"
+      ],
+      "note": "all_passed=True; product preservation={road_image_manifest_v1: True, traffic_features_v1: True, traffic_hourly_v1: True, traffic_window_metrics_v1: True}."
+    },
+    {
+      "id": "shutdown_all_cycle2",
+      "description": "Second documented shutdown cycle with scripts/99_stop_all.ps1.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/99_stop_all.ps1",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/cycle2_stop.log",
+        "evidence/AC08/rerun/deployment/cycle2_after_stop_status.txt"
+      ],
+      "note": "All project containers stopped again; all seven named volumes preserved."
+    },
+    {
+      "id": "storage_startup_cycle2",
+      "description": "Second HDFS storage restart cycle.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycle2",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/cycle2_start.log",
+        "evidence/AC08/rerun/deployment/cycle2/verification_summary.json",
+        "evidence/AC08/rerun/deployment/cycle2/hdfs_dfsadmin_report.txt",
+        "evidence/AC08/rerun/deployment/cycle2/hdfs_fsck.txt",
+        "evidence/AC08/rerun/deployment/cycle2/smoke/smoke_compare.txt"
+      ],
+      "note": "NameNode active, 3 live DataNodes, smoke content match=True."
+    },
+    {
+      "id": "product_integrity_after_cycle2",
+      "description": "Capture read-only snapshot after cycle 2 and compare all four products with the baseline.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "python -m src.quality.rerun_verification snapshot/compare for cycle 2",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/cycle2_after/snapshot.json",
+        "evidence/AC08/rerun/deployment/cycle2_comparison.json"
+      ],
+      "note": "all_passed=True; product preservation={road_image_manifest_v1: True, traffic_features_v1: True, traffic_hourly_v1: True, traffic_window_metrics_v1: True}."
+    },
+    {
+      "id": "volume_persistence_across_restarts",
+      "description": "Verify all seven named volumes persist across two full stop/start cycles and HDFS data remains readable.",
+      "status": "EXECUTED AND VERIFIED",
+      "command": "docker volume ls after each shutdown; HDFS fsck and product snapshot after each restart",
+      "exit_code": 0,
+      "evidence": [
+        "evidence/AC08/rerun/deployment/volumes_before_cycles.txt",
+        "evidence/AC08/rerun/deployment/cycle1_after_stop_status.txt",
+        "evidence/AC08/rerun/deployment/cycle2_after_stop_status.txt",
+        "evidence/AC08/rerun/deployment/cycle1_comparison.json",
+        "evidence/AC08/rerun/deployment/cycle2_comparison.json"
+      ],
+      "note": "Volumes preserved in both cycles: True; two restart cycles with baseline-equal products=True."
+    },
+    {
+      "id": "spark_batch_profile_startup",
+      "description": "Start Spark batch profile and rerun Spark transformations in this AC08 phase.",
+      "status": "BLOCKED",
+      "command": "scripts/30_run_batch.ps1 / scripts/58_rerun_idempotency.ps1 -Full (not started)",
+      "exit_code": null,
+      "evidence": [
+        "evidence/AC08/rerun/before/resource_preflight.json",
+        "evidence/AC08/rerun/idempotency_summary.json"
+      ],
+      "note": "BLOCKED by resource guard: baseline host available RAM 0.88 GiB is below the 1.5 GiB guard; no simultaneous heavy Spark/Flink workloads were started. Existing verified Spark batch/benchmark evidence remains under evidence/AC03 and evidence/AC06; the -Full rerun guard was not bypassed."
+    },
+    {
+      "id": "kafka_flink_streaming_profile_startup",
+      "description": "Start Kafka/Flink streaming profile and re-execute streaming in this AC08 phase.",
+      "status": "BLOCKED",
+      "command": "scripts/50_start_streaming.ps1 / streaming profile (not started)",
+      "exit_code": null,
+      "evidence": [
+        "evidence/AC08/rerun/before/resource_preflight.json",
+        "evidence/AC08/recovery/recovery_verification.json"
+      ],
+      "note": "BLOCKED by resource guard: host available RAM 0.88 GiB is below 1.5 GiB; streaming containers were not started during deployment cycles. Verified prior recovery evidence remains preserved under evidence/AC08/recovery/ and evidence/AC04/."
+    },
+    {
+      "id": "dashboard_profile_startup",
+      "description": "Start dashboard profile and capture dashboard screenshot.",
+      "status": "NOT EXECUTED",
+      "command": "scripts/95_start_dashboard.ps1 (not started)",
+      "exit_code": null,
+      "evidence": [
+        "docs/DASHBOARD_GUIDE.md"
+      ],
+      "note": "T09/AC09 dashboard execution is a separate phase and was not started in AC08. evidence/AC09/dashboard.png remains absent and AC09 remains partial."
+    },
+    {
+      "id": "image_rebuild",
+      "description": "Rebuild all runtime images from Dockerfiles.",
+      "status": "NOT EXECUTED",
+      "command": "scripts/05_build_images.ps1 (not run in this phase)",
+      "exit_code": null,
+      "evidence": [
+        "evidence/_environment/"
+      ],
+      "note": "Existing verified local images were reused for the restart cycles; full image rebuild was intentionally not rerun under the resource guard."
+    }
+  ],
+  "status_counts": {
+    "EXECUTED AND VERIFIED": 9,
+    "CONFIGURATION VERIFIED ONLY": 1,
+    "BLOCKED": 2,
+    "NOT EXECUTED": 2
+  },
+  "all_executed_checks_passed": true,
+  "blockers": [
+    "Spark batch profile startup/rerun is BLOCKED by the 1.5 GiB host RAM guard.",
+    "Kafka/Flink streaming profile startup/rerun is BLOCKED by the 1.5 GiB host RAM guard."
+  ],
+  "not_executed_scope": [
+    "Dashboard/T09 execution and screenshot are NOT EXECUTED and belong to AC09.",
+    "Full image rebuild was NOT EXECUTED; existing local images were verified present."
+  ]
+}

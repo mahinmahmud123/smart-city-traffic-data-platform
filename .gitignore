@@ -1,0 +1,63 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data / generated artifacts (large or licensed)
+data/raw/
+data/local/
+data/processed/
+# X02 local persistent Qdrant database and FastEmbed model cache (generated, large)
+data/extensions/
+outputs/**/*.parquet
+outputs/**/*.csv.gz
+outputs/**/*.log
+outputs/spark/
+notebooks/.ipynb_checkpoints/
+
+# Keep small reports and product samples that document actual runs.
+!outputs/reports/
+!outputs/benchmarks/
+!outputs/products/
+!outputs/streaming/
+
+# Secrets and environment
+.env
+*.pem
+*.key
+secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Docker runtime
+*.pid
+
+# Additional environment / key / credential files
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+.streamlit/secrets.toml
+
+# Actively appended runtime logs written by host services (verification JSON/MD remain tracked)
+evidence/teacher_demo/api_stdout_*.log
+evidence/teacher_demo/api_stderr_*.log
+
+# Temporary / browser / runtime artifacts
+*.tmp
+*.temp
+.cache/
+.playwright/
+playwright-report/
+test-results/
+browser-profile*/

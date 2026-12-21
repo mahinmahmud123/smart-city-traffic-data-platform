@@ -1,0 +1,27 @@
+{
+  "baseline_file": "evidence/AC07/hdfs_baseline_manifest.json",
+  "tlc_daily_zone_v1": {
+    "file_count": 32,
+    "unchanged": true
+  },
+  "traffic_features_v1": {
+    "baseline_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+    "baseline_file_count": 3,
+    "readback_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+    "readback_file_count": 3,
+    "unchanged": true
+  },
+  "traffic_hourly_v1": {
+    "baseline_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+    "baseline_file_count": 2,
+    "readback_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+    "readback_file_count": 2,
+    "unchanged": true
+  },
+  "traffic_window_metrics_v1_staging": {
+    "baseline_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "post_publication_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "pre_publication_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "unchanged": true
+  }
+}

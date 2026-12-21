@@ -1,0 +1,22 @@
+﻿SCTP environment evidence
+Recorded: 2026-12-15T09:00:08.0777123+08:00
+OS: Microsoft Windows 11 Home 10.0.26200 build 26200
+CPU: Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz (8 logical processors)
+Physical memory: 7.92 GiB
+Free disk C:: 17.5 GiB
+Python: Python 3.12.6
+Docker server: 29.9.3
+Docker VM CPUs: 8
+Docker VM memory: 3.78 GiB
+
+Docker images:
+sctp/kafka:4.4.0 (747MB)
+sctp/spark:4.3.0 (1.66GB)
+sctp/hadoop:3.5.0 (2.41GB)
+sctp/base-jre17:1.0 (470MB)
+softsec-env:latest (2.08GB)
+ubuntu:22.04 (120MB)
+busybox:1.36 (9.2MB)
+
+Running containers:
+

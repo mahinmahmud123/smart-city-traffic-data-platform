@@ -1,0 +1,34 @@
+                    +-------------------------------------------+
+                    |        Verified core artifacts            |
+                    |  Silver/Gold HDFS, read-back copies,      |
+                    |  contracts, reports, benchmarks, evidence |
+                    +---------------------+---------------------+
+                                          |
+             +----------------------------+----------------------------+
+             |                            |                            |
+             v                            v                            v
+  +----------------------+     +----------------------+     +----------------------+
+  | X01 Graph builder    |     | X02 Discovery index  |     | X03 FastAPI service  |
+  | src/extensions/      |     | src/extensions/      |     | src/api/main.py      |
+  | graph/builder.py     |     | discovery/*.py       |     | models.py            |
+  |                      |     |                      |     |                      |
+  | NetworkX 3.7         |     | FastEmbed ONNX CPU   |     | Pydantic v2          |
+  | bounded Parquet      |     | BGE-small-en-v1.5    |     | Uvicorn              |
+  | batches              |     | Qdrant local mode    |     | read-only GET        |
+  +----------+-----------+     +----------+-----------+     +----------+-----------+
+             |                            |                            ^
+             v                            v                            |
+  outputs/extensions/graph/     data/extensions/discovery/             |
+  nodes/edges/metrics/graphml   qdrant_local + model_cache             |
+  summary + metadata            outputs/.../index_manifest.json        |
+             |                            |                            |
+             +----------------------------+----------------------------+
+                                          |
+                                          v
+                              +---------------------------+
+                              | Streamlit dashboard       |
+                              | pages 1–5: core artifacts |
+                              | page 6: graph outputs     |
+                              | pages 7–8: REST API       |
+                              | 127.0.0.1:8501            |
+                              +---------------------------+

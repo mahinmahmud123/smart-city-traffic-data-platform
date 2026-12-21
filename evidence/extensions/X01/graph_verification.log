@@ -1,0 +1,15 @@
+Command: python -c "from src.extensions.graph.builder import verify_graph_outputs; ..."
+Executed: 2026-12-18T00:40:05Z
+Overall passed: True
+Checks:
+  node_row_count_matches_summary: True
+  edge_row_count_matches_summary: True
+  metrics_row_count_matches_nodes: True
+  unique_directed_edges: True
+  weight_sum_matches_represented_trips: True
+  zone_ids_valid: True
+  centrality_valid: True
+  community_membership_complete: True
+  graphml_present: True
+  metadata_matches_summary: True
+node_count=262 edge_count=26029 represented_trips=2773811

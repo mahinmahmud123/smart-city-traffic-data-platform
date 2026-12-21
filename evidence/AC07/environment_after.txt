@@ -1,0 +1,21 @@
+T07/AC07 post-publication environment snapshot
+captured_at_utc=2026-12-16T11:40:52.4241339Z
+host_free_ram_gb=0.79
+host_total_ram_gb=7.92
+disk_free_gb=18.35
+spark_kafka_flink_started_for_publication=false
+
+containers:
+  sctp-student-namenode-1|Up 32 hours (healthy)
+  sctp-student-datanode1-1|Up 32 hours
+  sctp-student-datanode2-1|Up 32 hours
+  sctp-student-datanode3-1|Up 32 hours
+
+preserved_named_volumes=7
+  sctp-student_flink_checkpoints
+  sctp-student_flink_savepoints
+  sctp-student_hdfs_datanode1
+  sctp-student_hdfs_datanode2
+  sctp-student_hdfs_datanode3
+  sctp-student_hdfs_namenode
+  sctp-student_kafka_data

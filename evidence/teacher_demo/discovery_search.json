@@ -1,0 +1,69 @@
+{
+    "api_version":  "v1",
+    "generated_at_utc":  "2026-12-21T02:41:42.051908Z",
+    "source":  "outputs/extensions/discovery/index_manifest.json (sctp_documents_v1)",
+    "query":  "traffic volume by hour",
+    "top_k":  3,
+    "filters":  {
+                    "category":  null,
+                    "product":  null
+                },
+    "embedding_model":  "BAAI/bge-small-en-v1.5",
+    "count":  3,
+    "results":  [
+                    {
+                        "rank":  1,
+                        "score":  0.7714873052729003,
+                        "doc_id":  "42c7adc6633c3e36-0012-d5cf29e79b00",
+                        "text":  "Source: docs/DATA_PRODUCT_CATALOGUE.md\nCategory: product_catalogue\nProduct: platform\n\n=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet` | 365,723 | `9edb8891420dbf09a1977d7cc9131b5aa8a9e8a5fe99a181841597d5278f6087` |\n\n**Known limitations:**\n\n- Inherits all traffic_hourly_v1 limitations (single I-94 westbound road, no speed, fixed UTC-06:00 interpretation).\n- traffic_volume_target is the observed volume during the indexed hour; it is a label, not a feature available at prediction time.\n- lag_1_hour_volume is only the immediately preceding hour or null when that hour is absent; no future value or full-dataset statistic is used.\n- Temporal split is chronological approximate 80/20 with the recorded UTC cutoff, never random; it is not a cross-road or cross-city generalisation benchmark.\n- No weather features, longer lags, or rolling windows are included.\n\n**Consumer read instructions:**",
+                        "source_filename":  "DATA_PRODUCT_CATALOGUE.md",
+                        "source_path":  "docs/DATA_PRODUCT_CATALOGUE.md",
+                        "document_category":  "product_catalogue",
+                        "product_name":  "platform",
+                        "schema_fields":  [
+
+                                          ],
+                        "version":  "1.0.0",
+                        "source_sha256":  "c17e6e56177a31e543ac8199eb99ca3feda91a7ed6de5e3dd8dc4ac3372e8d39",
+                        "chunk_index":  12,
+                        "chunk_count":  30,
+                        "embedding_model":  "BAAI/bge-small-en-v1.5"
+                    },
+                    {
+                        "rank":  2,
+                        "score":  0.7457111238372405,
+                        "doc_id":  "624687d5f6d32a8f-0003-201083851c5d",
+                        "text":  "Source: docs/DATA_CONTRACTS.md\nCategory: data_dictionary\nProduct: platform\n\nnse` | string | CC BY 4.0 citation |\n| `source_timezone` | string | documents fixed UTCâ06:00 interpretation |\n| `product_version` | semver | `1.0.0` |\n\n## 3. `traffic_features_v1`\n\n| Field | Type | Rule |\n|---|---|---|\n| `road_id` | string | non-empty |\n| `direction` | enum | `westbound` |\n| `window_start_utc` | date-time | UTC hour start |\n| `hour_of_day_utc` | integer 0â23 | derived from UTC |\n| `day_of_week_utc` | integer 1â7 | ISO Monday=1 |\n| `month_utc` | integer 1â12 | derived from UTC |\n| `is_weekend_utc` | boolean | Saturday or Sunday in UTC |\n| `traffic_volume_category` | enum | `low` \u003c 1,000, `medium` \u003c 3,000, else `high` |\n| `traffic_volume_target` | integer â¥ 0 | same value as hourly product |\n| `lag_1_hour_volume` | integer/null | previous hour only; null if absent |\n| `lag_1_hour_available` | boolean | `lag_1_hour_volume IS NOT NULL` |\n| `target_definition` | string | explains prediction time |\n| `temporal_split` | enum | `train` / `test` |\n| `temporal_split_note` | string | approximate UTC cutoff |\n| `product_version` | semver | `1.0.0` |\n\n**Leakage rule.** Features for an hour may only use information available at the\nstart of that hour. No future value, random split, or full-dataset statistic is\nused.\n\n## 4. `road_image_manifest_v1`",
+                        "source_filename":  "DATA_CONTRACTS.md",
+                        "source_path":  "docs/DATA_CONTRACTS.md",
+                        "document_category":  "data_dictionary",
+                        "product_name":  "platform",
+                        "schema_fields":  [
+
+                                          ],
+                        "version":  "1.0.0",
+                        "source_sha256":  "e8e0458ff9c28d18ad12c0f458cb2beaa6c471eb7a9862f0a5eb29bbd7ca4e39",
+                        "chunk_index":  3,
+                        "chunk_count":  9,
+                        "embedding_model":  "BAAI/bge-small-en-v1.5"
+                    },
+                    {
+                        "rank":  3,
+                        "score":  0.7338503181408149,
+                        "doc_id":  "119b4e86b41d0c12-0008-2a86715763a0",
+                        "text":  "Source: docs/DATA_TRANSFORMATION_REPORT.md\nCategory: lineage\nProduct: platform\n\nvehicles/h) and `observation_count`. Because duplicate\nroad-hours were removed earlier, the observed grain is one row per road-hour.\n\n`traffic_features` adds only time-safe fields:\n\n| Feature | Definition |\n|---|---|\n| `hour_of_day_utc` | Hour of `window_start_utc`, 0â23 |\n| `day_of_week_utc` | ISO-style 1â7 |\n| `month_utc` | Calendar month 1â12 |\n| `is_weekend_utc` | Saturday or Sunday |\n| `traffic_volume_category` | `low` \u003c 1,000, `medium` \u003c 3,000, else `high` vehicles/h |\n| `lag_1_hour_volume` | Previous chronological hour\u0027s total, **null unless the previous hour exists exactly 3,600 s earlier** |\n| `lag_1_hour_available` | Whether the lag exists |\n| `traffic_volume_target` | Observed volume for the current hour |\n| `temporal_split` | `train` before the approximate 80th-percentile UTC cutoff, else `test` |\n| `target_definition` | Human-readable statement of the prediction point |\n\nNo future value, global average, or target-derived statistic is used as an\ninput. The split is chronological, not random, and the cutoff is derived from\nvalid timestamps only.\n\n## 7. TLC daily zone aggregate",
+                        "source_filename":  "DATA_TRANSFORMATION_REPORT.md",
+                        "source_path":  "docs/DATA_TRANSFORMATION_REPORT.md",
+                        "document_category":  "lineage",
+                        "product_name":  "platform",
+                        "schema_fields":  [
+
+                                          ],
+                        "version":  "1.0.0",
+                        "source_sha256":  "ab74f52ddb310ad23eefc50e54517aef1cbc98b07633efc8ed278b40c845523f",
+                        "chunk_index":  8,
+                        "chunk_count":  11,
+                        "embedding_model":  "BAAI/bge-small-en-v1.5"
+                    }
+                ]
+}

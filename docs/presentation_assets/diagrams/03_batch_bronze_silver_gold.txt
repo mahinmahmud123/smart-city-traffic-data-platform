@@ -1,0 +1,13 @@
+UCI ZIP ──► data/raw/uci ──► HDFS /raw/uci ──┐
+Open-Meteo API ──► data/raw/open_meteo ──────┤
+NYC TLC Parquet ──► data/raw/tlc ────────────┼─► Spark (HDFS read)
+KITTI labels ──► data/raw/kitti ─────────────┘
+                                              │
+              ┌───────────────────────────────┴─────────────────────┐
+              ▼                                                     ▼
+   Silver: uci_traffic_clean, weather_hourly_clean,        Quality: quarantined rows,
+           tlc_trips_clean                                duplicates, reasons
+              │                                                     │
+              ▼                                                     ▼
+   Gold: traffic_hourly_v1, traffic_features_v1,       quality_report.json, lineage.json
+         tlc_daily_zone_v1, SQL analytics

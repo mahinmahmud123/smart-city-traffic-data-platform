@@ -1,0 +1,12 @@
+.........                                                                [100%]
+============================== warnings summary ===============================
+tests/integration/test_extension_api.py::RestApiTests::test_streaming_windows_labels_and_filters
+  C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\src\api\main.py:486: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    mask &= window < pd.Timestamp(end_ts, tz="UTC") + pd.Timedelta(days=1)
+
+tests/integration/test_extension_api.py::RestApiTests::test_traffic_hourly_filters_and_pagination
+  C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\src\api\main.py:433: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    mask &= window < pd.Timestamp(end_ts, tz="UTC") + pd.Timedelta(days=1)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 2 warnings in 19.15s

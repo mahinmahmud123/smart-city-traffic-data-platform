@@ -1,0 +1,450 @@
+{
+  "matrix_name": "SCTP advanced extension acceptance matrix (X01-X05)",
+  "student_id_status": "231091015 - 04-projects/231091015",
+  "generated_at_utc": "2026-12-18T01:23:23Z",
+  "core_baseline": {
+    "acceptance_summary": {
+      "partial": 0,
+      "pending": 0,
+      "total": 9,
+      "verified": 9
+    },
+    "acceptance_preserved": true,
+    "note": "Extensions are additive; the four official T07 products, contracts, checksums, HDFS paths and AC01-AC09 evidence are unchanged."
+  },
+  "summary": {
+    "total": 19,
+    "verified": 19,
+    "partial": 0,
+    "pending": 0
+  },
+  "criteria": [
+    {
+      "id": "X01-SOURCE",
+      "extension": "X01",
+      "criterion": "Genuine NYC TLC Silver source with provenance, include/exclude counts and valid zones 1-265",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/graph/graph_summary.json",
+        "outputs/extensions/graph/graph_metadata.json",
+        "evidence/extensions/X01/build_record.json"
+      ],
+      "measured": {
+        "input_rows_scanned": 2926120,
+        "represented_trips": 2773811,
+        "excluded_self_loop_rows": 152309,
+        "excluded_invalid_zone_rows": 0,
+        "excluded_null_zone_rows": 0,
+        "reconciled": true
+      }
+    },
+    {
+      "id": "X01-GRAPH",
+      "extension": "X01",
+      "criterion": "Directed weighted pickup->dropoff graph with bounded batches and 10/10 output integrity checks",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/graph/graph_summary.json",
+        "evidence/extensions/X01/graph_verification.json",
+        "outputs/extensions/graph/mobility_graph.graphml"
+      ],
+      "measured": {
+        "node_count": 262,
+        "edge_count": 26029,
+        "batch_size": 100000,
+        "verifier_checks_passed": 10,
+        "verifier_checks_total": 10
+      }
+    },
+    {
+      "id": "X01-ALGORITHMS",
+      "extension": "X01",
+      "criterion": "Degree, PageRank, 1/log1p(weight) weighted betweenness and documented undirected Louvain communities",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/graph/graph_metadata.json",
+        "outputs/extensions/graph/node_metrics.parquet"
+      ],
+      "measured": {
+        "betweenness_distance_transform": "1 / log1p(trip_count) so higher trip counts are shorter distances, never larger distances",
+        "pagerank_sum": 0.9999999999999998,
+        "max_betweenness": 0.5517462422634837,
+        "community_count": 4,
+        "modularity": 0.20820184584066725,
+        "louvain_seed": 42
+      }
+    },
+    {
+      "id": "X01-SEMANTICS",
+      "extension": "X01",
+      "criterion": "No invented zone names/coordinates and explicit non-road-network limitation",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/graph/graph_metadata.json",
+        "docs/GRAPH_ANALYTICS_REPORT.md"
+      ],
+      "measured": {
+        "limitations": [
+          "TLC taxi origin-destination mobility is not a verified physical road network.",
+          "No official zone lookup or geometry was available locally; genuine zone IDs are retained without invented names or coordinates."
+        ]
+      }
+    },
+    {
+      "id": "X01-REPEATABILITY",
+      "extension": "X01",
+      "criterion": "Graph unit tests including deterministic rebuild on a genuine 2-file Silver fixture",
+      "status": "verified",
+      "evidence": [
+        "tests/unit/test_extension_graph.py",
+        "evidence/extensions/tests/unit_extensions.xml"
+      ],
+      "measured": {
+        "graph_unit_tests_passed": 4,
+        "graph_unit_tests_total": 4
+      }
+    },
+    {
+      "id": "X02-QDRANT",
+      "extension": "X02",
+      "criterion": "Qdrant Python client in local persistent mode (no server/container) with stable points and payloads",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/discovery/index_manifest.json",
+        "evidence/extensions/X02/index_manifest.json",
+        "data/extensions/discovery/qdrant_local (gitignored)"
+      ],
+      "measured": {
+        "qdrant_mode": "local persistent (no server/container)",
+        "collection": "sctp_documents_v1",
+        "points_count": 658,
+        "db_bytes": 4014683
+      }
+    },
+    {
+      "id": "X02-MODEL",
+      "extension": "X02",
+      "criterion": "Local CPU embedding model BAAI/bge-small-en-v1.5 (FastEmbed ONNX), no PyTorch and no remote API",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/discovery/index_manifest.json",
+        "evidence/extensions/X02/model_record.json",
+        "requirements-extensions.txt"
+      ],
+      "measured": {
+        "embedding_model": "BAAI/bge-small-en-v1.5",
+        "dimension": 384,
+        "backend": "FastEmbed local ONNX CPU (no PyTorch, no remote API)",
+        "model_bytes": 66465124,
+        "model_sha256": "51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431"
+      }
+    },
+    {
+      "id": "X02-MANIFEST",
+      "extension": "X02",
+      "criterion": "Manifest records sources, SHA-256 hashes, counts, model/version and stable chunk metadata; caches gitignored",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/discovery/index_manifest.json",
+        ".gitignore",
+        "evidence/extensions/X02/index_resources.json"
+      ],
+      "measured": {
+        "document_count": 58,
+        "chunk_count": 658,
+        "points_count": 658,
+        "embedding_cache": {
+          "embedded_chunks": 4,
+          "path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/extensions/discovery/embedding_cache.json",
+          "reused_chunks": 654
+        },
+        "index_version": "1.0.0"
+      }
+    },
+    {
+      "id": "X02-EVALUATION",
+      "extension": "X02",
+      "criterion": ">=25 manually defined queries evaluated with Recall@5, MRR@5, success@5, latency and a BM25 baseline plus metadata filter check",
+      "status": "verified",
+      "evidence": [
+        "outputs/extensions/discovery/evaluation_report.json",
+        "evidence/extensions/X02/evaluation.log",
+        "src/extensions/discovery/evaluation.py"
+      ],
+      "measured": {
+        "query_count": 36,
+        "top_k": 5,
+        "semantic": {
+          "latency_ms_mean": 33.972,
+          "latency_ms_median": 23.513,
+          "latency_ms_p95": 28.841,
+          "mrr_at_5": 0.6528,
+          "queries_with_any_hit_at_5": 32,
+          "recall_at_5": 0.5602,
+          "retrieval_success_at_5": 0.8889
+        },
+        "keyword_baseline": {
+          "latency_ms_mean": 2.252,
+          "latency_ms_median": 2.074,
+          "method": "BM25 over the same indexed chunks (k1=1.5, b=0.75), distinct source documents",
+          "mrr_at_5": 0.5667,
+          "queries_with_any_hit_at_5": 32,
+          "recall_at_5": 0.5972,
+          "retrieval_success_at_5": 0.8889
+        },
+        "metadata_filter_check": {
+          "filter": {
+            "document_category": "product_contract"
+          },
+          "result_count": 5,
+          "all_results_match_filter": true
+        }
+      }
+    },
+    {
+      "id": "X02-UNIT-TESTS",
+      "extension": "X02",
+      "criterion": "Discovery unit tests (extraction, chunking, persistent build/search/filter/incremental rebuild, ranking, manifest consistency)",
+      "status": "verified",
+      "evidence": [
+        "tests/unit/test_extension_discovery.py",
+        "evidence/extensions/tests/unit_extensions.xml"
+      ],
+      "measured": {
+        "discovery_unit_tests_passed": 6,
+        "discovery_unit_tests_total": 6
+      }
+    },
+    {
+      "id": "X03-ENDPOINTS",
+      "extension": "X03",
+      "criterion": "13 documented GET endpoints (plus /docs,/openapi.json) served by the independent FastAPI service on 127.0.0.1:8000",
+      "status": "verified",
+      "evidence": [
+        "evidence/extensions/X03/endpoints_smoke.json",
+        "src/api/main.py",
+        "docs/REST_API_REFERENCE.md"
+      ],
+      "measured": {
+        "service": "sctp-rest-api",
+        "version": "1.0.0",
+        "api_version": "v1",
+        "base_url": "http://127.0.0.1:8000",
+        "checked_paths_200": 15,
+        "checked_paths_total": 15
+      }
+    },
+    {
+      "id": "X03-BOUNDARIES",
+      "extension": "X03",
+      "criterion": "Read-only guard (405 on writes), structured errors and CORS restricted to local dashboard origins",
+      "status": "verified",
+      "evidence": [
+        "evidence/extensions/X03/endpoints_smoke.json",
+        "tests/integration/test_extension_api.py"
+      ],
+      "measured": {
+        "read_only_checks": {
+          "POST /api/v1/products": {
+            "status": 405,
+            "error_code": "method_not_allowed"
+          },
+          "PUT /health": {
+            "status": 405,
+            "error_code": "method_not_allowed"
+          },
+          "DELETE /api/v1/catalog": {
+            "status": 405,
+            "error_code": "method_not_allowed"
+          },
+          "PATCH /health": {
+            "status": 405,
+            "error_code": "method_not_allowed"
+          }
+        },
+        "cors_checks": {
+          "http://127.0.0.1:8501": "http://127.0.0.1:8501",
+          "http://localhost:8501": "http://localhost:8501",
+          "http://evil.example": null
+        }
+      }
+    },
+    {
+      "id": "X03-TESTS",
+      "extension": "X03",
+      "criterion": "API integration tests exercise every endpoint against real verified data",
+      "status": "verified",
+      "evidence": [
+        "tests/integration/test_extension_api.py",
+        "evidence/extensions/X03/api_tests.log",
+        "evidence/extensions/tests/integration_extensions.xml"
+      ],
+      "measured": {
+        "api_integration_tests_passed": 9,
+        "api_integration_tests_total": 9
+      }
+    },
+    {
+      "id": "X04-PAGES",
+      "extension": "X04",
+      "criterion": "Original five dashboard pages preserved in order plus Mobility Graph Analytics, Semantic Data Discovery and API Explorer",
+      "status": "verified",
+      "evidence": [
+        "src/visualisation/dashboard.py",
+        "tests/integration/test_dashboard_ui.py",
+        "evidence/_tests/integration_tests.xml"
+      ],
+      "measured": {
+        "pages": [
+          "Overview",
+          "Traffic Analytics",
+          "Streaming Analytics",
+          "Data Products",
+          "Quality & Performance",
+          "Mobility Graph Analytics",
+          "Semantic Data Discovery",
+          "API Explorer"
+        ],
+        "core_dashboard_ui_tests_passed": true
+      }
+    },
+    {
+      "id": "X04-RENDERING",
+      "extension": "X04",
+      "criterion": "Extension pages render real data, show explicit REST API offline state and are captured as real screenshots",
+      "status": "verified",
+      "evidence": [
+        "tests/integration/test_extensions_dashboard.py",
+        "evidence/extensions/X04/capture_log.json",
+        "evidence/extensions/X04/README.md"
+      ],
+      "measured": {
+        "extension_dashboard_tests_passed": 3,
+        "extension_dashboard_tests_total": 3,
+        "screenshots": [
+          "page_mobility_graph_analytics.png",
+          "page_semantic_discovery.png",
+          "page_api_explorer.png",
+          "page_api_explorer_offline.png"
+        ]
+      }
+    },
+    {
+      "id": "X05-SCRIPTS-DOCS",
+      "extension": "X05",
+      "criterion": "Required scripts 101-104, six extension documents, updated core docs and evidence artifacts are present",
+      "status": "verified",
+      "evidence": [
+        "scripts/101_build_mobility_graph.ps1",
+        "scripts/102_build_discovery_index.ps1",
+        "scripts/103_test_extensions.ps1",
+        "scripts/104_start_api.ps1",
+        "docs/EXTENSIONS_OVERVIEW.md",
+        "docs/EXTENSIONS_ARCHITECTURE.md",
+        "docs/GRAPH_ANALYTICS_REPORT.md",
+        "docs/SEMANTIC_DISCOVERY_REPORT.md",
+        "docs/REST_API_REFERENCE.md",
+        "docs/EXTENSION_EVALUATION_REPORT.md"
+      ],
+      "measured": {
+        "scripts": [
+          "scripts/101_build_mobility_graph.ps1",
+          "scripts/102_build_discovery_index.ps1",
+          "scripts/103_test_extensions.ps1",
+          "scripts/104_start_api.ps1"
+        ],
+        "docs": [
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md",
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "docs/SEMANTIC_DISCOVERY_REPORT.md",
+          "docs/REST_API_REFERENCE.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md"
+        ],
+        "evidence_files": [
+          "evidence/extensions/X01/graph_verification.json",
+          "evidence/extensions/X01/build_record.json",
+          "evidence/extensions/X02/index_manifest.json",
+          "evidence/extensions/X02/evaluation_report.json",
+          "evidence/extensions/X02/model_record.json",
+          "evidence/extensions/X03/endpoints_smoke.json",
+          "evidence/extensions/X03/api_tests.log",
+          "evidence/extensions/X04/capture_log.json",
+          "evidence/extensions/tests/unit_extensions.xml",
+          "evidence/extensions/tests/integration_extensions.xml"
+        ]
+      }
+    },
+    {
+      "id": "X05-CORE-PRESERVED",
+      "extension": "X05",
+      "criterion": "Core AC01-AC09 acceptance remains verified 9/9 after extension work (no core artifacts rewritten)",
+      "status": "verified",
+      "evidence": [
+        "docs/acceptance_matrix.json",
+        "evidence/acceptance_matrix.json",
+        "evidence/extensions/core_acceptance.log"
+      ],
+      "measured": {
+        "core_matrix_summary": {
+          "partial": 0,
+          "pending": 0,
+          "total": 9,
+          "verified": 9
+        },
+        "core_acceptance_log_present": true
+      }
+    },
+    {
+      "id": "X05-TESTS",
+      "extension": "X05",
+      "criterion": "Extension test suites pass: 10 unit tests and 12 integration tests (0 failed/skipped) recorded as JUnit XML",
+      "status": "verified",
+      "evidence": [
+        "evidence/extensions/tests/unit_extensions.xml",
+        "evidence/extensions/tests/integration_extensions.xml",
+        "scripts/103_test_extensions.ps1"
+      ],
+      "measured": {
+        "unit_tests": {
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "integration_tests": {
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      }
+    },
+    {
+      "id": "X05-COMPILE-AND-CORE-TESTS",
+      "extension": "X05",
+      "criterion": "compileall passes and the complete project test suite still passes (85 unit + 52 integration)",
+      "status": "verified",
+      "evidence": [
+        "evidence/extensions/compileall.log",
+        "evidence/_tests/unit_tests.xml",
+        "evidence/_tests/integration_tests.xml"
+      ],
+      "measured": {
+        "compileall_log_present": true,
+        "core_unit": {
+          "tests": 85,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        "core_integration": {
+          "tests": 52,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      }
+    }
+  ]
+}

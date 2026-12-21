@@ -1,0 +1,64 @@
+AC08 deployment storage startup cycle 2
+Recorded: 2026-12-17T04:45:25.3526334Z
+Command: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/20_start_storage.ps1 -SkipDatasetUpload -SkipSparkSmoke -EvidenceDir evidence/AC08/rerun/deployment/cycle2
+Exit code: 0
+
+    Free disk on C:: 17.07 GiB
+    Docker VM memory: 3.78 GiB
+
+==> Starting HDFS NameNode and three DataNodes
+powershell.exe :  Container sctp-student-namenode-1 Starting 
+At line:27 char:12
++ $startOut=(& powershell -NoProfile -ExecutionPolicy Bypass -File scri ...
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( Container sctp...ode-1 Starting :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Container sctp-student-namenode-1 Started 
+ Container sctp-student-datanode3-1 Starting 
+ Container sctp-student-datanode2-1 Starting 
+ Container sctp-student-datanode1-1 Starting 
+ Container sctp-student-datanode3-1 Started 
+ Container sctp-student-datanode2-1 Started 
+ Container sctp-student-datanode1-1 Started 
+
+==> Waiting for the NameNode and exactly three registered DataNodes
+    HDFS NameNode active; live DataNodes: 3/3
+
+==> Creating the HDFS zone layout
+
+==> Uploading Bronze sources to HDFS
+    Dataset upload skipped: storage-only verification phase.
+
+==> Running the HDFS read/write smoke test
+
+==> Verifying Spark read/write against HDFS
+    Spark access check skipped by request.
+
+==> Recording cluster, replication, and block evidence
+Found 6 items
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:34 /benchmark
+drwxr-xr-x   - root supergroup          0 2026-12-15 02:43 /bronze
+drwxr-xr-x   - root supergroup          0 2026-12-16 02:16 /gold
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:50 /opt
+drwxr-xr-x   - root supergroup          0 2026-12-15 02:45 /raw
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:42 /silver
+Found 5 items
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:45 /raw/kitti
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:44 /raw/open_meteo
+drwxr-xr-x   - root supergroup          0 2026-12-17 04:43 /raw/smoke
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:45 /raw/tlc
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:44 /raw/uci
+Found 4 items
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:26 /silver/_smoke
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:43 /silver/tlc_trips_clean
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:38 /silver/uci_traffic_clean
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /silver/weather_hourly_clean
+Found 5 items
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:51 /gold/analytics
+drwxr-xr-x   - root supergroup          0 2026-12-16 03:49 /gold/products
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:43 /gold/quality
+drwxr-xr-x   - root supergroup          0 2026-12-16 02:16 /gold/staging
+drwxr-xr-x   - root supergroup          0 2026-12-15 04:44 /gold/t03_analytics
+    Live DataNodes: 3/3; smoke content match: True
+    HDFS evidence written to C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\AC08\rerun\deployment\cycle2

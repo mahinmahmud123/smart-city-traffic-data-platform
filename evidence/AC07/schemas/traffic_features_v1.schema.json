@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sctp.example/contracts/traffic_features_v1.schema.json",
+  "title": "traffic_features_v1",
+  "description": "One row per road and UTC hour with time-safe features. lag_1_hour_volume is the immediately preceding hour's target and is null when that hour is absent. temporal_split is chronological 80/20 and never random.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "road_id",
+    "direction",
+    "window_start_utc",
+    "hour_of_day_utc",
+    "day_of_week_utc",
+    "month_utc",
+    "is_weekend_utc",
+    "traffic_volume_category",
+    "traffic_volume_target",
+    "lag_1_hour_volume",
+    "lag_1_hour_available",
+    "target_definition",
+    "temporal_split",
+    "temporal_split_note",
+    "product_version"
+  ],
+  "properties": {
+    "road_id": { "type": "string", "minLength": 1 },
+    "direction": { "type": "string", "enum": ["westbound", "eastbound", "unknown"] },
+    "window_start_utc": { "type": "string", "format": "date-time" },
+    "hour_of_day_utc": { "type": "integer", "minimum": 0, "maximum": 23 },
+    "day_of_week_utc": { "type": "integer", "minimum": 1, "maximum": 7 },
+    "month_utc": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "is_weekend_utc": { "type": "boolean" },
+    "traffic_volume_category": { "type": "string", "enum": ["low", "medium", "high"] },
+    "traffic_volume_target": { "type": "integer", "minimum": 0 },
+    "lag_1_hour_volume": { "type": ["integer", "null"], "minimum": 0 },
+    "lag_1_hour_available": { "type": "boolean" },
+    "target_definition": { "type": "string", "minLength": 1 },
+    "temporal_split": { "type": "string", "enum": ["train", "test"] },
+    "temporal_split_note": { "type": "string", "minLength": 1 },
+    "product_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" }
+  }
+}

@@ -1,0 +1,187 @@
+name: sctp-student
+
+# Low-memory override for an 8 GB host whose Docker VM is limited to 4 GB.
+# Apply together with the base file:
+#   docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch up -d
+#
+# Only one heavy profile is run at a time. Storage services remain up because
+# they hold the persistent HDFS volumes. No mandatory engine is replaced.
+
+services:
+  namenode:
+    environment:
+      HADOOP_HEAPSIZE_MAX: "320"
+      HADOOP_HEAPSIZE: "320"
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  datanode1:
+    environment:
+      HADOOP_HEAPSIZE_MAX: "192"
+      HADOOP_HEAPSIZE: "192"
+    mem_limit: 300m
+    memswap_limit: 300m
+    cpus: 0.75
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  datanode2:
+    environment:
+      HADOOP_HEAPSIZE_MAX: "192"
+      HADOOP_HEAPSIZE: "192"
+    mem_limit: 300m
+    memswap_limit: 300m
+    cpus: 0.75
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  datanode3:
+    environment:
+      HADOOP_HEAPSIZE_MAX: "192"
+      HADOOP_HEAPSIZE: "192"
+    mem_limit: 300m
+    memswap_limit: 300m
+    cpus: 0.75
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  spark-master:
+    # Host port 8080 is reserved by an unrelated local Spring service in this
+    # workspace, so the Spark master UI is published on 8088 instead. The
+    # container-internal 8080 and 7077 endpoints are unchanged.
+    ports: !override
+      - "18080:8080"
+      - "7077:7077"
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+      HADOOP_CONF_DIR: /opt/hadoop-conf
+      HADOOP_USER_NAME: root
+      SPARK_DRIVER_MEMORY: 512m
+      # The master daemon and the client-mode driver share this container.
+      SPARK_DAEMON_MEMORY: 320m
+    mem_limit: 1200m
+    memswap_limit: 1200m
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  spark-worker1:
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - spark://spark-master:7077
+      - --cores
+      - "2"
+      - --memory
+      - 1000m
+    # Spark worker UI is published on 18081 because 8081 is also occupied on
+    # this developer host; the worker itself is unchanged.
+    ports: !override
+      - "18081:8081"
+    environment:
+      SPARK_NO_DAEMONIZE: "true"
+      HADOOP_CONF_DIR: /opt/hadoop-conf
+      HADOOP_USER_NAME: root
+      # Worker daemon + one executor JVM must fit in 1350m.
+      SPARK_DAEMON_MEMORY: 256m
+    mem_limit: 1350m
+    memswap_limit: 1350m
+    cpus: 2.0
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  kafka:
+    environment:
+      KAFKA_HEAP_OPTS: "-Xms256m -Xmx384m"
+      KAFKA_JVM_PERFORMANCE_OPTS: "-XX:+UseSerialGC -XX:MaxMetaspaceSize=128m"
+    mem_limit: 640m
+    memswap_limit: 640m
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  flink-jobmanager:
+    # Host port 8083 is occupied by an unrelated local Java service, so the
+    # Flink UI/REST is published on 18083. The container-internal port 8081
+    # and the Flink job configuration are unchanged.
+    ports: !override
+      - "18083:8081"
+    environment:
+      FLINK_PROPERTIES: |-
+        jobmanager.rpc.address: flink-jobmanager
+        env.java.opts.all: --add-exports=java.base/sun.net.util=ALL-UNNAMED --add-exports=java.rmi/sun.rmi.registry=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.file=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.parser=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.tree=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-exports=java.security.jgss/sun.security.krb5=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+        jobmanager.bind-host: 0.0.0.0
+        rest.bind-address: 0.0.0.0
+        jobmanager.memory.process.size: 600m
+        # Explicit sizing: with Flink defaults (256m metaspace + 192m overhead
+        # min + 128m off-heap) a 600m process would leave only 24m JVM heap.
+        jobmanager.memory.heap.size: 280m
+        jobmanager.memory.off-heap.size: 64m
+        jobmanager.memory.jvm-metaspace.size: 160m
+        jobmanager.memory.jvm-overhead.min: 96m
+        jobmanager.memory.jvm-overhead.max: 96m
+        parallelism.default: 1
+        state.backend.type: hashmap
+        execution.checkpointing.storage: filesystem
+        state.checkpoints.dir: file:///opt/flink/checkpoints
+        execution.checkpointing.savepoint-dir: file:///opt/flink/savepoints
+        execution.checkpointing.num-retained: 3
+        execution.checkpointing.externalized-checkpoint-retention: RETAIN_ON_CANCELLATION
+        execution.checkpointing.interval: 10s
+        # 300s timeout and 3 tolerable failures prevent a single slow barrier
+        # during the CPU-heavy historical replay from restarting the job.
+        execution.checkpointing.timeout: 300s
+        execution.checkpointing.min-pause: 5s
+        execution.checkpointing.tolerable-failed-checkpoints: 3
+        restart-strategy.type: fixed-delay
+        restart-strategy.fixed-delay.attempts: 3
+        restart-strategy.fixed-delay.delay: 10s
+    mem_limit: 750m
+    memswap_limit: 750m
+    cpus: 1.0
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  flink-taskmanager:
+    environment:
+      FLINK_PROPERTIES: |-
+        jobmanager.rpc.address: flink-jobmanager
+        env.java.opts.all: --add-exports=java.base/sun.net.util=ALL-UNNAMED --add-exports=java.rmi/sun.rmi.registry=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.file=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.parser=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.tree=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-exports=java.security.jgss/sun.security.krb5=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.text=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.locks=ALL-UNNAMED
+        taskmanager.bind-host: 0.0.0.0
+        taskmanager.host: flink-taskmanager
+        taskmanager.numberOfTaskSlots: 1
+        taskmanager.memory.process.size: 900m
+        # Explicit component sizing is required when process memory is below
+        # Flink's default minimums (default framework heap/off-heap are 128m each).
+        taskmanager.memory.framework.heap.size: 64m
+        taskmanager.memory.framework.off-heap.size: 64m
+        taskmanager.memory.managed.size: 64m
+        taskmanager.memory.network.min: 64m
+        taskmanager.memory.network.max: 64m
+        parallelism.default: 1
+        state.backend.type: hashmap
+        execution.checkpointing.storage: filesystem
+        state.checkpoints.dir: file:///opt/flink/checkpoints
+        execution.checkpointing.num-retained: 3
+    mem_limit: 1000m
+    memswap_limit: 1000m
+    cpus: 1.5
+    logging:
+      driver: json-file
+      options: {max-size: "5m", max-file: "2"}
+
+  dashboard:
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 0.5

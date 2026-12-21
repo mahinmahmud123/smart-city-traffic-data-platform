@@ -1,0 +1,21 @@
+# Final Kafka partition end offsets from evidence/AC04/streaming_summary.json
+# All output-topic beginning offsets are 0 (no retention deletion).
+== traffic.events ==
+beginning_total=0
+end_total=13009 (input replay + backfill + resend)
+== traffic.window.metrics ==
+beginning_total=0
+end_total=13000
+retained_total=13000
+== traffic.events.invalid ==
+beginning_total=0
+end_total=5
+retained_total=5
+== traffic.events.late ==
+beginning_total=0
+end_total=1
+retained_total=1
+== traffic.events.duplicate ==
+beginning_total=0
+end_total=2
+retained_total=2

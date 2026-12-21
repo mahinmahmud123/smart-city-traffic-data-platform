@@ -1,0 +1,315 @@
+{
+  "business_key": [
+    "road_id",
+    "window_start_utc"
+  ],
+  "consumer_read_instructions": {
+    "consumer_notes": [
+      "Product version: 1.0.0; contract: contracts/traffic_window_metrics_v1.schema.json.",
+      "Read all Parquet part files as one dataset; do not rely on row order.",
+      "Validate against the contract and use the recorded business key for deduplication/joins.",
+      "Treat delivery_guarantee as at-least-once; use (road_id, window_start_utc) as the unique key.",
+      "late_event_count is null by contract; the one open-tail event is not in this product."
+    ],
+    "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+    "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+    "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_window_metrics_v1",
+    "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/traffic_window_metrics_v1 /tmp/traffic_window_metrics_v1 && docker cp sctp-student-namenode-1:/tmp/traffic_window_metrics_v1 ./traffic_window_metrics_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./traffic_window_metrics_v1').schema)\"",
+    "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/traffic_window_metrics_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+  },
+  "contract": "contracts/traffic_window_metrics_v1.schema.json",
+  "contract_title": "traffic_window_metrics_v1",
+  "created_at_source": "max(materialized_at_utc) from materialized streaming rows",
+  "created_at_utc": "2026-12-16T02:55:39.539934Z",
+  "engine": "PyFlink 1.20.5 + Kafka (T04 materialization, published byte-for-byte)",
+  "grain": "one row per road_id and five-minute event-time window",
+  "known_limitations": [
+    "Derived from historical replay of 13,000 genuine contributing UCI-derived Silver events (12,000 initial + 1,000 backfill) plus 1 injected valid event; it is not live traffic.",
+    "Kafka sink guarantee is at-least-once (delivery_guarantee=at_least_once_kafka_sink), never exactly-once; the materialized product has one row per (road_id, window_start_utc) with 0 duplicate emissions collapsed in the final run.",
+    "Expired late events are routed to traffic.events.late and are not counted back; late_event_count is null by contract.",
+    "One accepted open-tail event at 2014-06-08T04:00:00Z remains buffered in Flink window state and is intentionally excluded from the 13,000 materialized rows.",
+    "Covers only I94-WB and five-minute event-time windows; empty windows are absent rather than filled with zeroes."
+  ],
+  "layer": "gold",
+  "lineage": [
+    {
+      "from": "uci_traffic_clean -> traffic.events (Kafka historical replay)",
+      "operation": "PyFlink five-minute event-time windows, at-least-once Kafka sink, dedupe/collapse, HDFS staging",
+      "to": "traffic_window_metrics_v1"
+    }
+  ],
+  "official_t07_product": true,
+  "product_name": "traffic_window_metrics_v1",
+  "publication": {
+    "action": "unchanged_existing_identical",
+    "archive_path": null,
+    "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+    "run_id": "publish-20261216T035224Z-6c6802dc"
+  },
+  "published_at_utc": "2026-12-16T03:54:03.800248Z",
+  "quality_validation": {
+    "business_rule_checks_passed": 24,
+    "business_rule_checks_total": 24,
+    "contract_validation": {
+      "contract": "traffic_window_metrics_v1",
+      "contract_file": "traffic_window_metrics_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "rows_checked": 13000,
+      "rows_failed": 0
+    },
+    "failed_checks": [],
+    "independent_hdfs_readback": true,
+    "observed_metrics": {
+      "delivery_guarantee": "at_least_once_kafka_sink",
+      "distinct_business_keys": 13000,
+      "late_event_count_non_null_rows": 0,
+      "materialized_at_utc_max": "2026-12-16T02:55:39.539934Z",
+      "max_event_count": 1,
+      "min_event_count": 1,
+      "open_tail_materialized": false,
+      "open_tail_window": "2014-06-08T04:00:00Z",
+      "road_ids": [
+        "I94-WB"
+      ],
+      "row_count": 13000,
+      "sum_event_count": 13000,
+      "sum_traffic_count_total": 42529890,
+      "window_start_max_utc": "2014-06-08T03:00:00Z",
+      "window_start_min_utc": "2012-10-02T15:00:00Z"
+    },
+    "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+    "status": "passed"
+  },
+  "record_count": 13000,
+  "schema": {
+    "additional_properties_allowed": false,
+    "columns": [
+      {
+        "constraints": {
+          "const": "at_least_once_kafka_sink"
+        },
+        "contract_type": "string",
+        "name": "delivery_guarantee",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "const": "live_flink"
+        },
+        "contract_type": "string",
+        "name": "engine_status",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 1
+        },
+        "contract_type": "integer",
+        "name": "event_count",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "late_data_policy",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {},
+        "contract_type": [
+          "integer",
+          "null"
+        ],
+        "name": "late_event_count",
+        "nullable_in_contract": true,
+        "parquet_field_nullable": true,
+        "parquet_type": "null",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "contract_type": "string",
+        "name": "product_version",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "road_id",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "const": "historical_source_replay"
+        },
+        "contract_type": "string",
+        "name": "source_label",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 0
+        },
+        "contract_type": "integer",
+        "name": "traffic_count_total",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {},
+        "contract_type": "integer",
+        "name": "watermark_ms",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "format": "date-time"
+        },
+        "contract_type": "string",
+        "name": "window_end_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "format": "date-time"
+        },
+        "contract_type": "string",
+        "name": "window_start_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "format": "date-time"
+        },
+        "contract_type": "string",
+        "name": "materialized_at_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "string",
+        "required_by_contract": true
+      }
+    ],
+    "required_fields": [
+      "road_id",
+      "window_start_utc",
+      "window_end_utc",
+      "event_count",
+      "traffic_count_total",
+      "late_event_count",
+      "late_data_policy",
+      "source_label",
+      "watermark_ms",
+      "engine_status",
+      "product_version",
+      "delivery_guarantee",
+      "materialized_at_utc"
+    ]
+  },
+  "source_provenance": {
+    "ac04_local_parquet": "outputs/streaming/traffic_window_metrics_v1.parquet",
+    "ac04_summary_file": "evidence/AC04/streaming_summary.json",
+    "delivery_guarantee": "at_least_once_kafka_sink",
+    "delivery_guarantee_statement": "at-least-once Kafka sink; not exactly-once",
+    "producer_counts": {
+      "accepted_buffered_in_open_windows_at_end": 1,
+      "backfill_acked": 1000,
+      "genuine_source_events_contributing": 12999,
+      "initial_replay_acked": 12008,
+      "injected_valid_contributing": 1
+    },
+    "replay_topics": [
+      "traffic.events",
+      "traffic.window.metrics",
+      "traffic.events.invalid",
+      "traffic.events.late",
+      "traffic.events.duplicate"
+    ],
+    "source_id": "uci_metro_traffic",
+    "source_label": "historical_source_replay",
+    "source_license": "CC BY 4.0",
+    "source_name": "UCI Metro Interstate Traffic Volume via Silver replay",
+    "source_staging_file": "/gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet",
+    "source_staging_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "streaming_engine": "Apache Flink 1.20.5 (PyFlink) with Kafka connector 3.4.0-1.20",
+    "streaming_engine_status": "live_flink",
+    "transformation": "Byte-for-byte copy of verified T04 HDFS staging Parquet to the official Gold product path; streaming was not rerun and staging was preserved.",
+    "upstream_silver_path": "/silver/uci_traffic_clean"
+  },
+  "status": "published_and_verified",
+  "storage": {
+    "compression": "snappy",
+    "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+    "file_count": 2,
+    "files": [
+      {
+        "relative_path": "_SUCCESS",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "relative_path": "traffic_window_metrics_v1.parquet",
+        "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+        "size_bytes": 208211
+      }
+    ],
+    "format": "Parquet",
+    "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+    "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_window_metrics_v1",
+    "parquet_file_count": 1,
+    "partitioning": "none (single Parquet file in product directory)",
+    "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "sha256_definition": "SHA-256 of the single Parquet data file bytes",
+    "total_bytes": 208211
+  },
+  "student_id": "231091015",
+  "task": "T07 / AC07",
+  "units": {
+    "event_count": "count of unique contributing events in the five-minute window",
+    "late_event_count": "events (null by contract; late events go to traffic.events.late)",
+    "materialized_at_utc": "UTC materialization timestamp",
+    "traffic_count_total": "sum of traffic_count observations in the window",
+    "watermark_ms": "event-time watermark in epoch milliseconds",
+    "window_end_utc": "UTC event-time window end (exclusive; start + 5 minutes)",
+    "window_start_utc": "UTC event-time window start (inclusive)"
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,134 @@
+{
+  "criteria": [
+    {
+      "evidence": [
+        "data/manifests/source_inventory.json",
+        "data/manifests/uci_metro_traffic.manifest.json",
+        "data/manifests/open_meteo_archive.manifest.json",
+        "data/manifests/nyc_tlc_trips.manifest.json",
+        "data/manifests/kitti_object_detection.manifest.json",
+        "evidence/AC01/source_inventory.json"
+      ],
+      "id": "AC01",
+      "note": "4 official sources; UCI rows=48,204; KITTI is metadata-only and documented as such.",
+      "status": "verified",
+      "title": "Repeatable multi-source ingestion"
+    },
+    {
+      "evidence": [
+        "evidence/AC02/hdfs_dfsadmin_report.txt",
+        "evidence/AC02/hdfs_fsck.txt",
+        "evidence/AC02/hdfs_raw_listing.txt",
+        "evidence/AC02/spark_access.json"
+      ],
+      "id": "AC02",
+      "note": "Live DataNodes=3; HDFS fsck/listing present=True; Spark read/write demonstrated=True.",
+      "status": "verified",
+      "title": "Verifiable distributed storage readable by Spark"
+    },
+    {
+      "evidence": [
+        "outputs/reports/spark_batch_summary.json",
+        "outputs/reports/sql/",
+        "evidence/AC03/spark_batch_summary.json",
+        "evidence/AC03/spark_submit.log"
+      ],
+      "id": "AC03",
+      "note": "UCI accepted=40,565, hourly=40,565; TLC distinct=2,926,120; weather=52,560; reconciliation=True/True/True.",
+      "status": "verified",
+      "title": "Correct Spark transformations"
+    },
+    {
+      "evidence": [
+        "outputs/streaming/streaming_evidence.json",
+        "outputs/streaming/traffic_window_metrics_v1.parquet",
+        "evidence/AC04/streaming_evidence.json",
+        "evidence/AC04/kafka_topics.txt",
+        "evidence/AC04/flink_job_list.txt"
+      ],
+      "id": "AC04",
+      "note": "Windowed events=13,000; invalid=5, late=1, duplicate=2; sink=at_least_once_kafka_sink (no exactly-once claim).",
+      "status": "verified",
+      "title": "Correct event-time windows and recovery"
+    },
+    {
+      "evidence": [
+        "outputs/reports/quality_report.json",
+        "outputs/reports/lineage.json",
+        "evidence/AC03/quality_report.json",
+        "tests/unit/test_quality_rules.py"
+      ],
+      "id": "AC05",
+      "note": "UCI reasons=['invalid_temperature']; TLC reasons=['implausible_duration', 'invalid_fare_amount', 'invalid_trip_distance', 'nonpositive_duration', 'pickup_outside_period']; lineage nodes=9.",
+      "status": "verified",
+      "title": "Data rules identify and handle relevant anomalies"
+    },
+    {
+      "evidence": [
+        "outputs/benchmarks/benchmark_report.json",
+        "outputs/benchmarks/performance_runs.csv",
+        "outputs/benchmarks/plans/",
+        "evidence/AC06/benchmark_report.json"
+      ],
+      "id": "AC06",
+      "note": "Measured runs per strategy: A_csv_vs_parquet/csv=3, A_csv_vs_parquet/parquet=3, B_partitioned_vs_unpartitioned/partitioned_parquet=3, B_partitioned_vs_unpartitioned/unpartitioned_parquet=3",
+      "status": "verified",
+      "title": "Reproducible performance comparison"
+    },
+    {
+      "evidence": [
+        "outputs/products/product_catalog.json",
+        "outputs/products/contract_validation.json",
+        "evidence/AC07/product_catalog.json",
+        "evidence/AC07/contract_validation.json",
+        "evidence/AC07/product_readback_verification.json",
+        "evidence/AC07/hdfs_gold_products_listing.txt",
+        "evidence/AC07/checksums.json",
+        "evidence/AC07/kitti_limitations.json",
+        "evidence/AC07/schemas/",
+        "evidence/AC07/reports/",
+        "evidence/AC07/metadata/",
+        "contracts/",
+        "docs/DATA_PRODUCTS.md",
+        "docs/DATA_PRODUCT_CATALOGUE.md"
+      ],
+      "id": "AC07",
+      "note": "4/4 official products catalogued, contract-validated, and independently read back from HDFS (4/4 passed); batch outputs and staging source preserved.",
+      "status": "verified",
+      "title": "Four consumable data products"
+    },
+    {
+      "evidence": [
+        "evidence/AC08/recovery/02_savepoint.txt",
+        "evidence/AC08/recovery/04_kafka_outage.txt",
+        "evidence/AC08/recovery/06_resume_from_savepoint.txt",
+        "evidence/AC08/recovery/07_job_after_resume.txt",
+        "evidence/AC08/rerun/"
+      ],
+      "id": "AC08",
+      "note": "Savepoint completed=True; resumed job visible=True; Kafka outage captured=True; idempotent rerun evidence=False.",
+      "status": "partial",
+      "title": "Recoverable key pipeline"
+    },
+    {
+      "evidence": [
+        "src/visualisation/app.py",
+        "evidence/AC09/dashboard.png",
+        "evidence/AC09/visualisation_sources.md",
+        "evidence/AC08/recovery/"
+      ],
+      "id": "AC09",
+      "note": "Capture the dashboard with scripts/95_start_dashboard.ps1 (screenshot via the browser).",
+      "status": "partial",
+      "title": "Traceable visualisation and demonstration"
+    }
+  ],
+  "generated_at_utc": "2026-12-16T12:18:39.651699Z",
+  "student_id_status": "231091015 - 04-projects/231091015",
+  "summary": {
+    "partial": 2,
+    "pending": 0,
+    "total": 9,
+    "verified": 7
+  }
+}

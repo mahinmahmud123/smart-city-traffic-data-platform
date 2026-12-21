@@ -1,0 +1,7 @@
+﻿[2026-12-21 10:36:24] [INFO] Launcher started (action=spark, forceHeavy=False).
+[2026-12-21 10:36:24] [INFO] Project root: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015
+[2026-12-21 10:36:27] [INFO] Host RAM: 7.92 GiB total, 0.55 GiB available; disk C free: 20.2 GiB.
+[2026-12-21 10:36:31] [OK] Docker engine already ready (server 29.9.3).
+[2026-12-21 10:36:51] [OK] HDFS is already healthy (3/3 DataNodes, safemode OFF).
+[2026-12-21 10:37:09] [ERROR] Refusing to start Spark master + worker: only 0.63 GiB host RAM is available; the project heavy-work guard requires at least 1.5 GiB. Close other applications or use -ForceHeavy only after confirming memory is available.
+[2026-12-21 10:37:09] [ERROR] Log file: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\teacher_demo\teacher_demo_20261221_103624.log

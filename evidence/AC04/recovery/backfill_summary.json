@@ -1,0 +1,66 @@
+{
+  "bootstrap": "localhost:29092",
+  "distinct_genuine_event_ids": 1000,
+  "elapsed_seconds": 1.609,
+  "first_genuine_event_id": "uci-silver-ba48ea66a3b7fbebeb1d",
+  "generated_at_utc": "2026-12-16T02:50:29.807396Z",
+  "genuine_event_time_range": [
+    "2014-04-22T05:00:00Z",
+    "2014-06-08T04:00:00Z"
+  ],
+  "injected_counts": {},
+  "injected_test_case_ids": [],
+  "injected_test_records": 0,
+  "last_genuine_event_id": "uci-silver-9ec626be6f24d42572c8",
+  "normal_events_planned": 1000,
+  "note": "Genuine events are historical UCI Silver observations replayed with original event times; injected records set is_injected_test_record=true.",
+  "producer_retry_attempts": 0,
+  "rate_limit_events_per_second": 1000.0,
+  "replay_id": "02c24d6b9c680d841b50b8f6",
+  "source": {
+    "event_time_range": [
+      "2014-04-22T05:00:00Z",
+      "2014-06-08T04:00:00Z"
+    ],
+    "limit": 1000,
+    "source_columns": [
+      "holiday",
+      "temp",
+      "rain_1h",
+      "snow_1h",
+      "clouds_all",
+      "weather_main",
+      "weather_description",
+      "date_time",
+      "event_time_utc",
+      "traffic_volume",
+      "traffic_volume_value",
+      "temperature_kelvin",
+      "rain_1h_mm",
+      "snow_1h_mm",
+      "cloud_cover_pct",
+      "road_id",
+      "road_name",
+      "district",
+      "source_id",
+      "source_timezone",
+      "traffic_unit",
+      "direction"
+    ],
+    "source_dataset_dir": "C:\\Users\\surface\\Documents\\Default Project\\course-bigdata-analytics\\04-projects\\231091015\\outputs\\streaming\\silver_uci_export",
+    "source_hdfs_path": "/silver/uci_traffic_clean",
+    "source_parquet_files": 8,
+    "source_total_rows": 40565,
+    "start_offset": 12000
+  },
+  "source_label": "historical_source_replay",
+  "source_range": {
+    "end_offset_exclusive": 13000,
+    "start_offset": 12000
+  },
+  "started_at_utc": "2026-12-16T02:50:11.375620Z",
+  "topic": "traffic.events",
+  "total_messages_acked": 1000,
+  "total_messages_failed": 0,
+  "total_messages_planned": 1000
+}

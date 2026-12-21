@@ -1,0 +1,5 @@
+# Kafka image smoke test
+container_state=running
+
+Formatting KRaft storage in /var/lib/kafka/data with cluster id MkU3OEVBNTcwNTJENDM2Qk
+[2026-12-15 01:45:24,053] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)

@@ -1,0 +1,172 @@
+timestamp_utc=2026-12-16T03:15:47.4590343Z
+hdfs_products_listing_before:
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1
+-rw-r--r--   3 root supergroup          0 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/_SUCCESS
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-01
+-rw-r--r--   3 root supergroup       7529 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-01/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-02
+-rw-r--r--   3 root supergroup       7254 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-02/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-03
+-rw-r--r--   3 root supergroup       7511 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-03/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-04
+-rw-r--r--   3 root supergroup       7340 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-04/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-05
+-rw-r--r--   3 root supergroup       7275 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-05/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-06
+-rw-r--r--   3 root supergroup       7151 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-06/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-07
+-rw-r--r--   3 root supergroup       6885 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-07/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-08
+-rw-r--r--   3 root supergroup       7406 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-08/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-09
+-rw-r--r--   3 root supergroup       7426 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-09/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-10
+-rw-r--r--   3 root supergroup       7368 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-10/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-11
+-rw-r--r--   3 root supergroup       7287 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-11/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-12
+-rw-r--r--   3 root supergroup       7340 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-12/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-13
+-rw-r--r--   3 root supergroup       7094 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-13/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-14
+-rw-r--r--   3 root supergroup       7247 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-14/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-15
+-rw-r--r--   3 root supergroup       7048 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-15/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-16
+-rw-r--r--   3 root supergroup       7449 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-16/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-17
+-rw-r--r--   3 root supergroup       7420 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-17/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-18
+-rw-r--r--   3 root supergroup       7467 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-18/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-19
+-rw-r--r--   3 root supergroup       7222 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-19/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-20
+-rw-r--r--   3 root supergroup       7522 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-20/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-21
+-rw-r--r--   3 root supergroup       7108 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-21/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-22
+-rw-r--r--   3 root supergroup       7506 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-22/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-23
+-rw-r--r--   3 root supergroup       7491 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-23/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-24
+-rw-r--r--   3 root supergroup       7382 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-24/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-25
+-rw-r--r--   3 root supergroup       7527 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-25/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-26
+-rw-r--r--   3 root supergroup       7382 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-26/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-27
+-rw-r--r--   3 root supergroup       7144 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-27/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:45 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-28
+-rw-r--r--   3 root supergroup       7069 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-28/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-29
+-rw-r--r--   3 root supergroup       7418 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-29/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-30
+-rw-r--r--   3 root supergroup       7263 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-30/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-31
+-rw-r--r--   3 root supergroup       7233 2026-12-16 00:46 /gold/products/tlc_daily_zone_v1/pickup_date=2024-01-31/part-00000-7ff497ef-6399-4fb1-86c7-65d0a0c083df.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /gold/products/traffic_features_v1
+-rw-r--r--   3 root supergroup          0 2026-12-16 00:39 /gold/products/traffic_features_v1/_SUCCESS
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /gold/products/traffic_features_v1/temporal_split=test
+-rw-r--r--   3 root supergroup     119791 2026-12-16 00:39 /gold/products/traffic_features_v1/temporal_split=test/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /gold/products/traffic_features_v1/temporal_split=train
+-rw-r--r--   3 root supergroup     365723 2026-12-16 00:39 /gold/products/traffic_features_v1/temporal_split=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /gold/products/traffic_hourly_v1
+-rw-r--r--   3 root supergroup          0 2026-12-16 00:39 /gold/products/traffic_hourly_v1/_SUCCESS
+drwxr-xr-x   - root supergroup          0 2026-12-16 00:39 /gold/products/traffic_hourly_v1/direction=westbound
+-rw-r--r--   3 root supergroup     389879 2026-12-16 00:39 /gold/products/traffic_hourly_v1/direction=westbound/part-00000-51cd3343-a212-4134-9149-a2aa64530ff2.c000.snappy.parquet
+
+hdfs_staging_listing_before:
+drwxr-xr-x   - root supergroup          0 2026-12-16 02:46 /gold/staging/streaming
+drwxr-xr-x   - root supergroup          0 2026-12-16 02:56 /gold/staging/streaming/traffic_window_metrics_v1
+-rw-r--r--   3 root supergroup     208211 2026-12-16 02:56 /gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet
+
+hdfs_products_fsck_before:
+docker : -fsck: Unknown command
+At line:11 char:12
++ $lines += (docker exec $nn hdfs dfs -fsck /gold/products 2>&1 | Out-S ...
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (-fsck: Unknown command:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Usage: hadoop fs [generic options]
+	[-appendToFile [-n] <localsrc> ... <dst>]
+	[-cat [-ignoreCrc] <src> ...]
+	[-checksum [-v] <src> ...]
+	[-chgrp [-R] GROUP PATH...]
+	[-chmod [-R] <MODE[,MODE]... | OCTALMODE> PATH...]
+	[-chown [-R] [OWNER][:[GROUP]] PATH...]
+	[-concat <target path> <src path> <src path> ...]
+	[-copyFromLocal [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+	[-copyToLocal [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+	[-count [-q] [-h] [-v] [-t [<storage type>]] [-u] [-x] [-e] [-s] <path> ...]
+	[-cp [-f] [-p | -p[topax]] [-d] [-t <thread count>] [-q <thread pool queue size>] <src> ... <dst>]
+	[-createSnapshot <snapshotDir> [<snapshotName>]]
+	[-deleteSnapshot <snapshotDir> <snapshotName>]
+	[-df [-h] [<path> ...]]
+	[-du [-s] [-h] [-v] [-x] <path> ...]
+	[-expunge [-immediate] [-fs <path>]]
+	[-find <path> ... <expression> ...]
+	[-get [-f] [-p] [-crc] [-ignoreCrc] [-t <thread count>] [-q <thread pool queue size>] <src> ... <localdst>]
+	[-getfacl [-R] <path>]
+	[-getfattr [-R] {-n name | -d} [-e en] <path>]
+	[-getmerge [-nl] [-skip-empty-file] <src> <localdst>]
+	[-head <file>]
+	[-help [cmd ...]]
+	[-ls [-C] [-d] [-h] [-q] [-R] [-t] [-S] [-r] [-u] [-e] [<path> ...]]
+	[-mkdir [-p] <path> ...]
+	[-moveFromLocal [-f] [-p] [-l] [-d] <localsrc> ... <dst>]
+	[-moveToLocal <src> <localdst>]
+	[-mv <src> ... <dst>]
+	[-put [-f] [-p] [-l] [-d] [-t <thread count>] [-q <thread pool queue size>] <localsrc> ... <dst>]
+	[-renameSnapshot <snapshotDir> <oldName> <newName>]
+	[-rm [-f] [-r|-R] [-skipTrash] [-safely] <src> ...]
+	[-rmdir [--ignore-fail-on-non-empty] <dir> ...]
+	[-setfacl [-R] [{-b|-k} {-m|-x <acl_spec>} <path>]|[--set <acl_spec> <path>]]
+	[-setfattr {-n name [-v value] | -x name} <path>]
+	[-setrep [-R] [-w] <rep> <path> ...]
+	[-stat [format] <path> ...]
+	[-tail [-f] [-s <sleep interval>] <file>]
+	[-test -[defswrz] <path>]
+	[-text [-ignoreCrc] <src> ...]
+	[-touch [-a] [-m] [-t TIMESTAMP (yyyyMMdd:HHmmss) ] [-c] <path> ...]
+	[-touchz <path> ...]
+	[-truncate [-w] <length> <path> ...]
+	[-usage [cmd ...]]
+
+Generic options supported are:
+-conf <configuration file>        specify an application configuration file
+-D <property=value>               define a value for a given property
+-fs <file:///|hdfs://namenode:port> specify default filesystem URL to use, overrides 'fs.defaultFS' property from 
+configurations.
+-jt <local|resourcemanager:port>  specify a ResourceManager
+-files <file1,...>                specify a comma-separated list of files to be copied to the map reduce cluster
+-libjars <jar1,...>               specify a comma-separated list of jar files to be included in the classpath
+-archives <archive1,...>          specify a comma-separated list of archives to be unarchived on the compute machines
+
+The general command line syntax is:
+command [genericOptions] [commandOptions]
+
+
+containers:
+sctp-student-flink-jobmanager-1 | Exited (137) 15 minutes ago
+sctp-student-flink-taskmanager-1 | Exited (137) 15 minutes ago
+sctp-student-kafka-1 | Exited (137) 15 minutes ago
+sctp-student-spark-worker1-1 | Exited (143) 2 hours ago
+sctp-student-spark-master-1 | Exited (143) 2 hours ago
+sctp-student-namenode-1 | Up 24 hours (healthy)
+sctp-student-datanode1-1 | Up 24 hours
+sctp-student-datanode2-1 | Up 24 hours
+sctp-student-datanode3-1 | Up 24 hours
+
+host_free_ram_gb=0.81
+host_total_ram_gb=7.92
+disk_free_gb=19.47
+volumes:
+sctp-student_flink_checkpoints
+sctp-student_flink_savepoints
+sctp-student_hdfs_datanode1
+sctp-student_hdfs_datanode2
+sctp-student_hdfs_datanode3
+sctp-student_hdfs_namenode
+sctp-student_kafka_data
+

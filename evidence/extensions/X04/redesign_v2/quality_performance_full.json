@@ -1,0 +1,135 @@
+{
+  "generated_at_utc": "2026-12-20T11:15:43Z",
+  "viewport": "1920x1080",
+  "files": [
+    {
+      "file": "quality_performance_full.png",
+      "mode": "full-page (viewport grown to page height)",
+      "png_size": [
+        1920,
+        6485
+      ],
+      "bytes": 2730323,
+      "scroll_height": 6485
+    },
+    {
+      "file": "quality_performance_scroll_1.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 0,
+      "actual_scrollTop": 0,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 619858
+    },
+    {
+      "file": "quality_performance_scroll_2.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 800,
+      "actual_scrollTop": 800,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 448061
+    },
+    {
+      "file": "quality_performance_scroll_3.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 1600,
+      "actual_scrollTop": 1600,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 626146
+    },
+    {
+      "file": "quality_performance_scroll_4.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 2400,
+      "actual_scrollTop": 2400,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 637130
+    },
+    {
+      "file": "quality_performance_scroll_5.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 3200,
+      "actual_scrollTop": 3200,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 490560
+    },
+    {
+      "file": "quality_performance_scroll_6.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 4000,
+      "actual_scrollTop": 4000,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 457285
+    },
+    {
+      "file": "quality_performance_scroll_7.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 4800,
+      "actual_scrollTop": 4800,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 723810
+    },
+    {
+      "file": "quality_performance_scroll_8.png",
+      "mode": "viewport scrolled",
+      "requested_scrollTop": 5381,
+      "actual_scrollTop": 5381,
+      "png_size": [
+        1920,
+        1080
+      ],
+      "bytes": 615761
+    }
+  ],
+  "natural_scroll_height": 6461,
+  "full_height": 6485,
+  "restored_scroll_height": 6461,
+  "scroll_positions": [
+    0,
+    800,
+    1600,
+    2400,
+    3200,
+    4000,
+    4800,
+    5381
+  ],
+  "top_probe_summary": {
+    "topbarClear": true,
+    "topbarRect": {
+      "x": 360,
+      "y": 73.6,
+      "w": 1536,
+      "h": 166.5,
+      "right": 1896,
+      "bottom": 240.1
+    },
+    "docOverflowX": 0,
+    "mainOverflowX": 0,
+    "clippedCards": 0,
+    "offscreenElements": 0,
+    "tablesOverflowing": [],
+    "plotCount": 11,
+    "mainScrollH": 6485
+  }
+}

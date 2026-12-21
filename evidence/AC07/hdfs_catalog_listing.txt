@@ -1,0 +1,7 @@
+-rw-r--r--   3 root supergroup       1829 2026-12-16 03:54 /gold/products/_catalog/contract_validation.json
+-rw-r--r--   3 root supergroup      59162 2026-12-16 03:54 /gold/products/_catalog/product_catalog.json
+-rw-r--r--   3 root supergroup      31280 2026-12-16 03:54 /gold/products/_catalog/product_readback_verification.json
+-rw-r--r--   3 root supergroup      12447 2026-12-16 03:55 /gold/products/_catalog/road_image_manifest_v1.json
+-rw-r--r--   3 root supergroup      12315 2026-12-16 03:55 /gold/products/_catalog/traffic_features_v1.json
+-rw-r--r--   3 root supergroup      10554 2026-12-16 03:55 /gold/products/_catalog/traffic_hourly_v1.json
+-rw-r--r--   3 root supergroup      12116 2026-12-16 03:55 /gold/products/_catalog/traffic_window_metrics_v1.json

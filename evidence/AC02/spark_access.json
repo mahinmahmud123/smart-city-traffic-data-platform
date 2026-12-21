@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-12-15T03:26:31.266279+00:00",
+  "spark_version": "4.3.0",
+  "spark_master": "local[2]",
+  "default_fs": "hdfs://namenode:9000",
+  "input_path": "hdfs://namenode:9000/raw/smoke/hello_sctp.txt",
+  "output_path": "hdfs://namenode:9000/silver/_smoke/hello_parquet",
+  "input_line_count": 3,
+  "output_row_count": 1,
+  "output_bytes": 1457,
+  "payload_round_trip_match": true,
+  "spark_read_ok": true,
+  "spark_write_ok": true
+}

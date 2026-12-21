@@ -1,0 +1,10 @@
+﻿[2026-12-21 10:35:13] [INFO] Launcher started (action=host, forceHeavy=False).
+[2026-12-21 10:35:13] [INFO] Project root: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015
+[2026-12-21 10:35:15] [INFO] Host RAM: 7.92 GiB total, 0.72 GiB available; disk C free: 20.2 GiB.
+[2026-12-21 10:35:19] [OK] Docker engine already ready (server 29.9.3).
+[2026-12-21 10:35:41] [OK] HDFS is already healthy (3/3 DataNodes, safemode OFF).
+[2026-12-21 10:35:43] [INFO] Starting REST API via scripts\104_start_api.ps1.
+[2026-12-21 10:36:06] [OK] REST API healthy on http://127.0.0.1:8000.
+[2026-12-21 10:36:07] [INFO] Starting Streamlit dashboard via scripts\90_run_dashboard.ps1.
+[2026-12-21 10:36:14] [OK] Streamlit dashboard healthy on http://127.0.0.1:8501.
+[2026-12-21 10:36:14] [INFO] Launcher finished action 'host'.

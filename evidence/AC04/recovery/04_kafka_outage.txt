@@ -1,0 +1,8 @@
+Expected producer failure while Kafka is stopped.
+exit_code=1
+
+2026-12-16 10:48:51,657 INFO sctp.streaming.replay_producer Exporting /silver/uci_traffic_clean from HDFS via container sctp-student-namenode-1
+2026-12-16 10:49:07,665 INFO sctp.streaming.replay_producer Loaded 100 genuine Silver events offsets [13000, 13099) replay_id=256be13aa36cd8a8caac4b4c
+2026-12-16 10:49:07,700 INFO kafka.conn <BrokerConnection node_id=bootstrap-0 host=localhost:29092 <connecting> [IPv6 ('::1', 29092, 0, 0)]>: connecting to localhost:29092 [('::1', 29092, 0, 0) IPv6]
+2026-12-16 10:49:07,701 INFO kafka.conn Probing node bootstrap-0 broker version
+2026-12-16 10:49:12,789 ERROR sctp.streaming.replay_producer Kafka broker unavailable at localhost:29092; no records were produced: NoBrokersAvailable: NoBrokersAvailable

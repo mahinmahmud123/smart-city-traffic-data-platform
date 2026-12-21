@@ -1,0 +1,1723 @@
+{
+  "generated_at_utc": "2026-12-21T02:40:33.036596+00:00",
+  "api_health": {
+    "http_status": 200,
+    "data": {
+      "service": "sctp-rest-api",
+      "version": "1.0.0",
+      "api_version": "v1",
+      "status": "ok",
+      "read_only": true,
+      "project_root_present": true,
+      "official_products": 4,
+      "graph_available": true,
+      "discovery_manifest_present": true,
+      "discovery_open": true
+    }
+  },
+  "api_docs_http": 200,
+  "api_openapi_http": 200,
+  "dashboard_health": {
+    "http_status": 200,
+    "body": "ok"
+  },
+  "products": {
+    "http_status": 200,
+    "count": 4,
+    "items": [
+      {
+        "name": "traffic_hourly_v1",
+        "version": "1.0.0",
+        "row_count": 40565,
+        "hdfs_path": "/gold/products/traffic_hourly_v1",
+        "contract": "contracts/traffic_hourly_v1.schema.json",
+        "official_t07_product": true,
+        "validation_passed": true
+      },
+      {
+        "name": "traffic_features_v1",
+        "version": "1.0.0",
+        "row_count": 40565,
+        "hdfs_path": "/gold/products/traffic_features_v1",
+        "contract": "contracts/traffic_features_v1.schema.json",
+        "official_t07_product": true,
+        "validation_passed": true
+      },
+      {
+        "name": "road_image_manifest_v1",
+        "version": "1.0.0",
+        "row_count": 7481,
+        "hdfs_path": "/gold/products/road_image_manifest_v1",
+        "contract": "contracts/road_image_manifest_v1.schema.json",
+        "official_t07_product": true,
+        "validation_passed": true
+      },
+      {
+        "name": "traffic_window_metrics_v1",
+        "version": "1.0.0",
+        "row_count": 13000,
+        "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+        "contract": "contracts/traffic_window_metrics_v1.schema.json",
+        "official_t07_product": true,
+        "validation_passed": true
+      }
+    ]
+  },
+  "product_samples_limit_1": [
+    {
+      "product": "traffic_hourly_v1",
+      "http_status": 200,
+      "returned_rows": 1,
+      "columns": 13,
+      "validation": {
+        "contract": "traffic_hourly_v1",
+        "contract_file": "contracts/traffic_hourly_v1.schema.json",
+        "rows_checked": 40565,
+        "rows_failed": 0,
+        "passed": true,
+        "full_row_validation": true,
+        "catalog_validation": {
+          "contract": "traffic_hourly_v1",
+          "contract_file": "traffic_hourly_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 40565,
+          "rows_failed": 0
+        }
+      }
+    },
+    {
+      "product": "traffic_features_v1",
+      "http_status": 200,
+      "returned_rows": 1,
+      "columns": 15,
+      "validation": {
+        "contract": "traffic_features_v1",
+        "contract_file": "contracts/traffic_features_v1.schema.json",
+        "rows_checked": 40565,
+        "rows_failed": 0,
+        "passed": true,
+        "full_row_validation": true,
+        "catalog_validation": {
+          "contract": "traffic_features_v1",
+          "contract_file": "traffic_features_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 40565,
+          "rows_failed": 0
+        }
+      }
+    },
+    {
+      "product": "road_image_manifest_v1",
+      "http_status": 200,
+      "returned_rows": 1,
+      "columns": 15,
+      "validation": {
+        "contract": "road_image_manifest_v1",
+        "contract_file": "contracts/road_image_manifest_v1.schema.json",
+        "rows_checked": 7481,
+        "rows_failed": 0,
+        "passed": true,
+        "full_row_validation": true,
+        "catalog_validation": {
+          "contract": "road_image_manifest_v1",
+          "contract_file": "road_image_manifest_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 7481,
+          "rows_failed": 0
+        }
+      }
+    },
+    {
+      "product": "traffic_window_metrics_v1",
+      "http_status": 200,
+      "returned_rows": 1,
+      "columns": 13,
+      "validation": {
+        "contract": "traffic_window_metrics_v1",
+        "contract_file": "contracts/traffic_window_metrics_v1.schema.json",
+        "rows_checked": 13000,
+        "rows_failed": 0,
+        "passed": true,
+        "full_row_validation": true,
+        "catalog_validation": {
+          "contract": "traffic_window_metrics_v1",
+          "contract_file": "traffic_window_metrics_v1.schema.json",
+          "failures": [],
+          "passed": true,
+          "rows_checked": 13000,
+          "rows_failed": 0
+        }
+      }
+    }
+  ],
+  "discovery_search": {
+    "query": "traffic volume by hour",
+    "top_k": 3,
+    "count": 3,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "source": "outputs/extensions/discovery/index_manifest.json (sctp_documents_v1)",
+    "top_score": 0.7714873052729003
+  },
+  "named_volumes": [
+    "sctp-student_flink_checkpoints",
+    "sctp-student_flink_savepoints",
+    "sctp-student_hdfs_datanode1",
+    "sctp-student_hdfs_datanode2",
+    "sctp-student_hdfs_datanode3",
+    "sctp-student_hdfs_namenode",
+    "sctp-student_kafka_data"
+  ],
+  "running_containers": [
+    "sctp-student-namenode-1 | Up 21 minutes (healthy)",
+    "sctp-student-datanode1-1 | Up 21 minutes",
+    "sctp-student-datanode2-1 | Up 21 minutes",
+    "sctp-student-datanode3-1 | Up 21 minutes"
+  ],
+  "all_containers": [
+    "sctp-student-flink-jobmanager-1 | Exited (137) 5 days ago",
+    "sctp-student-flink-taskmanager-1 | Exited (137) 5 days ago",
+    "sctp-student-kafka-1 | Exited (137) 5 days ago",
+    "sctp-student-spark-worker1-1 | Exited (143) 5 days ago",
+    "sctp-student-spark-master-1 | Exited (143) 5 days ago",
+    "sctp-student-namenode-1 | Up 21 minutes (healthy)",
+    "sctp-student-datanode1-1 | Up 21 minutes",
+    "sctp-student-datanode2-1 | Up 21 minutes",
+    "sctp-student-datanode3-1 | Up 21 minutes"
+  ],
+  "docker_server_version": "29.9.3",
+  "docker_context": "desktop-linux",
+  "compose_profiles": {
+    "batch": [
+      "spark-master",
+      "spark-worker1"
+    ],
+    "streaming": [
+      "kafka",
+      "flink-jobmanager",
+      "flink-taskmanager"
+    ],
+    "dashboard": [
+      "dashboard (never verified; host Streamlit is used)"
+    ]
+  },
+  "hdfs_safemode": "Safe mode is OFF",
+  "hdfs_replication": "3",
+  "hdfs_live_datanodes": 3,
+  "heavy_guard_refusal": [
+    "\u0000",
+    "\u0000"
+  ],
+  "page_probe_raw": {
+    "generated_at_utc": "2026-12-21T02:34:17Z",
+    "results": [
+      {
+        "page": "Overview",
+        "slug": "overview",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Overview",
+        "output": "evidence/teacher_demo/page_probe_tmp/overview_1366x768.png",
+        "bytes": 504698,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:33:12Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 2257,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "QUALITY",
+              "sw": 346,
+              "cw": 346,
+              "overflow": 0,
+              "rect": {
+                "x": 676.2,
+                "y": 553.5,
+                "w": 348.3,
+                "h": 110,
+                "right": 1024.5,
+                "bottom": 663.6
+              }
+            },
+            {
+              "label": "EVENT LOG",
+              "sw": 314,
+              "cw": 314,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1681.2,
+                "w": 315.9,
+                "h": 388.3,
+                "right": 629.7,
+                "bottom": 2069.5
+              }
+            },
+            {
+              "label": "ASSURANCE",
+              "sw": 203,
+              "cw": 203,
+              "overflow": 0,
+              "rect": {
+                "x": 895.2,
+                "y": 1703.2,
+                "w": 205.3,
+                "h": 238.8,
+                "right": 1100.5,
+                "bottom": 1942
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2202.7,
+                "w": 1018.4,
+                "h": 517.3,
+                "right": 1335.2,
+                "bottom": 2720
+              }
+            }
+          ],
+          "plots": [
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1023.2,
+                "w": 642.8,
+                "h": 520,
+                "right": 949.6,
+                "bottom": 1543.2
+              },
+              "sw": 651,
+              "cw": 643
+            }
+          ]
+        }
+      },
+      {
+        "page": "Traffic Analytics",
+        "slug": "traffic_analytics",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Traffic%20Analytics",
+        "output": "evidence/teacher_demo/page_probe_tmp/traffic_analytics_1366x768.png",
+        "bytes": 442094,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:33:26Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 3491,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3338.5,
+                "w": 1018.4,
+                "h": 85.5,
+                "right": 1335.2,
+                "bottom": 3424
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3431,
+                "w": 1018.4,
+                "h": 174.4,
+                "right": 1335.2,
+                "bottom": 3605.4
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3436.5,
+                "w": 1018.4,
+                "h": 464.4,
+                "right": 1335.2,
+                "bottom": 3900.8
+              }
+            }
+          ],
+          "plots": [
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 953,
+                "w": 1038.4,
+                "h": 370,
+                "right": 1345.2,
+                "bottom": 1323
+              },
+              "sw": 1046,
+              "cw": 1038
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1435.3,
+                "w": 510,
+                "h": 340,
+                "right": 816.8,
+                "bottom": 1775.3
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 1402.2,
+                "w": 510,
+                "h": 340,
+                "right": 1345.2,
+                "bottom": 1742.2
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1854.6,
+                "w": 510,
+                "h": 330,
+                "right": 816.8,
+                "bottom": 2184.6
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 1887.7,
+                "w": 510,
+                "h": 330,
+                "right": 1345.2,
+                "bottom": 2217.7
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 2904.9,
+                "w": 510,
+                "h": 330,
+                "right": 816.8,
+                "bottom": 3234.9
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 2938.1,
+                "w": 510,
+                "h": 330,
+                "right": 1345.2,
+                "bottom": 3268.1
+              },
+              "sw": 518,
+              "cw": 510
+            }
+          ]
+        }
+      },
+      {
+        "page": "Streaming Analytics",
+        "slug": "streaming_analytics",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Streaming%20Analytics",
+        "output": "evidence/teacher_demo/page_probe_tmp/streaming_analytics_1366x768.png",
+        "bytes": 509373,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:33:35Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 3334,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "SIDE-TOPIC ROUTING",
+              "sw": 499,
+              "cw": 499,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 2608.8,
+                "w": 501.2,
+                "h": 194.9,
+                "right": 815,
+                "bottom": 2803.7
+              }
+            },
+            {
+              "label": "RECORDED CHECKS",
+              "sw": 489,
+              "cw": 489,
+              "overflow": 0,
+              "rect": {
+                "x": 847.4,
+                "y": 2537.6,
+                "w": 490.8,
+                "h": 263.4,
+                "right": 1338.2,
+                "bottom": 2801
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3279.6,
+                "w": 1018.4,
+                "h": 340.5,
+                "right": 1335.2,
+                "bottom": 3620
+              }
+            }
+          ],
+          "plots": [
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1313.1,
+                "w": 1038.4,
+                "h": 350,
+                "right": 1345.2,
+                "bottom": 1663.1
+              },
+              "sw": 1046,
+              "cw": 1038
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1775.5,
+                "w": 510,
+                "h": 335,
+                "right": 816.8,
+                "bottom": 2110.5
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 1775.5,
+                "w": 510,
+                "h": 335,
+                "right": 1345.2,
+                "bottom": 2110.5
+              },
+              "sw": 518,
+              "cw": 510
+            }
+          ]
+        }
+      },
+      {
+        "page": "Data Products",
+        "slug": "data_products",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Data%20Products",
+        "output": "evidence/teacher_demo/page_probe_tmp/data_products_1366x768.png",
+        "bytes": 446115,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:33:44Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 3158,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "CONTRACT & INTEGRITY",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 992,
+                "w": 1024.4,
+                "h": 145.1,
+                "right": 1338.2,
+                "bottom": 1137.1
+              }
+            },
+            {
+              "label": "SAMPLE \u00b7 8 OF 7,481 ROWS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1640.3,
+                "w": 1024.4,
+                "h": 249.1,
+                "right": 1338.2,
+                "bottom": 1889.4
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2097.5,
+                "w": 1018.4,
+                "h": 263.4,
+                "right": 1335.2,
+                "bottom": 2360.9
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2390.7,
+                "w": 1018.4,
+                "h": 130,
+                "right": 1335.2,
+                "bottom": 2520.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2550.5,
+                "w": 1018.4,
+                "h": 379.2,
+                "right": 1335.2,
+                "bottom": 2929.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3069.1,
+                "w": 1018.4,
+                "h": 137.5,
+                "right": 1335.2,
+                "bottom": 3206.6
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3236.4,
+                "w": 1018.4,
+                "h": 230.4,
+                "right": 1335.2,
+                "bottom": 3466.8
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2163.9,
+                "w": 1018.4,
+                "h": 263.4,
+                "right": 1335.2,
+                "bottom": 2427.3
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2457.1,
+                "w": 1018.4,
+                "h": 196.7,
+                "right": 1335.2,
+                "bottom": 2653.8
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2683.5,
+                "w": 1018.4,
+                "h": 431.3,
+                "right": 1335.2,
+                "bottom": 3114.8
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3274.9,
+                "w": 1018.4,
+                "h": 173.4,
+                "right": 1335.2,
+                "bottom": 3448.3
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3478.1,
+                "w": 1018.4,
+                "h": 308.6,
+                "right": 1335.2,
+                "bottom": 3786.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2230.3,
+                "w": 1018.4,
+                "h": 263.4,
+                "right": 1335.2,
+                "bottom": 2493.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2523.5,
+                "w": 1018.4,
+                "h": 152.2,
+                "right": 1335.2,
+                "bottom": 2675.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2705.5,
+                "w": 1018.4,
+                "h": 431.3,
+                "right": 1335.2,
+                "bottom": 3136.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3296.8,
+                "w": 1018.4,
+                "h": 137.5,
+                "right": 1335.2,
+                "bottom": 3434.3
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3464.1,
+                "w": 1018.4,
+                "h": 308.6,
+                "right": 1335.2,
+                "bottom": 3772.7
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2296.7,
+                "w": 1018.4,
+                "h": 263.4,
+                "right": 1335.2,
+                "bottom": 2560.1
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2589.9,
+                "w": 1018.4,
+                "h": 196.7,
+                "right": 1335.2,
+                "bottom": 2786.5
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2816.3,
+                "w": 1018.4,
+                "h": 379.2,
+                "right": 1335.2,
+                "bottom": 3195.5
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3374,
+                "w": 1018.4,
+                "h": 137.5,
+                "right": 1335.2,
+                "bottom": 3511.5
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3541.3,
+                "w": 1018.4,
+                "h": 296.5,
+                "right": 1335.2,
+                "bottom": 3837.9
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3102.9,
+                "w": 1018.4,
+                "h": 203.4,
+                "right": 1335.2,
+                "bottom": 3306.3
+              }
+            }
+          ],
+          "plots": []
+        }
+      },
+      {
+        "page": "Quality & Performance",
+        "slug": "quality_performance",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Quality%20%26%20Performance",
+        "output": "evidence/teacher_demo/page_probe_tmp/quality_performance_1366x768.png",
+        "bytes": 456822,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:33:52Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 6193,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "VALIDATION RESULTS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1686.3,
+                "w": 1024.4,
+                "h": 405.2,
+                "right": 1338.2,
+                "bottom": 2091.5
+              }
+            },
+            {
+              "label": "PROVENANCE",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 2887.3,
+                "w": 1024.4,
+                "h": 247.8,
+                "right": 1338.2,
+                "bottom": 3135.1
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3229,
+                "w": 1018.4,
+                "h": 361.5,
+                "right": 1335.2,
+                "bottom": 3590.5
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3597.5,
+                "w": 1018.4,
+                "h": 180.4,
+                "right": 1335.2,
+                "bottom": 3777.9
+              }
+            },
+            {
+              "label": "SQL ANALYSES",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 3394.6,
+                "w": 1024.4,
+                "h": 157.2,
+                "right": 1338.2,
+                "bottom": 3551.8
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 6040.1,
+                "w": 1018.4,
+                "h": 457.3,
+                "right": 1335.2,
+                "bottom": 6497.4
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 6138.1,
+                "w": 1018.4,
+                "h": 327.3,
+                "right": 1335.2,
+                "bottom": 6465.4
+              }
+            }
+          ],
+          "plots": [
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 794,
+                "w": 510,
+                "h": 310,
+                "right": 816.8,
+                "bottom": 1104
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 794,
+                "w": 510,
+                "h": 310,
+                "right": 1345.2,
+                "bottom": 1104
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1216.4,
+                "w": 546.5,
+                "h": 320,
+                "right": 853.3,
+                "bottom": 1536.4
+              },
+              "sw": 555,
+              "cw": 547
+            },
+            {
+              "rect": {
+                "x": 871.7,
+                "y": 1216.4,
+                "w": 473.5,
+                "h": 320,
+                "right": 1345.2,
+                "bottom": 1536.4
+              },
+              "sw": 482,
+              "cw": 474
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 3654.5,
+                "w": 510,
+                "h": 310,
+                "right": 816.8,
+                "bottom": 3964.5
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 3654.5,
+                "w": 510,
+                "h": 310,
+                "right": 1345.2,
+                "bottom": 3964.5
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 4043.8,
+                "w": 1038.4,
+                "h": 330,
+                "right": 1345.2,
+                "bottom": 4373.8
+              },
+              "sw": 1046,
+              "cw": 1038
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 4535.6,
+                "w": 510,
+                "h": 330,
+                "right": 816.8,
+                "bottom": 4865.6
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 4568.7,
+                "w": 510,
+                "h": 330,
+                "right": 1345.2,
+                "bottom": 4898.7
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 5624.7,
+                "w": 510,
+                "h": 345,
+                "right": 816.8,
+                "bottom": 5969.7
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 5624.7,
+                "w": 510,
+                "h": 345,
+                "right": 1345.2,
+                "bottom": 5969.7
+              },
+              "sw": 518,
+              "cw": 510
+            }
+          ]
+        }
+      },
+      {
+        "page": "Mobility Graph Analytics",
+        "slug": "mobility_graph_analytics",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+        "output": "evidence/teacher_demo/page_probe_tmp/mobility_graph_analytics_1366x768.png",
+        "bytes": 501798,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:34:00Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 5027,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "PAGERANK RANKING",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 3953.1,
+                "w": 1024.4,
+                "h": 431.3,
+                "right": 1338.2,
+                "bottom": 4384.4
+              }
+            },
+            {
+              "label": "EDGE SAMPLE",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 4517.5,
+                "w": 1024.4,
+                "h": 263.4,
+                "right": 1338.2,
+                "bottom": 4780.9
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 5469.7,
+                "w": 1018.4,
+                "h": 249.1,
+                "right": 1335.2,
+                "bottom": 5718.9
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 4972.8,
+                "w": 1018.4,
+                "h": 190.1,
+                "right": 1335.2,
+                "bottom": 5162.9
+              }
+            }
+          ],
+          "plots": [
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 1177.8,
+                "w": 774.8,
+                "h": 640,
+                "right": 1081.6,
+                "bottom": 1817.8
+              },
+              "sw": 783,
+              "cw": 775
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 2060.8,
+                "w": 510,
+                "h": 350,
+                "right": 816.8,
+                "bottom": 2410.8
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 2060.8,
+                "w": 510,
+                "h": 350,
+                "right": 1345.2,
+                "bottom": 2410.8
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 2561.9,
+                "w": 1038.4,
+                "h": 400,
+                "right": 1345.2,
+                "bottom": 2961.9
+              },
+              "sw": 1046,
+              "cw": 1038
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 3085.9,
+                "w": 510,
+                "h": 380,
+                "right": 816.8,
+                "bottom": 3465.9
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 835.2,
+                "y": 3041.1,
+                "w": 510,
+                "h": 380,
+                "right": 1345.2,
+                "bottom": 3421.1
+              },
+              "sw": 518,
+              "cw": 510
+            },
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 3545.1,
+                "w": 1038.4,
+                "h": 330,
+                "right": 1345.2,
+                "bottom": 3875.1
+              },
+              "sw": 1046,
+              "cw": 1038
+            }
+          ]
+        }
+      },
+      {
+        "page": "Semantic Data Discovery",
+        "slug": "semantic_data_discovery",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+        "output": "evidence/teacher_demo/page_probe_tmp/semantic_data_discovery_1366x768.png",
+        "bytes": 469659,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:34:09Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 3047,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "36 QUERIES",
+              "sw": 994,
+              "cw": 994,
+              "overflow": 0,
+              "rect": {
+                "x": 327.8,
+                "y": 2867.6,
+                "w": 996.4,
+                "h": 977.6,
+                "right": 1324.2,
+                "bottom": 3845.2
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2894.5,
+                "w": 1018.4,
+                "h": 1549.9,
+                "right": 1335.2,
+                "bottom": 4444.5
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 2992.5,
+                "w": 1018.4,
+                "h": 141.4,
+                "right": 1335.2,
+                "bottom": 3134
+              }
+            }
+          ],
+          "plots": [
+            {
+              "rect": {
+                "x": 306.8,
+                "y": 2156.8,
+                "w": 1038.4,
+                "h": 340,
+                "right": 1345.2,
+                "bottom": 2496.8
+              },
+              "sw": 1046,
+              "cw": 1038
+            }
+          ]
+        }
+      },
+      {
+        "page": "API Explorer",
+        "slug": "api_explorer",
+        "viewport": "1366x768",
+        "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+        "output": "evidence/teacher_demo/page_probe_tmp/api_explorer_1366x768.png",
+        "bytes": 475028,
+        "png_size": [
+          1366,
+          768
+        ],
+        "captured_at_utc": "2026-12-21T02:34:17Z",
+        "probe": {
+          "vw": 1366,
+          "vh": 768,
+          "headerBottom": 60,
+          "topbarRect": {
+            "x": 302.8,
+            "y": 71.2,
+            "w": 1046.4,
+            "h": 151.8,
+            "right": 1349.2,
+            "bottom": 223
+          },
+          "topbarClear": true,
+          "topbarOverflow": {
+            "sw": 1044,
+            "cw": 1044,
+            "maxChildRight": 1348.2,
+            "minChildLeft": 303.8,
+            "maxChildBottom": 222,
+            "rectRight": 1349.2,
+            "rectLeft": 302.8
+          },
+          "docOverflowX": 0,
+          "mainOverflowX": 0,
+          "mainScrollH": 3783,
+          "mainClientH": 768,
+          "mainScrollTop": 0,
+          "clipped": [],
+          "offscreen": [],
+          "tables": [
+            {
+              "label": "/HEALTH \u00b7 1 OPERATIONS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1229,
+                "w": 1024.4,
+                "h": 65.5,
+                "right": 1338.2,
+                "bottom": 1294.5
+              }
+            },
+            {
+              "label": "/CATALOGUE \u00b7 1 OPERATIONS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1373.5,
+                "w": 1024.4,
+                "h": 65.5,
+                "right": 1338.2,
+                "bottom": 1439
+              }
+            },
+            {
+              "label": "/PRODUCTS \u00b7 3 OPERATIONS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1518,
+                "w": 1024.4,
+                "h": 114.4,
+                "right": 1338.2,
+                "bottom": 1632.4
+              }
+            },
+            {
+              "label": "/ANALYTICS \u00b7 4 OPERATIONS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1711.5,
+                "w": 1024.4,
+                "h": 138.9,
+                "right": 1338.2,
+                "bottom": 1850.3
+              }
+            },
+            {
+              "label": "/GRAPH \u00b7 3 OPERATIONS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 1929.4,
+                "w": 1024.4,
+                "h": 114.4,
+                "right": 1338.2,
+                "bottom": 2043.8
+              }
+            },
+            {
+              "label": "/DISCOVERY \u00b7 1 OPERATIONS",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 2122.8,
+                "w": 1024.4,
+                "h": 65.5,
+                "right": 1338.2,
+                "bottom": 2188.3
+              }
+            },
+            {
+              "label": "LIVE RESPONSE",
+              "sw": 1022,
+              "cw": 1022,
+              "overflow": 0,
+              "rect": {
+                "x": 313.8,
+                "y": 2339.2,
+                "w": 1024.4,
+                "h": 145.1,
+                "right": 1338.2,
+                "bottom": 2484.3
+              }
+            },
+            {
+              "label": "",
+              "sw": 1016,
+              "cw": 1016,
+              "overflow": 0,
+              "rect": {
+                "x": 316.8,
+                "y": 3728.7,
+                "w": 1018.4,
+                "h": 128.2,
+                "right": 1335.2,
+                "bottom": 3856.9
+              }
+            }
+          ],
+          "plots": []
+        }
+      }
+    ]
+  },
+  "updated_after_discovery_init_utc": "2026-12-21T02:44:10.301242+00:00"
+}

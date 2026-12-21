@@ -1,0 +1,596 @@
+{
+  "catalog": {
+    "dataset_content_sha256": "0ccf7f7a246c630e9f9b50997dcfae51f483680da1fc4e2a097da3354efbdb96",
+    "file_count": 7,
+    "present": true,
+    "total_bytes": 139703
+  },
+  "products": {
+    "road_image_manifest_v1": {
+      "business_rule_checks_passed": 23,
+      "business_rule_checks_total": 23,
+      "checks": {
+        "image_available_false_for_every_row": true,
+        "image_format_png": true,
+        "image_id_and_path_patterns": true,
+        "image_id_unique": true,
+        "image_ids_are_kitti_training_sequence_000000_to_007480": true,
+        "image_pixels_absent_and_not_claimed": true,
+        "kitti_manifest_counts_match": true,
+        "kitti_manifest_reports_metadata_only": true,
+        "label_archive_sha256_matches_ingestion_manifest": true,
+        "label_available_true_for_every_row": true,
+        "label_file_sha256_matches_manifest": true,
+        "label_object_count_and_classes_match_files": true,
+        "label_sha256_present_for_every_row": true,
+        "labels_exist_for_every_manifest_row": true,
+        "missing_image_size_and_sha_are_null": true,
+        "origin_constant_kitti_object_detection": true,
+        "product_version_1_0_0": true,
+        "record_count": true,
+        "source_csv_fields_equal_parquet_values": true,
+        "source_csv_row_count_matches": true,
+        "source_csv_sha256_matches_ingestion_manifest": true,
+        "split_recorded_as_train": true,
+        "total_objects_matches_kitti_manifest": true
+      },
+      "contract_validation": {
+        "passed": true,
+        "rows_checked": 7481,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+      "failed_checks": [],
+      "file_count": 2,
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "road_image_manifest_v1.parquet",
+          "sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+          "size_bytes": 669101
+        }
+      ],
+      "hdfs_path": "/gold/products/road_image_manifest_v1",
+      "metadata_summary": {
+        "business_key": [
+          "image_id"
+        ],
+        "path": "outputs/products/metadata/road_image_manifest_v1.json",
+        "present": true,
+        "product_name": "road_image_manifest_v1",
+        "published_at_utc": "2026-12-16T03:54:03.800248Z",
+        "record_count": 7481,
+        "sha256": "d5ea0ba636cb2e47ee94901cdeebab0b8aa16b635a67d0c931f3ad6f501b5990",
+        "storage_dataset_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7",
+        "storage_sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+        "version": "1.0.0"
+      },
+      "metrics": {
+        "distinct_image_ids": 7481,
+        "image_available_false_rows": 7481,
+        "image_available_true_rows": 0,
+        "image_files_present": false,
+        "images_downloaded": 0,
+        "kitti_official_page": "https://www.cvlibs.net/datasets/kitti/eval_object.php",
+        "kitti_registration_url": "https://www.cvlibs.net/datasets/kitti/user_login.php",
+        "label_archive_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+        "label_available_true_rows": 7481,
+        "label_bytes_verified": 4239487,
+        "label_files_verified": 7481,
+        "row_count": 7481,
+        "source_csv_sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+        "total_objects": 51865
+      },
+      "present": true,
+      "readback_verified": true,
+      "record_count": 7481,
+      "schema_columns": [
+        {
+          "name": "image_id",
+          "parquet_type": "string"
+        },
+        {
+          "name": "image_path_relative",
+          "parquet_type": "string"
+        },
+        {
+          "name": "label_path_relative",
+          "parquet_type": "string"
+        },
+        {
+          "name": "file_size_bytes",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "image_format",
+          "parquet_type": "string"
+        },
+        {
+          "name": "origin",
+          "parquet_type": "string"
+        },
+        {
+          "name": "license_note",
+          "parquet_type": "string"
+        },
+        {
+          "name": "split",
+          "parquet_type": "string"
+        },
+        {
+          "name": "image_available",
+          "parquet_type": "bool"
+        },
+        {
+          "name": "label_available",
+          "parquet_type": "bool"
+        },
+        {
+          "name": "sha256",
+          "parquet_type": "string"
+        },
+        {
+          "name": "label_sha256",
+          "parquet_type": "string"
+        },
+        {
+          "name": "object_count",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "object_classes",
+          "parquet_type": "string"
+        },
+        {
+          "name": "product_version",
+          "parquet_type": "string"
+        }
+      ],
+      "single_parquet_sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61",
+      "total_bytes": 669101
+    },
+    "traffic_features_v1": {
+      "business_rule_checks_passed": 19,
+      "business_rule_checks_total": 19,
+      "checks": {
+        "business_key_unique_road_id_window_start_utc": true,
+        "calendar_fields_match_window_start_utc": true,
+        "direction_westbound_only": true,
+        "keys_match_traffic_hourly_v1": true,
+        "lag_1_hour_available_flag_matches_nullability": true,
+        "lag_is_exactly_previous_hour_or_null": true,
+        "lineage_count_matches_spark_batch_summary": true,
+        "lineage_edge_hourly_to_features_recorded": true,
+        "product_version_1_0_0": true,
+        "record_count": true,
+        "required_fields_non_null": true,
+        "split_cutoff_matches_spark_batch_summary": true,
+        "target_definition_present": true,
+        "target_matches_hourly_volume_on_same_key": true,
+        "temporal_split_approximately_80_20": true,
+        "temporal_split_chronological_train_before_test": true,
+        "temporal_split_rule_matches_recorded_cutoff": true,
+        "temporal_split_values_train_and_test": true,
+        "volume_category_matches_documented_thresholds": true
+      },
+      "contract_validation": {
+        "passed": true,
+        "rows_checked": 40565,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+      "failed_checks": [],
+      "file_count": 3,
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "temporal_split=test/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+          "sha256": "ec91ae9bb92bd6382221962f63e91d0681cb6093e9f9b67a86c95b6e1c815a34",
+          "size_bytes": 119791
+        },
+        {
+          "relative_path": "temporal_split=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+          "sha256": "9edb8891420dbf09a1977d7cc9131b5aa8a9e8a5fe99a181841597d5278f6087",
+          "size_bytes": 365723
+        }
+      ],
+      "hdfs_path": "/gold/products/traffic_features_v1",
+      "metadata_summary": {
+        "business_key": [
+          "road_id",
+          "window_start_utc"
+        ],
+        "path": "outputs/products/metadata/traffic_features_v1.json",
+        "present": true,
+        "product_name": "traffic_features_v1",
+        "published_at_utc": "2026-12-16T03:54:03.800248Z",
+        "record_count": 40565,
+        "sha256": "3e9bf2c16122810f053e97a26e6a1bb05c4716af7ddd214bf5ef2e2f73e1d754",
+        "storage_dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+        "storage_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+        "version": "1.0.0"
+      },
+      "metrics": {
+        "directions": [
+          "westbound"
+        ],
+        "distinct_business_keys": 40565,
+        "lag_1_hour_available_rows": 37974,
+        "lag_1_hour_null_rows": 2591,
+        "max_train_window_start_utc": "2017-10-13T13:00:00Z",
+        "min_test_window_start_utc": "2017-10-13T14:00:00Z",
+        "roads": [
+          "I94-WB"
+        ],
+        "row_count": 40565,
+        "target_sum": 133504961,
+        "temporal_split_counts": {
+          "test": 8437,
+          "train": 32128
+        },
+        "temporal_split_cutoff_utc": "2017-10-13T14:00:00Z"
+      },
+      "present": true,
+      "readback_verified": true,
+      "record_count": 40565,
+      "schema_columns": [
+        {
+          "name": "road_id",
+          "parquet_type": "string"
+        },
+        {
+          "name": "direction",
+          "parquet_type": "string"
+        },
+        {
+          "name": "window_start_utc",
+          "parquet_type": "timestamp[ns]"
+        },
+        {
+          "name": "hour_of_day_utc",
+          "parquet_type": "int32"
+        },
+        {
+          "name": "day_of_week_utc",
+          "parquet_type": "int32"
+        },
+        {
+          "name": "month_utc",
+          "parquet_type": "int32"
+        },
+        {
+          "name": "is_weekend_utc",
+          "parquet_type": "bool"
+        },
+        {
+          "name": "traffic_volume_category",
+          "parquet_type": "string"
+        },
+        {
+          "name": "traffic_volume_target",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "lag_1_hour_volume",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "lag_1_hour_available",
+          "parquet_type": "bool"
+        },
+        {
+          "name": "target_definition",
+          "parquet_type": "string"
+        },
+        {
+          "name": "temporal_split_note",
+          "parquet_type": "string"
+        },
+        {
+          "name": "product_version",
+          "parquet_type": "string"
+        },
+        {
+          "name": "temporal_split",
+          "parquet_type": "dictionary<values=string, indices=int32, ordered=0>"
+        }
+      ],
+      "single_parquet_sha256": null,
+      "total_bytes": 485514
+    },
+    "traffic_hourly_v1": {
+      "business_rule_checks_passed": 15,
+      "business_rule_checks_total": 15,
+      "checks": {
+        "average_speed_kmh_null_because_source_has_no_speed": true,
+        "business_key_unique_road_id_window_start_utc": true,
+        "direction_westbound_only": true,
+        "lineage_count_matches_spark_batch_summary": true,
+        "lineage_edge_uci_silver_to_product_recorded": true,
+        "non_empty_timestamp_range": true,
+        "observation_count_at_least_one": true,
+        "product_version_1_0_0": true,
+        "record_count": true,
+        "required_fields_non_null": true,
+        "road_is_single_i94_westbound_segment": true,
+        "source_id_constant": true,
+        "traffic_unit_constant": true,
+        "traffic_volume_non_negative": true,
+        "window_start_utc_hour_aligned": true
+      },
+      "contract_validation": {
+        "passed": true,
+        "rows_checked": 40565,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+      "failed_checks": [],
+      "file_count": 2,
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "direction=westbound/part-00000-51cd3343-a212-4134-9149-a2aa64530ff2.c000.snappy.parquet",
+          "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+          "size_bytes": 389879
+        }
+      ],
+      "hdfs_path": "/gold/products/traffic_hourly_v1",
+      "metadata_summary": {
+        "business_key": [
+          "road_id",
+          "window_start_utc"
+        ],
+        "path": "outputs/products/metadata/traffic_hourly_v1.json",
+        "present": true,
+        "product_name": "traffic_hourly_v1",
+        "published_at_utc": "2026-12-16T03:54:03.800248Z",
+        "record_count": 40565,
+        "sha256": "fb03dc2a2b4d7f3f1dfb0a150a9ca7e6979c6e1bd95e4759fdbad376eacae109",
+        "storage_dataset_content_sha256": "58b7cabc009a45bd42605ad856fd8c254e73714658e5c3b7aec41ed45c881748",
+        "storage_sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+        "version": "1.0.0"
+      },
+      "metrics": {
+        "average_speed_kmh_non_null_rows": 0,
+        "directions": [
+          "westbound"
+        ],
+        "distinct_business_keys": 40565,
+        "max_traffic_volume_total": 7280,
+        "max_window_start_utc": "2018-10-01T05:00:00Z",
+        "min_observation_count": 1,
+        "min_traffic_volume_total": 0,
+        "min_window_start_utc": "2012-10-02T15:00:00Z",
+        "roads": [
+          "I94-WB"
+        ],
+        "row_count": 40565
+      },
+      "present": true,
+      "readback_verified": true,
+      "record_count": 40565,
+      "schema_columns": [
+        {
+          "name": "road_id",
+          "parquet_type": "string"
+        },
+        {
+          "name": "road_name",
+          "parquet_type": "string"
+        },
+        {
+          "name": "district",
+          "parquet_type": "string"
+        },
+        {
+          "name": "window_start_utc",
+          "parquet_type": "timestamp[ns]"
+        },
+        {
+          "name": "traffic_volume_total",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "observation_count",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "average_speed_kmh",
+          "parquet_type": "double"
+        },
+        {
+          "name": "traffic_unit",
+          "parquet_type": "string"
+        },
+        {
+          "name": "source_id",
+          "parquet_type": "string"
+        },
+        {
+          "name": "source_license",
+          "parquet_type": "string"
+        },
+        {
+          "name": "source_timezone",
+          "parquet_type": "string"
+        },
+        {
+          "name": "product_version",
+          "parquet_type": "string"
+        },
+        {
+          "name": "direction",
+          "parquet_type": "dictionary<values=string, indices=int32, ordered=0>"
+        }
+      ],
+      "single_parquet_sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d",
+      "total_bytes": 389879
+    },
+    "traffic_window_metrics_v1": {
+      "business_rule_checks_passed": 24,
+      "business_rule_checks_total": 24,
+      "checks": {
+        "business_key_unique_road_id_window_start_utc": true,
+        "delivery_guarantee_at_least_once_kafka_sink": true,
+        "engine_status_live_flink": true,
+        "event_count_minimum_one": true,
+        "late_data_policy_present": true,
+        "late_event_count_all_null_by_contract": true,
+        "lineage_matches_ac04_streaming_summary": true,
+        "materialized_at_utc_present": true,
+        "open_tail_event_not_materialized": true,
+        "outcome_accounting_excludes_one_open_tail_event": true,
+        "product_version_1_0_0": true,
+        "published_bytes_equal_verified_staging_source": true,
+        "record_count": true,
+        "required_fields_non_null": true,
+        "road_id_i94_wb_only": true,
+        "source_label_historical_source_replay": true,
+        "staging_source_preserved_before_and_after_publication": true,
+        "sum_event_count_is_13000": true,
+        "sum_traffic_count_total_is_42529890": true,
+        "traffic_count_total_non_negative": true,
+        "watermark_ms_integer_values_present": true,
+        "window_end_equals_start_plus_five_minutes": true,
+        "window_start_range_matches_ac04": true,
+        "windows_are_aligned_five_minute_event_time": true
+      },
+      "contract_validation": {
+        "passed": true,
+        "rows_checked": 13000,
+        "rows_failed": 0
+      },
+      "dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+      "failed_checks": [],
+      "file_count": 2,
+      "files": [
+        {
+          "relative_path": "_SUCCESS",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "size_bytes": 0
+        },
+        {
+          "relative_path": "traffic_window_metrics_v1.parquet",
+          "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+          "size_bytes": 208211
+        }
+      ],
+      "hdfs_path": "/gold/products/traffic_window_metrics_v1",
+      "metadata_summary": {
+        "business_key": [
+          "road_id",
+          "window_start_utc"
+        ],
+        "path": "outputs/products/metadata/traffic_window_metrics_v1.json",
+        "present": true,
+        "product_name": "traffic_window_metrics_v1",
+        "published_at_utc": "2026-12-16T03:54:03.800248Z",
+        "record_count": 13000,
+        "sha256": "fca81df939b13559ab175f01c4e6b9229dd7b4438ced30984a9350d3859f51b0",
+        "storage_dataset_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b",
+        "storage_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+        "version": "1.0.0"
+      },
+      "metrics": {
+        "delivery_guarantee": "at_least_once_kafka_sink",
+        "distinct_business_keys": 13000,
+        "late_event_count_non_null_rows": 0,
+        "materialized_at_utc_max": "2026-12-16T02:55:39.539934Z",
+        "max_event_count": 1,
+        "min_event_count": 1,
+        "open_tail_materialized": false,
+        "open_tail_window": "2014-06-08T04:00:00Z",
+        "road_ids": [
+          "I94-WB"
+        ],
+        "row_count": 13000,
+        "sum_event_count": 13000,
+        "sum_traffic_count_total": 42529890,
+        "window_start_max_utc": "2014-06-08T03:00:00Z",
+        "window_start_min_utc": "2012-10-02T15:00:00Z"
+      },
+      "present": true,
+      "readback_verified": true,
+      "record_count": 13000,
+      "schema_columns": [
+        {
+          "name": "delivery_guarantee",
+          "parquet_type": "string"
+        },
+        {
+          "name": "engine_status",
+          "parquet_type": "string"
+        },
+        {
+          "name": "event_count",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "late_data_policy",
+          "parquet_type": "string"
+        },
+        {
+          "name": "late_event_count",
+          "parquet_type": "null"
+        },
+        {
+          "name": "product_version",
+          "parquet_type": "string"
+        },
+        {
+          "name": "road_id",
+          "parquet_type": "string"
+        },
+        {
+          "name": "source_label",
+          "parquet_type": "string"
+        },
+        {
+          "name": "traffic_count_total",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "watermark_ms",
+          "parquet_type": "int64"
+        },
+        {
+          "name": "window_end_utc",
+          "parquet_type": "string"
+        },
+        {
+          "name": "window_start_utc",
+          "parquet_type": "string"
+        },
+        {
+          "name": "materialized_at_utc",
+          "parquet_type": "string"
+        }
+      ],
+      "single_parquet_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+      "total_bytes": 208211
+    }
+  },
+  "products_tree": {
+    "content_sha256": "6e5f7a4d2425852ed3c700fbc6f858fee0d62a5a529ba84e3a2ed82a911b5b91",
+    "file_count": 48,
+    "total_bytes": 2119172
+  },
+  "staging": {
+    "expected_sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb",
+    "hdfs_path": "/gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet",
+    "matches_expected": true,
+    "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb"
+  }
+}

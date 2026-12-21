@@ -1,0 +1,9 @@
+HDFS read/write smoke test
+==========================
+source file        : C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\AC02\smoke\hello_sctp.txt
+HDFS path          : /raw/smoke/hello_sctp.txt
+original bytes     : 56
+retrieved bytes    : 56
+original sha256    : 96f9b1ba91d1aa352137504f85dca2d7e847c30e9f03fe03c32151cd1e7a71c9
+retrieved sha256   : 96f9b1ba91d1aa352137504f85dca2d7e847c30e9f03fe03c32151cd1e7a71c9
+content matches    : True

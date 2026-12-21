@@ -1,0 +1,3 @@
+Disk free before storage start : 18.28 GiB
+Disk free after verification   : 18.26 GiB
+Dataset upload                 : skipped (storage-only phase)

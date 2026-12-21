@@ -1,0 +1,37 @@
+{
+  "query_count": 36,
+  "documents": 58,
+  "chunks": 658,
+  "semantic": {
+    "recall_at_5": 0.5602,
+    "mrr_at_5": 0.6528,
+    "retrieval_success_at_5": 0.8889,
+    "queries_with_any_hit_at_5": 32,
+    "latency_ms_mean": 33.972,
+    "latency_ms_median": 23.513,
+    "latency_ms_p95": 28.841
+  },
+  "keyword_baseline": {
+    "method": "BM25 over the same indexed chunks (k1=1.5, b=0.75), distinct source documents",
+    "recall_at_5": 0.5972,
+    "mrr_at_5": 0.5667,
+    "retrieval_success_at_5": 0.8889,
+    "queries_with_any_hit_at_5": 32,
+    "latency_ms_mean": 2.252,
+    "latency_ms_median": 2.074
+  },
+  "metadata_filter_check": {
+    "filter": {
+      "document_category": "product_contract"
+    },
+    "result_count": 5,
+    "all_results_match_filter": true,
+    "source_paths": [
+      "contracts/traffic_hourly_v1.schema.json",
+      "contracts/traffic_hourly_v1.schema.json",
+      "contracts/road_image_manifest_v1.schema.json",
+      "contracts/traffic_features_v1.schema.json",
+      "contracts/road_image_manifest_v1.schema.json"
+    ]
+  }
+}

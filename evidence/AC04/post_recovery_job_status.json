@@ -1,0 +1,207 @@
+{
+  "job": {
+    "duration": 603218,
+    "end-time": -1,
+    "isStoppable": false,
+    "jid": "049035e1da3623744202a5f80b108105",
+    "job-type": "STREAMING",
+    "maxParallelism": -1,
+    "name": "SCTP historical traffic event-time windows",
+    "now": 1797390078748,
+    "plan": {
+      "jid": "049035e1da3623744202a5f80b108105",
+      "name": "SCTP historical traffic event-time windows",
+      "nodes": [
+        {
+          "description": "Window(TumblingEventTimeWindows(300000, 0), EventTimeTrigger, AggregateWindow)<br/>:- Map<br/>:  +- late-events-sink: Writer<br/>:     +- late-events-sink: Committer<br/>+- window-metrics-sink: Writer<br/>   +- window-metrics-sink: Committer<br/>",
+          "id": "66cd025e1c29e6c15207fbcdc3d11471",
+          "inputs": [
+            {
+              "exchange": "pipelined_bounded",
+              "id": "99ac530959593f81862ca0f06f124509",
+              "num": 0,
+              "ship_strategy": "HASH"
+            }
+          ],
+          "operator": "",
+          "operator_strategy": "",
+          "optimizer_properties": {},
+          "parallelism": 1
+        },
+        {
+          "description": "KEYED PROCESS<br/>:- Filter, Map<br/>:  +- duplicate-events-sink: Writer<br/>:     +- duplicate-events-sink: Committer<br/>+- Filter, Map, Extract-Timestamp<br/>   +- Timestamps/Watermarks<br/>      +- Remove-Timestamp<br/>         +- _stream_key_by_map_operator<br/>",
+          "id": "99ac530959593f81862ca0f06f124509",
+          "inputs": [
+            {
+              "exchange": "pipelined_bounded",
+              "id": "61252f73469d3ffba207c548d29a0267",
+              "num": 0,
+              "ship_strategy": "HASH"
+            }
+          ],
+          "operator": "",
+          "operator_strategy": "",
+          "optimizer_properties": {},
+          "parallelism": 1
+        },
+        {
+          "description": "Source: traffic-kafka-source<br/>+- Map<br/>   :- Filter, Map<br/>   :  +- invalid-events-sink: Writer<br/>   :     +- invalid-events-sink: Committer<br/>   +- Filter, Map, _stream_key_by_map_operator<br/>",
+          "id": "61252f73469d3ffba207c548d29a0267",
+          "operator": "",
+          "operator_strategy": "",
+          "optimizer_properties": {},
+          "parallelism": 1
+        }
+      ],
+      "type": "STREAMING"
+    },
+    "start-time": 1797389475530,
+    "state": "RUNNING",
+    "status-counts": {
+      "CANCELED": 0,
+      "CANCELING": 0,
+      "CREATED": 0,
+      "DEPLOYING": 0,
+      "FAILED": 0,
+      "FINISHED": 0,
+      "INITIALIZING": 0,
+      "RECONCILING": 0,
+      "RUNNING": 3,
+      "SCHEDULED": 0
+    },
+    "timestamps": {
+      "CANCELED": 0,
+      "CANCELLING": 0,
+      "CREATED": 1797389476232,
+      "FAILED": 0,
+      "FAILING": 0,
+      "FINISHED": 0,
+      "INITIALIZING": 1797389475530,
+      "RECONCILING": 0,
+      "RESTARTING": 0,
+      "RUNNING": 1797389480144,
+      "SUSPENDED": 0
+    },
+    "vertices": [
+      {
+        "duration": 597521,
+        "end-time": -1,
+        "id": "61252f73469d3ffba207c548d29a0267",
+        "maxParallelism": 128,
+        "metrics": {
+          "accumulated-backpressured-time": 0,
+          "accumulated-busy-time": 0.0,
+          "accumulated-idle-time": 0,
+          "read-bytes": 0,
+          "read-bytes-complete": false,
+          "read-records": 0,
+          "read-records-complete": false,
+          "write-bytes": 0,
+          "write-bytes-complete": false,
+          "write-records": 0,
+          "write-records-complete": false
+        },
+        "name": "Source: traffic-kafka-source -> Map -> (Filter, Map -> invalid-events-sink: Writer -> invalid-events-sink: Committer, Filter, Map, _stream_key_by_map_operator)",
+        "parallelism": 1,
+        "slotSharingGroupId": "1b6379e04ee99d39b1875b9e57794f5c",
+        "start-time": 1797389481227,
+        "status": "RUNNING",
+        "tasks": {
+          "CANCELED": 0,
+          "CANCELING": 0,
+          "CREATED": 0,
+          "DEPLOYING": 0,
+          "FAILED": 0,
+          "FINISHED": 0,
+          "INITIALIZING": 0,
+          "RECONCILING": 0,
+          "RUNNING": 1,
+          "SCHEDULED": 0
+        }
+      },
+      {
+        "duration": 597511,
+        "end-time": -1,
+        "id": "99ac530959593f81862ca0f06f124509",
+        "maxParallelism": 128,
+        "metrics": {
+          "accumulated-backpressured-time": 0,
+          "accumulated-busy-time": 0.0,
+          "accumulated-idle-time": 0,
+          "read-bytes": 0,
+          "read-bytes-complete": false,
+          "read-records": 0,
+          "read-records-complete": false,
+          "write-bytes": 0,
+          "write-bytes-complete": false,
+          "write-records": 0,
+          "write-records-complete": false
+        },
+        "name": "KEYED PROCESS -> (Filter, Map -> duplicate-events-sink: Writer -> duplicate-events-sink: Committer, Filter, Map, Extract-Timestamp -> Timestamps/Watermarks -> Remove-Timestamp -> _stream_key_by_map_operator)",
+        "parallelism": 1,
+        "slotSharingGroupId": "1b6379e04ee99d39b1875b9e57794f5c",
+        "start-time": 1797389481237,
+        "status": "RUNNING",
+        "tasks": {
+          "CANCELED": 0,
+          "CANCELING": 0,
+          "CREATED": 0,
+          "DEPLOYING": 0,
+          "FAILED": 0,
+          "FINISHED": 0,
+          "INITIALIZING": 0,
+          "RECONCILING": 0,
+          "RUNNING": 1,
+          "SCHEDULED": 0
+        }
+      },
+      {
+        "duration": 597499,
+        "end-time": -1,
+        "id": "66cd025e1c29e6c15207fbcdc3d11471",
+        "maxParallelism": 128,
+        "metrics": {
+          "accumulated-backpressured-time": 0,
+          "accumulated-busy-time": 0.0,
+          "accumulated-idle-time": 0,
+          "read-bytes": 0,
+          "read-bytes-complete": false,
+          "read-records": 0,
+          "read-records-complete": false,
+          "write-bytes": 0,
+          "write-bytes-complete": false,
+          "write-records": 0,
+          "write-records-complete": false
+        },
+        "name": "TumblingEventTimeWindows -> (Map -> late-events-sink: Writer -> late-events-sink: Committer, window-metrics-sink: Writer -> window-metrics-sink: Committer)",
+        "parallelism": 1,
+        "slotSharingGroupId": "1b6379e04ee99d39b1875b9e57794f5c",
+        "start-time": 1797389481249,
+        "status": "RUNNING",
+        "tasks": {
+          "CANCELED": 0,
+          "CANCELING": 0,
+          "CREATED": 0,
+          "DEPLOYING": 0,
+          "FAILED": 0,
+          "FINISHED": 0,
+          "INITIALIZING": 0,
+          "RECONCILING": 0,
+          "RUNNING": 1,
+          "SCHEDULED": 0
+        }
+      }
+    ]
+  },
+  "overview": {
+    "flink-commit": "0980485",
+    "flink-version": "1.20.5",
+    "jobs-cancelled": 1,
+    "jobs-failed": 0,
+    "jobs-finished": 0,
+    "jobs-running": 1,
+    "slots-available": 0,
+    "slots-total": 1,
+    "taskmanagers": 1
+  }
+}

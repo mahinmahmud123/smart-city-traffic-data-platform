@@ -1,0 +1,4 @@
+Triggering savepoint for job c892b1dd9b95a1b22c1eebc4b0ba14ed.
+Waiting for response...
+Savepoint completed. Path: file:/opt/flink/savepoints/savepoint-c892b1-9092837b660a
+You can resume your program from this savepoint with the run command.

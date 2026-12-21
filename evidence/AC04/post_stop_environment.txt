@@ -1,0 +1,33 @@
+timestamp=2026-12-16T11:01:51.3258141+08:00
+docker_ps:
+sctp-student-namenode-1 Up 23 hours (healthy)
+sctp-student-datanode1-1 Up 23 hours
+sctp-student-datanode2-1 Up 23 hours
+sctp-student-datanode3-1 Up 23 hours
+
+stopped_containers_check:
+sctp-student-flink-jobmanager-1 Exited (137) 6 seconds ago
+sctp-student-flink-taskmanager-1 Exited (137) 6 seconds ago
+sctp-student-kafka-1 Exited (137) 5 seconds ago
+sctp-student-spark-worker1-1 Exited (143) 2 hours ago
+sctp-student-spark-master-1 Exited (143) 2 hours ago
+sctp-student-namenode-1 Up 23 hours (healthy)
+sctp-student-datanode1-1 Up 23 hours
+sctp-student-datanode2-1 Up 23 hours
+sctp-student-datanode3-1 Up 23 hours
+
+host_free_ram_gb=0.61
+disk_free_gb=19.5
+volumes:
+sctp-student_flink_checkpoints
+sctp-student_flink_savepoints
+sctp-student_hdfs_datanode1
+sctp-student_hdfs_datanode2
+sctp-student_hdfs_datanode3
+sctp-student_hdfs_namenode
+sctp-student_kafka_data
+
+hdfs_gold_staging_listing:
+Found 1 items
+-rw-r--r--   3 root supergroup     208211 2026-12-16 02:56 /gold/staging/streaming/traffic_window_metrics_v1/traffic_window_metrics_v1.parquet
+

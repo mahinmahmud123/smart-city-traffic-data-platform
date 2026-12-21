@@ -1,0 +1,12 @@
+{
+  "available_ram_gib": 0.84,
+  "captured_at_utc": "2026-12-17T04:37:52.830569Z",
+  "disk_free_gib": 17.07,
+  "disk_guard_gib": 8.0,
+  "disk_guard_passed": true,
+  "docker_vm_memory_gib": 3.78,
+  "host_ram_guard_gib": 1.5,
+  "host_ram_guard_passed": false,
+  "memory_load_percent": 89,
+  "total_ram_gib": 7.92
+}

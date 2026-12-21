@@ -1,0 +1,5 @@
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:26 /silver/_smoke
+drwxr-xr-x   - root supergroup          0 2026-12-15 03:26 /silver/_smoke/hello_parquet
+-rw-r--r--   3 root supergroup          0 2026-12-15 03:26 /silver/_smoke/hello_parquet/_SUCCESS
+-rw-r--r--   3 root supergroup        388 2026-12-15 03:26 /silver/_smoke/hello_parquet/part-00000-e8cfd458-be94-400b-a42a-f513d86b54b1-c000.snappy.parquet
+-rw-r--r--   3 root supergroup      1.0 K 2026-12-15 03:26 /silver/_smoke/hello_parquet/part-00001-e8cfd458-be94-400b-a42a-f513d86b54b1-c000.snappy.parquet

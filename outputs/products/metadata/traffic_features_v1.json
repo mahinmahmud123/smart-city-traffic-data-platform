@@ -1,0 +1,346 @@
+{
+  "business_key": [
+    "road_id",
+    "window_start_utc"
+  ],
+  "consumer_read_instructions": {
+    "consumer_notes": [
+      "Product version: 1.0.0; contract: contracts/traffic_features_v1.schema.json.",
+      "Read all Parquet part files as one dataset; do not rely on row order.",
+      "Validate against the contract and use the recorded business key for deduplication/joins.",
+      "Use temporal_split (train/test) and the recorded temporal_split_note cutoff for chronological evaluation.",
+      "Traffic_volume_target is the label; lag_1_hour_available indicates whether lag_1_hour_volume is usable."
+    ],
+    "format": "Apache Parquet (Snappy), nested partition directories under the HDFS product path for batch products",
+    "hdfs_path": "/gold/products/traffic_features_v1",
+    "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_features_v1",
+    "local_download_example": "docker exec sctp-student-namenode-1 hdfs dfs -get /gold/products/traffic_features_v1 /tmp/traffic_features_v1 && docker cp sctp-student-namenode-1:/tmp/traffic_features_v1 ./traffic_features_v1 && python -c \"import pyarrow.parquet as pq; print(pq.read_table('./traffic_features_v1').schema)\"",
+    "pyarrow_example": "import pyarrow.parquet as pq; table = pq.read_table('hdfs://namenode:9000/gold/products/traffic_features_v1') # with Hadoop filesystem support, or read a local downloaded copy"
+  },
+  "contract": "contracts/traffic_features_v1.schema.json",
+  "contract_title": "traffic_features_v1",
+  "created_at_source": "spark_batch_summary.finished_at_utc",
+  "created_at_utc": "2026-12-16T00:51:36.724377Z",
+  "engine": "PySpark batch (Spark 4.3.0)",
+  "grain": "one row per road_id and UTC hour (feature row; temporal_split partition train/test)",
+  "known_limitations": [
+    "Inherits all traffic_hourly_v1 limitations (single I-94 westbound road, no speed, fixed UTC-06:00 interpretation).",
+    "traffic_volume_target is the observed volume during the indexed hour; it is a label, not a feature available at prediction time.",
+    "lag_1_hour_volume is only the immediately preceding hour or null when that hour is absent; no future value or full-dataset statistic is used.",
+    "Temporal split is chronological approximate 80/20 with the recorded UTC cutoff, never random; it is not a cross-road or cross-city generalisation benchmark.",
+    "No weather features, longer lags, or rolling windows are included."
+  ],
+  "layer": "gold",
+  "lineage": [
+    {
+      "from": "traffic_hourly_v1",
+      "operation": "time features, prior-hour lag, chronological 80/20 split",
+      "to": "traffic_features_v1"
+    }
+  ],
+  "official_t07_product": true,
+  "product_name": "traffic_features_v1",
+  "publication": {
+    "action": "verified_existing_batch_output_preserved_untouched",
+    "archive_path": null,
+    "replacement_policy": "Identical existing product is left untouched; differing existing product is refused unless --replace-existing archives it first.",
+    "run_id": "publish-20261216T035224Z-6c6802dc"
+  },
+  "published_at_utc": "2026-12-16T03:54:03.800248Z",
+  "quality_validation": {
+    "business_rule_checks_passed": 19,
+    "business_rule_checks_total": 19,
+    "contract_validation": {
+      "contract": "traffic_features_v1",
+      "contract_file": "traffic_features_v1.schema.json",
+      "failures": [],
+      "passed": true,
+      "rows_checked": 40565,
+      "rows_failed": 0
+    },
+    "failed_checks": [],
+    "independent_hdfs_readback": true,
+    "observed_metrics": {
+      "directions": [
+        "westbound"
+      ],
+      "distinct_business_keys": 40565,
+      "lag_1_hour_available_rows": 37974,
+      "lag_1_hour_null_rows": 2591,
+      "max_train_window_start_utc": "2017-10-13T13:00:00Z",
+      "min_test_window_start_utc": "2017-10-13T14:00:00Z",
+      "roads": [
+        "I94-WB"
+      ],
+      "row_count": 40565,
+      "target_sum": 133504961,
+      "temporal_split_counts": {
+        "test": 8437,
+        "train": 32128
+      },
+      "temporal_split_cutoff_utc": "2017-10-13T14:00:00Z"
+    },
+    "readback_method": "fresh hdfs dfs -get download + PyArrow full read (no Spark/Flink rerun)",
+    "status": "passed"
+  },
+  "record_count": 40565,
+  "schema": {
+    "additional_properties_allowed": false,
+    "columns": [
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "road_id",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "enum": [
+            "westbound",
+            "eastbound",
+            "unknown"
+          ]
+        },
+        "contract_type": "string",
+        "name": "direction",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "format": "date-time"
+        },
+        "contract_type": "string",
+        "name": "window_start_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "timestamp[ns]",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "maximum": 23,
+          "minimum": 0
+        },
+        "contract_type": "integer",
+        "name": "hour_of_day_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int32",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "maximum": 7,
+          "minimum": 1
+        },
+        "contract_type": "integer",
+        "name": "day_of_week_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int32",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "maximum": 12,
+          "minimum": 1
+        },
+        "contract_type": "integer",
+        "name": "month_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int32",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {},
+        "contract_type": "boolean",
+        "name": "is_weekend_utc",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "bool",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "contract_type": "string",
+        "name": "traffic_volume_category",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 0
+        },
+        "contract_type": "integer",
+        "name": "traffic_volume_target",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minimum": 0
+        },
+        "contract_type": [
+          "integer",
+          "null"
+        ],
+        "name": "lag_1_hour_volume",
+        "nullable_in_contract": true,
+        "parquet_field_nullable": true,
+        "parquet_type": "int64",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {},
+        "contract_type": "boolean",
+        "name": "lag_1_hour_available",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "bool",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "target_definition",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "minLength": 1
+        },
+        "contract_type": "string",
+        "name": "temporal_split_note",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "contract_type": "string",
+        "name": "product_version",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": false,
+        "parquet_type": "string",
+        "required_by_contract": true
+      },
+      {
+        "constraints": {
+          "enum": [
+            "train",
+            "test"
+          ]
+        },
+        "contract_type": "string",
+        "name": "temporal_split",
+        "nullable_in_contract": false,
+        "parquet_field_nullable": true,
+        "parquet_type": "dictionary<values=string, indices=int32, ordered=0>",
+        "required_by_contract": true
+      }
+    ],
+    "required_fields": [
+      "road_id",
+      "direction",
+      "window_start_utc",
+      "hour_of_day_utc",
+      "day_of_week_utc",
+      "month_utc",
+      "is_weekend_utc",
+      "traffic_volume_category",
+      "traffic_volume_target",
+      "lag_1_hour_volume",
+      "lag_1_hour_available",
+      "target_definition",
+      "temporal_split",
+      "temporal_split_note",
+      "product_version"
+    ]
+  },
+  "source_provenance": {
+    "batch_summary_file": "outputs/reports/spark_batch_summary.json",
+    "lineage_file": "outputs/reports/lineage.json",
+    "official_source_page": "https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume",
+    "producer_job": "spark_traffic_pipeline",
+    "source_id": "uci_metro_traffic",
+    "source_license": "CC BY 4.0",
+    "source_name": "UCI Metro Interstate Traffic Volume",
+    "source_rows_accepted": 40565,
+    "spark_application_id": "app-20261216003712-0005",
+    "spark_version": "4.3.0",
+    "transformation": "Derive UTC calendar features, previous-hour lag from the hourly product (null when absent), and a chronological approximate 80/20 split.",
+    "upstream_edge": "traffic_hourly_v1 -> traffic_features_v1",
+    "upstream_product": "hdfs://namenode:9000/gold/products/traffic_hourly_v1",
+    "upstream_silver_path": "hdfs://namenode:9000/silver/uci_traffic_clean"
+  },
+  "status": "published_and_verified",
+  "storage": {
+    "compression": "snappy",
+    "dataset_content_sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+    "file_count": 3,
+    "files": [
+      {
+        "relative_path": "_SUCCESS",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      {
+        "relative_path": "temporal_split=test/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+        "sha256": "ec91ae9bb92bd6382221962f63e91d0681cb6093e9f9b67a86c95b6e1c815a34",
+        "size_bytes": 119791
+      },
+      {
+        "relative_path": "temporal_split=train/part-00000-2a208444-4f2b-4427-9275-211ee6bd3583.c000.snappy.parquet",
+        "sha256": "9edb8891420dbf09a1977d7cc9131b5aa8a9e8a5fe99a181841597d5278f6087",
+        "size_bytes": 365723
+      }
+    ],
+    "format": "Parquet",
+    "hdfs_path": "/gold/products/traffic_features_v1",
+    "hdfs_uri": "hdfs://namenode:9000/gold/products/traffic_features_v1",
+    "parquet_file_count": 2,
+    "partitioning": "temporal_split=train and temporal_split=test",
+    "sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61",
+    "sha256_definition": "SHA-256 of the canonical dataset manifest over sorted [relative_path, file_sha256] pairs",
+    "total_bytes": 485514
+  },
+  "student_id": "231091015",
+  "task": "T07 / AC07",
+  "units": {
+    "day_of_week_utc": "ISO day of week 1=Monday..7=Sunday",
+    "hour_of_day_utc": "UTC hour 0-23",
+    "is_weekend_utc": "boolean; true for Saturday/Sunday in UTC",
+    "lag_1_hour_volume": "vehicles per hour (immediately preceding UTC hour; null when absent)",
+    "month_utc": "UTC month 1-12",
+    "traffic_volume_target": "vehicles per hour (observed volume during the indexed UTC hour)",
+    "window_start_utc": "UTC hour start"
+  },
+  "version": "1.0.0"
+}

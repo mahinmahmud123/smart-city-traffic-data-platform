@@ -1,0 +1,133 @@
+{
+  "generated_at_utc": "2026-12-20T11:49:49Z",
+  "page": "Overview",
+  "viewport": "1920x2054",
+  "natural_scroll_height": 2030,
+  "url": "http://127.0.0.1:8501/?page=Overview",
+  "output": "evidence/extensions/X04/operations_console/overview.png",
+  "bytes": 1309809,
+  "png_size": [
+    1920,
+    2054
+  ],
+  "summary": {
+    "topbarClear": true,
+    "topbarRect": {
+      "x": 306,
+      "y": 71.2,
+      "w": 1594,
+      "h": 131.3,
+      "right": 1900,
+      "bottom": 202.5
+    },
+    "docOverflowX": 0,
+    "mainOverflowX": 0,
+    "clippedCards": 0,
+    "offscreenElements": 0,
+    "tablesOverflowing": [],
+    "plotCount": 1,
+    "mainScrollH": 2030
+  },
+  "probe": {
+    "vw": 1920,
+    "vh": 1080,
+    "headerBottom": 60,
+    "topbarRect": {
+      "x": 306,
+      "y": 71.2,
+      "w": 1594,
+      "h": 131.3,
+      "right": 1900,
+      "bottom": 202.5
+    },
+    "topbarClear": true,
+    "topbarOverflow": {
+      "sw": 1592,
+      "cw": 1592,
+      "maxChildRight": 1899,
+      "minChildLeft": 307,
+      "maxChildBottom": 201.5,
+      "rectRight": 1900,
+      "rectLeft": 306
+    },
+    "docOverflowX": 0,
+    "mainOverflowX": 0,
+    "mainScrollH": 2030,
+    "mainClientH": 1080,
+    "mainScrollTop": 0,
+    "clipped": [],
+    "offscreen": [],
+    "tables": [
+      {
+        "label": "QUALITY",
+        "sw": 540,
+        "cw": 540,
+        "overflow": 0,
+        "rect": {
+          "x": 869.2,
+          "y": 417.2,
+          "w": 541.7,
+          "h": 110,
+          "right": 1410.9,
+          "bottom": 527.2
+        }
+      },
+      {
+        "label": "EVENT LOG",
+        "sw": 491,
+        "cw": 491,
+        "overflow": 0,
+        "rect": {
+          "x": 319,
+          "y": 1494,
+          "w": 492.9,
+          "h": 372.8,
+          "right": 811.9,
+          "bottom": 1866.8
+        }
+      },
+      {
+        "label": "ASSURANCE",
+        "sw": 322,
+        "cw": 322,
+        "overflow": 0,
+        "rect": {
+          "x": 1202,
+          "y": 1516,
+          "w": 324.3,
+          "h": 171.4,
+          "right": 1526.3,
+          "bottom": 1687.3
+        }
+      },
+      {
+        "label": "",
+        "sw": 1564,
+        "cw": 1564,
+        "overflow": 0,
+        "rect": {
+          "x": 320,
+          "y": 1989.4,
+          "w": 1566,
+          "h": 391.6,
+          "right": 1886,
+          "bottom": 2381
+        }
+      }
+    ],
+    "plots": [
+      {
+        "rect": {
+          "x": 310,
+          "y": 850.5,
+          "w": 986,
+          "h": 520,
+          "right": 1296,
+          "bottom": 1370.5
+        },
+        "sw": 994,
+        "cw": 986
+      }
+    ]
+  }
+}

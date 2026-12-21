@@ -1,0 +1,15 @@
+﻿== traffic.events ==
+Dynamic configs for topic traffic.events are:
+  retention.ms=-1 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:retention.ms=-1}
+== traffic.window.metrics ==
+Dynamic configs for topic traffic.window.metrics are:
+  retention.ms=-1 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:retention.ms=-1}
+== traffic.events.invalid ==
+Dynamic configs for topic traffic.events.invalid are:
+  retention.ms=-1 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:retention.ms=-1}
+== traffic.events.late ==
+Dynamic configs for topic traffic.events.late are:
+  retention.ms=-1 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:retention.ms=-1}
+== traffic.events.duplicate ==
+Dynamic configs for topic traffic.events.duplicate are:
+  retention.ms=-1 sensitive=false synonyms={DYNAMIC_TOPIC_CONFIG:retention.ms=-1}

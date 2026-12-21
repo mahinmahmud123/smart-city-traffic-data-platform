@@ -1,0 +1,83 @@
+Safe mode is ON
+Configured Capacity: 3243303530496 (2.95 TB)
+Present Capacity: 3010840326144 (2.74 TB)
+DFS Remaining: 3010840129536 (2.74 TB)
+DFS Used: 196608 (192 KB)
+DFS Used%: 0.00%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Badly Distributed Blocks: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Badly Distributed Blocks: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (3):
+
+Name: 172.18.0.3:9866 (sctp-student-datanode1-1.sctp-student_default)
+Hostname: datanode1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 65536 (64 KB)
+Non DFS Used: 22495379456 (20.95 GB)
+DFS Remaining: 1003613376512 (934.69 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.83%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Tue Dec 15 03:43:40 GMT 2026
+Last Block Report: Tue Dec 15 03:43:35 GMT 2026
+Num of Blocks: 3
+
+
+Name: 172.18.0.4:9866 (sctp-student-datanode3-1.sctp-student_default)
+Hostname: datanode3
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 65536 (64 KB)
+Non DFS Used: 22495379456 (20.95 GB)
+DFS Remaining: 1003613376512 (934.69 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.83%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Tue Dec 15 03:43:40 GMT 2026
+Last Block Report: Tue Dec 15 03:43:35 GMT 2026
+Num of Blocks: 3
+
+
+Name: 172.18.0.5:9866 (sctp-student-datanode2-1.sctp-student_default)
+Hostname: datanode2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 65536 (64 KB)
+Non DFS Used: 22495379456 (20.95 GB)
+DFS Remaining: 1003613376512 (934.69 GB)
+DFS Used%: 0.00%
+DFS Remaining%: 92.83%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Tue Dec 15 03:43:40 GMT 2026
+Last Block Report: Tue Dec 15 03:43:35 GMT 2026
+Num of Blocks: 3

@@ -1,0 +1,69 @@
+{
+  "acquisition_pattern": "official label archives (file download); images require registration",
+  "acquisition_status": "partial_metadata_only",
+  "archive_download_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_label_2.zip",
+  "archive_origin": "official_s3",
+  "archive_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+  "class_distribution": {
+    "Car": 28742,
+    "Cyclist": 1627,
+    "DontCare": 11295,
+    "Misc": 973,
+    "Pedestrian": 4487,
+    "Person_sitting": 222,
+    "Tram": 511,
+    "Truck": 1094,
+    "Van": 2914
+  },
+  "coverage": {
+    "expected_images": 7481,
+    "images_downloaded": 0,
+    "label_files_acquired": 7481,
+    "spatial": "Karlsruhe, Germany (KITTI driving scenes)",
+    "split": "training"
+  },
+  "devkit_available": false,
+  "empty_label_files": 0,
+  "files": [
+    {
+      "download_url": "https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_label_2.zip",
+      "file_name": "data_object_label_2.zip",
+      "file_size_bytes": 5601213,
+      "label": "official_training_labels",
+      "sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880"
+    },
+    {
+      "file_name": "road_image_manifest_source.csv",
+      "file_path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/raw/kitti/road_image_manifest_source.csv",
+      "file_size_bytes": 2671242,
+      "label": "metadata_only_manifest",
+      "profiled_at_utc": "2026-12-16T12:44:53.453154Z",
+      "sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b"
+    }
+  ],
+  "image_availability": false,
+  "image_count_expected": 7481,
+  "known_limitations": [
+    "Only label metadata is acquired; no image pixels are downloaded or redistributed.",
+    "The official image archive is 12 GB and the KITTI site requires registered access.",
+    "Image-level size/format/hash fields remain null until a licensed local copy exists.",
+    "This manifest is not a claim that CV training data are available in the submission."
+  ],
+  "label_availability": true,
+  "label_file_count": 7481,
+  "license": "KITTI benchmarks are for research use. Image download and benchmark submission require registration. Only label metadata is acquired here; image pixels are not redistributed.",
+  "malformed_label_lines": 0,
+  "manual_access_steps": [
+    "Register at https://www.cvlibs.net/datasets/kitti/user_login.php and accept the terms.",
+    "Download the left colour images of the object detection set (12 GB) if resources allow.",
+    "Place image_2/ and label_2/ under a local licensed directory outside this repository.",
+    "Adding licensed images is optional and manual; supply them locally outside this repository and follow docs/DATA_PRODUCTS.md. The project does not download or redistribute KITTI image pixels."
+  ],
+  "official_page": "https://www.cvlibs.net/datasets/kitti/eval_object.php",
+  "profiled_at_utc": "2026-12-16T12:44:53.453154Z",
+  "registration_url": "https://www.cvlibs.net/datasets/kitti/user_login.php",
+  "retrieved_at_utc": "2026-12-16T12:44:29.999607Z",
+  "source_id": "kitti_object_detection",
+  "source_name": "KITTI Object Detection",
+  "total_objects": 51865
+}

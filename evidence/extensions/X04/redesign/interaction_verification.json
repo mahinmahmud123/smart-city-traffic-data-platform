@@ -1,0 +1,294 @@
+{
+  "generated_at_utc": "2026-12-19T01:27:17Z",
+  "online_api_url": "http://127.0.0.1:8000",
+  "navigation": {
+    "Overview": {
+      "ok": true,
+      "radio_value": "Overview",
+      "plotly_charts": 0,
+      "metric_count": 5,
+      "exceptions": []
+    },
+    "Traffic Analytics": {
+      "ok": true,
+      "radio_value": "Traffic Analytics",
+      "plotly_charts": 7,
+      "metric_count": 10,
+      "exceptions": []
+    },
+    "Streaming Analytics": {
+      "ok": true,
+      "radio_value": "Streaming Analytics",
+      "plotly_charts": 3,
+      "metric_count": 9,
+      "exceptions": []
+    },
+    "Data Products": {
+      "ok": true,
+      "radio_value": "Data Products",
+      "plotly_charts": 0,
+      "metric_count": 5,
+      "exceptions": []
+    },
+    "Quality & Performance": {
+      "ok": true,
+      "radio_value": "Quality & Performance",
+      "plotly_charts": 9,
+      "metric_count": 6,
+      "exceptions": []
+    },
+    "Mobility Graph Analytics": {
+      "ok": true,
+      "radio_value": "Mobility Graph Analytics",
+      "plotly_charts": 7,
+      "metric_count": 10,
+      "exceptions": []
+    },
+    "Semantic Data Discovery": {
+      "ok": true,
+      "radio_value": "Semantic Data Discovery",
+      "plotly_charts": 1,
+      "metric_count": 15,
+      "exceptions": []
+    },
+    "API Explorer": {
+      "ok": true,
+      "radio_value": "API Explorer",
+      "plotly_charts": 0,
+      "metric_count": 20,
+      "exceptions": []
+    }
+  },
+  "filters": {
+    "ok": true,
+    "before_filtered_hours": "40,565",
+    "after_filtered_hours": "2,931",
+    "hour_range": [
+      0,
+      5
+    ],
+    "day_type": "Weekend only",
+    "charts_before": 7,
+    "charts_after": 7,
+    "other_metrics_after": {
+      "Average vehicles / hour": "3,133.9",
+      "Total vehicles": "9.2 M",
+      "Peak average hour": "00:00 UTC",
+      "Peak avg volume": "4,365",
+      "Total feature rows": "40,565",
+      "Train split rows": "32,128",
+      "Test split rows": "8,437",
+      "Lag-1 available rows": "37,974",
+      "Lag-1 missing rows": "2,591"
+    },
+    "exceptions": []
+  },
+  "graph_interactions": {
+    "ok": true,
+    "before": {
+      "charts": 7,
+      "community": "All communities",
+      "edge_limit": 350,
+      "metrics": {
+        "Zones (nodes)": "262",
+        "Directed edges": "26,029",
+        "Trips represented": "2,773,811",
+        "Communities": "4",
+        "Modularity": "0.2082",
+        "Silver rows scanned": "2,926,120",
+        "Self-loop rows excluded": "152,309",
+        "Invalid-zone rows excluded": "0",
+        "Max betweenness": "0.5517",
+        "Verification": "Passed"
+      }
+    },
+    "after": {
+      "charts": 7,
+      "community": "Community 0",
+      "edge_limit": 100,
+      "metrics": {
+        "Zones (nodes)": "262",
+        "Directed edges": "26,029",
+        "Trips represented": "2,773,811",
+        "Communities": "4",
+        "Modularity": "0.2082",
+        "Silver rows scanned": "2,926,120",
+        "Self-loop rows excluded": "152,309",
+        "Invalid-zone rows excluded": "0",
+        "Max betweenness": "0.5517",
+        "Verification": "Passed"
+      },
+      "source_captions": [
+        "Force-layout positions are generated solely to separate dense communities for visual analysis. They are not geographic coordinates, map geometry or travel times and are never stored back into verified graph outputs. Node size scales with weighted degree; label Z# is the real TLC zone ID."
+      ],
+      "exceptions": []
+    },
+    "note": "Community focus and edge slider trigger real Streamlit reruns; chart count remains 7 and layout disclaimer persists."
+  },
+  "semantic_search": {
+    "ok": true,
+    "query": "Kafka outage savepoint recovery streaming duplicate resend",
+    "top_k": 5,
+    "category": "(any)",
+    "result_count_heading_present": true,
+    "result_card_count": 5,
+    "ranked_table_rows": 5,
+    "source_caption_present": true,
+    "exceptions": []
+  },
+  "api_integration": {
+    "ok": true,
+    "metrics": {
+      "API status": "OK",
+      "API version": "v1",
+      "Read-only": "True",
+      "Official products": "4",
+      "Graph available": "True",
+      "Discovery manifest": "Present",
+      "Discovery index open": "True",
+      "Service version": "1.0.0",
+      "Project root": "Present",
+      "Base URL": "127.0.0.1:8000",
+      "Graph nodes": "262",
+      "Graph edges": "26,029",
+      "Graph trips": "2,773,811",
+      "Graph communities": "4",
+      "Graph checks": "Passed",
+      "TLC accepted": "2,926,120",
+      "TLC quarantined": "38,371",
+      "TLC duplicates": "133",
+      "UCI accepted": "40,565",
+      "Weather rows": "52,560"
+    },
+    "live_openapi_callout": true,
+    "catalogue_rows": 13,
+    "catalogue_columns": [
+      "Method",
+      "Endpoint",
+      "Tag",
+      "Summary",
+      "Parameters"
+    ],
+    "exceptions": []
+  },
+  "source_trace": {
+    "Overview": {
+      "expanders": 1,
+      "expander_labels": [
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 6,
+      "trace_expander_and_caption": true
+    },
+    "Traffic Analytics": {
+      "expanders": 2,
+      "expander_labels": [
+        "Feature and temporal-split table details",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 6,
+      "trace_expander_and_caption": true
+    },
+    "Streaming Analytics": {
+      "expanders": 2,
+      "expander_labels": [
+        "Preserved exception/recovery evidence excerpts",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 4,
+      "trace_expander_and_caption": true
+    },
+    "Data Products": {
+      "expanders": 5,
+      "expander_labels": [
+        "traffic_hourly_v1 \u00b7 metadata, contract schema and sample",
+        "traffic_features_v1 \u00b7 metadata, contract schema and sample",
+        "road_image_manifest_v1 \u00b7 metadata, contract schema and sample",
+        "traffic_window_metrics_v1 \u00b7 metadata, contract schema and sample",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 2,
+      "trace_expander_and_caption": true
+    },
+    "Quality & Performance": {
+      "expanders": 4,
+      "expander_labels": [
+        "Executable quality rules per source",
+        "Lineage nodes (9) and edges (6)",
+        "All benchmark measurements (including excluded warm-up runs)",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 4,
+      "trace_expander_and_caption": true
+    },
+    "Mobility Graph Analytics": {
+      "expanders": 2,
+      "expander_labels": [
+        "Methodology, algorithm settings and limitations",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 2,
+      "trace_expander_and_caption": true
+    },
+    "Semantic Data Discovery": {
+      "expanders": 3,
+      "expander_labels": [
+        "Per-query evaluation detail",
+        "Indexed sources and stable document identifiers",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 1,
+      "trace_expander_and_caption": true
+    },
+    "API Explorer": {
+      "expanders": 3,
+      "expander_labels": [
+        "Raw /health response",
+        "OpenAPI document (live FastAPI schema)",
+        "Data source & traceability"
+      ],
+      "trace_expander_present": true,
+      "trace_caption_present": true,
+      "trace_table_rows": 1,
+      "trace_expander_and_caption": true
+    }
+  },
+  "charts": {
+    "Overview": 0,
+    "Traffic Analytics": 7,
+    "Streaming Analytics": 3,
+    "Data Products": 0,
+    "Quality & Performance": 9,
+    "Mobility Graph Analytics": 7,
+    "Semantic Data Discovery": 1,
+    "API Explorer": 0
+  },
+  "offline_state": {
+    "ok": true,
+    "simulation": "SCTP_API_URL=http://127.0.0.1:9 (unreachable local port)",
+    "overview_command_bar_rest_api_offline": true,
+    "semantic_offline_callout_and_manual_command": true,
+    "semantic_manifest_metrics_still_shown": true,
+    "api_explorer_offline_callout_and_manual_command": true,
+    "api_explorer_stale_live_metrics_absent": true,
+    "exceptions": []
+  },
+  "problems": [],
+  "all_pages_navigation_ok": true,
+  "duration_seconds": 39.58,
+  "all_ok": true
+}

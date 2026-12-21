@@ -1,0 +1,84 @@
+Filesystem             Size     Used  Available  Use%
+hdfs://namenode:9000  2.9 T  533.2 M      2.7 T    0%
+Configured Capacity: 3243303530496 (2.95 TB)
+Present Capacity: 3008673062912 (2.74 TB)
+DFS Remaining: 3008113913856 (2.74 TB)
+DFS Used: 559149056 (533.25 MB)
+DFS Used%: 0.02%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Badly Distributed Blocks: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Badly Distributed Blocks: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (3):
+
+Name: 172.18.0.3:9866 (sctp-student-datanode3-1.sctp-student_default)
+Hostname: datanode3
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 186388480 (177.75 MB)
+Non DFS Used: 23217795072 (21.62 GB)
+DFS Remaining: 1002704637952 (933.84 GB)
+DFS Used%: 0.02%
+DFS Remaining%: 92.75%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 21 02:22:47 GMT 2026
+Last Block Report: Mon Dec 21 02:19:27 GMT 2026
+Num of Blocks: 390
+
+
+Name: 172.18.0.4:9866 (sctp-student-datanode2-1.sctp-student_default)
+Hostname: datanode2
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 186380288 (177.75 MB)
+Non DFS Used: 23217803264 (21.62 GB)
+DFS Remaining: 1002704637952 (933.84 GB)
+DFS Used%: 0.02%
+DFS Remaining%: 92.75%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 21 02:22:47 GMT 2026
+Last Block Report: Mon Dec 21 02:19:27 GMT 2026
+Num of Blocks: 390
+
+
+Name: 172.18.0.5:9866 (sctp-student-datanode1-1.sctp-student_default)
+Hostname: datanode1
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 186380288 (177.75 MB)
+Non DFS Used: 23217803264 (21.62 GB)
+DFS Remaining: 1002704637952 (933.84 GB)
+DFS Used%: 0.02%
+DFS Remaining%: 92.75%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Mon Dec 21 02:22:47 GMT 2026
+Last Block Report: Mon Dec 21 02:19:27 GMT 2026
+Num of Blocks: 390

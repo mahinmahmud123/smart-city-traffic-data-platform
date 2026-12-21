@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2026-12-16T01:25:42Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "ccaf88914f576c8541a8097f5c4609a8c3a27094625549199d70b4b8087bd36a",
+            "com.docker.compose.project": "sctp-student",
+            "com.docker.compose.version": "5.7.1",
+            "com.docker.compose.volume": "flink_checkpoints"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/sctp-student_flink_checkpoints/_data",
+        "Name": "sctp-student_flink_checkpoints",
+        "Options": null,
+        "Scope": "local"
+    }
+]

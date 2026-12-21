@@ -1,0 +1,63 @@
+Connecting to namenode via http://namenode:9870/fsck?ugi=root&files=1&blocks=1&path=%2Fraw
+FSCK started by root (auth:SIMPLE) from /172.18.0.2 for path /raw at Tue Dec 15 03:46:14 GMT 2026
+
+/raw <dir>
+/raw/kitti <dir>
+/raw/kitti/road_image_manifest_source.csv 2671242 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-41253937-172.18.0.2-1797302411935:blk_1073741837_1013 len=2671242 Live_repl=3
+
+/raw/open_meteo <dir>
+/raw/open_meteo/open_meteo_hourly.csv 2508082 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-41253937-172.18.0.2-1797302411935:blk_1073741835_1011 len=2508082 Live_repl=3
+
+/raw/smoke <dir>
+/raw/smoke/hello_sctp.txt 56 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-41253937-172.18.0.2-1797302411935:blk_1073741831_1007 len=56 Live_repl=3
+
+/raw/tlc <dir>
+/raw/tlc/yellow_tripdata_2024-01.parquet 49961641 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-41253937-172.18.0.2-1797302411935:blk_1073741836_1012 len=49961641 Live_repl=3
+
+/raw/uci <dir>
+/raw/uci/Metro_Interstate_Traffic_Volume.csv 3237208 bytes, replicated: replication=3, 1 block(s):  OK
+0. BP-41253937-172.18.0.2-1797302411935:blk_1073741834_1010 len=3237208 Live_repl=3
+
+
+Status: HEALTHY
+ Number of data-nodes:	3
+ Number of racks:		1
+ Total dirs:			6
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	58378229 B
+ Total files:	5
+ Total blocks (validated):	5 (avg. block size 11675645 B)
+ Minimally replicated blocks:	5 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	3
+ Average block replication:	3.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Tue Dec 15 03:46:14 GMT 2026 in 29 milliseconds
+
+
+The filesystem under path '/raw' is HEALTHY

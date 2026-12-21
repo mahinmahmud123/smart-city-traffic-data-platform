@@ -1,0 +1,41 @@
+== Parsed Logical Plan ==
+'Sort ['pickup_date ASC NULLS FIRST], true
++- 'Aggregate ['pickup_date], ['pickup_date, 'COUNT(1) AS trips#15445, 'ROUND('AVG('trip_distance), 3) AS avg_distance_miles#15446, 'ROUND('SUM('total_amount), 2) AS total_amount_usd#15447]
+   +- 'UnresolvedRelation [tlc_trips], [], false
+
+== Analyzed Logical Plan ==
+pickup_date: date, trips: bigint, avg_distance_miles: double, total_amount_usd: double
+Sort [pickup_date#11421 ASC NULLS FIRST], true
++- Aggregate [pickup_date#11421], [pickup_date#11421, count(1) AS trips#15445L, round(avg(trip_distance#11411), 3) AS avg_distance_miles#15446, round(sum(total_amount#11413), 2) AS total_amount_usd#15447]
+   +- SubqueryAlias tlc_trips
+      +- View (`tlc_trips`, [pickup_time#11406, dropoff_time#11407, pickup_location_id#11408, dropoff_location_id#11409, passenger_count#11410, trip_distance#11411, fare_amount#11412, total_amount#11413, payment_type#11414, trip_duration_minutes#11415, pickup_hour#11416, pickup_day_of_week#11417, average_speed_mph#11418, source_id#11419, invalid_reason#11420, pickup_date#11421])
+         +- Relation [pickup_time#11406,dropoff_time#11407,pickup_location_id#11408,dropoff_location_id#11409,passenger_count#11410,trip_distance#11411,fare_amount#11412,total_amount#11413,payment_type#11414,trip_duration_minutes#11415,pickup_hour#11416,pickup_day_of_week#11417,average_speed_mph#11418,source_id#11419,invalid_reason#11420,pickup_date#11421] parquet
+
+== Optimized Logical Plan ==
+Sort [pickup_date#11421 ASC NULLS FIRST], true
++- Aggregate [pickup_date#11421], [pickup_date#11421, count(1) AS trips#15445L, round(avg(trip_distance#11411), 3) AS avg_distance_miles#15446, round(sum(total_amount#11413), 2) AS total_amount_usd#15447]
+   +- Project [trip_distance#11411, total_amount#11413, pickup_date#11421]
+      +- Relation [pickup_time#11406,dropoff_time#11407,pickup_location_id#11408,dropoff_location_id#11409,passenger_count#11410,trip_distance#11411,fare_amount#11412,total_amount#11413,payment_type#11414,trip_duration_minutes#11415,pickup_hour#11416,pickup_day_of_week#11417,average_speed_mph#11418,source_id#11419,invalid_reason#11420,pickup_date#11421] parquet
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 2
+   +- *(3) Sort [pickup_date#11421 ASC NULLS FIRST], true, 0
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 1
+            +- Exchange rangepartitioning(pickup_date#11421 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=5414]
+               +- *(2) HashAggregate(keys=[pickup_date#11421], functions=[count(1), avg(trip_distance#11411), sum(total_amount#11413)], output=[pickup_date#11421, trips#15445L, avg_distance_miles#15446, total_amount_usd#15447])
+                  +- AQEShuffleRead coalesced
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(pickup_date#11421, 8), ENSURE_REQUIREMENTS, [plan_id=5385]
+                           +- *(1) HashAggregate(keys=[pickup_date#11421], functions=[partial_count(1), partial_avg(trip_distance#11411), partial_sum(total_amount#11413)], output=[pickup_date#11421, count#15455L, sum#15456, count#15457L, sum#15458])
+                              +- *(1) ColumnarToRow
+                                 +- FileScan parquet [trip_distance#11411,total_amount#11413,pickup_date#11421] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/silver/tlc_trips_clean], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<trip_distance:double,total_amount:double>
++- == Initial Plan ==
+   Sort [pickup_date#11421 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(pickup_date#11421 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=5365]
+      +- HashAggregate(keys=[pickup_date#11421], functions=[count(1), avg(trip_distance#11411), sum(total_amount#11413)], output=[pickup_date#11421, trips#15445L, avg_distance_miles#15446, total_amount_usd#15447])
+         +- Exchange hashpartitioning(pickup_date#11421, 8), ENSURE_REQUIREMENTS, [plan_id=5362]
+            +- HashAggregate(keys=[pickup_date#11421], functions=[partial_count(1), partial_avg(trip_distance#11411), partial_sum(total_amount#11413)], output=[pickup_date#11421, count#15455L, sum#15456, count#15457L, sum#15458])
+               +- FileScan parquet [trip_distance#11411,total_amount#11413,pickup_date#11421] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/silver/tlc_trips_clean], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<trip_distance:double,total_amount:double>

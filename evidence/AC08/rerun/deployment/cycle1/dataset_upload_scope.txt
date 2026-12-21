@@ -1,0 +1,8 @@
+Dataset upload was intentionally skipped for this run.
+
+Command: scripts/20_start_storage.ps1 -SkipDatasetUpload
+Reason : storage-only T02/AC02 verification; the NYC TLC Parquet and the other
+         source files must not be uploaded until the batch phase.
+
+The HDFS zone directories were created and a small text fixture was used for the
+read/write smoke test instead.

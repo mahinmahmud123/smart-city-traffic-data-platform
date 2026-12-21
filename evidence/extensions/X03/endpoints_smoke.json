@@ -1,0 +1,176 @@
+{
+  "service": "sctp-rest-api",
+  "version": "1.0.0",
+  "api_version": "v1",
+  "base_url": "http://127.0.0.1:8000",
+  "generated_at_utc": "2026-12-18T01:16:26Z",
+  "endpoints": [
+    {
+      "path": "/health",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 16.69,
+      "bytes": 301,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/catalog",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 6.01,
+      "bytes": 43152,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/products",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 7.04,
+      "bytes": 1053,
+      "api_version": "v1",
+      "count": 4
+    },
+    {
+      "path": "/api/v1/products/traffic_hourly_v1",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 7.41,
+      "bytes": 10025,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/products/traffic_hourly_v1/sample",
+      "params": {
+        "limit": 3
+      },
+      "status": 200,
+      "elapsed_ms": 12.48,
+      "bytes": 1967,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/traffic/hourly",
+      "params": {
+        "start_date": "2018-01-01",
+        "end_date": "2018-01-01",
+        "page_size": 5
+      },
+      "status": 200,
+      "elapsed_ms": 39.91,
+      "bytes": 2593,
+      "api_version": "v1",
+      "total_items": 24
+    },
+    {
+      "path": "/api/v1/streaming/windows",
+      "params": {
+        "page_size": 5
+      },
+      "status": 200,
+      "elapsed_ms": 101.65,
+      "bytes": 3490,
+      "api_version": "v1",
+      "total_items": 13000
+    },
+    {
+      "path": "/api/v1/quality/summary",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 4.97,
+      "bytes": 1913,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/benchmarks",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 3.96,
+      "bytes": 8149,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/graph/zones",
+      "params": {
+        "page_size": 5
+      },
+      "status": 200,
+      "elapsed_ms": 15.89,
+      "bytes": 2309,
+      "api_version": "v1",
+      "total_items": 262
+    },
+    {
+      "path": "/api/v1/graph/edges",
+      "params": {
+        "page_size": 5
+      },
+      "status": 200,
+      "elapsed_ms": 22.65,
+      "bytes": 1455,
+      "api_version": "v1",
+      "total_items": 26029
+    },
+    {
+      "path": "/api/v1/graph/metrics",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 6.99,
+      "bytes": 60309,
+      "api_version": "v1"
+    },
+    {
+      "path": "/api/v1/discovery/search",
+      "params": {
+        "q": "five-minute streaming traffic windows",
+        "top_k": 5
+      },
+      "status": 200,
+      "elapsed_ms": 33.92,
+      "bytes": 8071,
+      "api_version": "v1",
+      "count": 5,
+      "results": 5
+    },
+    {
+      "path": "/openapi.json",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 3.8,
+      "bytes": 19488,
+      "api_version": null
+    },
+    {
+      "path": "/docs",
+      "params": {},
+      "status": 200,
+      "elapsed_ms": 9.37,
+      "bytes": 1021,
+      "api_version": null,
+      "content_type": "text/html; charset=utf-8"
+    }
+  ],
+  "read_only_checks": {
+    "POST /api/v1/products": {
+      "status": 405,
+      "error_code": "method_not_allowed"
+    },
+    "PUT /health": {
+      "status": 405,
+      "error_code": "method_not_allowed"
+    },
+    "DELETE /api/v1/catalog": {
+      "status": 405,
+      "error_code": "method_not_allowed"
+    },
+    "PATCH /health": {
+      "status": 405,
+      "error_code": "method_not_allowed"
+    }
+  },
+  "cors_checks": {
+    "http://127.0.0.1:8501": "http://127.0.0.1:8501",
+    "http://localhost:8501": "http://localhost:8501",
+    "http://evil.example": null
+  },
+  "all_ok": true
+}

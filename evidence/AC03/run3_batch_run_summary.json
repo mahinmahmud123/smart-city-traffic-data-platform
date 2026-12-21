@@ -1,0 +1,38 @@
+{
+    "generated_at_utc":  "2026-12-15T04:27:45.3280236Z",
+    "command":  "scripts/30_run_batch.ps1 -Mode t03",
+    "mode":  "t03",
+    "spark_version":  "4.3.0",
+    "spark_master":  "spark://spark-master:7077",
+    "app_id":  "app-20261215041207-0002",
+    "elapsed_seconds":  908.039,
+    "disk_before_gib":  11.31,
+    "disk_after_gib":  11.28,
+    "derived_root":  "/gold/t03_analytics",
+    "reconciliation":  {
+                           "tlc":  {
+                                       "balanced":  true,
+                                       "duplicate":  133,
+                                       "input":  2964624,
+                                       "invalid":  38371,
+                                       "output":  2926120,
+                                       "valid":  2926120
+                                   },
+                           "uci":  {
+                                       "balanced":  true,
+                                       "duplicate":  7629,
+                                       "input":  48204,
+                                       "invalid":  10,
+                                       "output":  40565,
+                                       "valid":  40565
+                                   },
+                           "weather":  {
+                                           "balanced":  true,
+                                           "duplicate":  0,
+                                           "input":  52560,
+                                           "invalid":  0,
+                                           "output":  52560,
+                                           "valid":  52560
+                                       }
+                       }
+}

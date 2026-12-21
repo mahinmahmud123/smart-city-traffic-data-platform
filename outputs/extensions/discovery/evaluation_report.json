@@ -1,0 +1,1963 @@
+{
+  "coverage": {
+    "chunks_indexed": 658,
+    "coverage_ratio": 1.0,
+    "documents_indexed": 58,
+    "source_manifest_entries": 58
+  },
+  "created_at_utc": "2026-12-18T01:13:50.510391Z",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "index_categories": {
+    "api": 12,
+    "architecture": 22,
+    "dashboard": 43,
+    "data_dictionary": 9,
+    "data_quality": 6,
+    "dataset_description": 62,
+    "deployment": 14,
+    "discovery": 17,
+    "documentation": 141,
+    "evidence": 6,
+    "extensions": 32,
+    "graph": 74,
+    "lineage": 13,
+    "performance": 16,
+    "product_catalogue": 73,
+    "product_contract": 8,
+    "project_governance": 38,
+    "source_inventory": 5,
+    "sql_analysis": 16,
+    "streaming": 51
+  },
+  "index_chunk_count": 658,
+  "index_document_count": 58,
+  "index_name": "sctp_documents_v1",
+  "index_status": {
+    "available": true,
+    "chunk_count": 658,
+    "created_at_utc": "2026-12-18T01:13:25.477710Z",
+    "document_count": 58,
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "index_name": "sctp_documents_v1",
+    "index_version": "1.0.0",
+    "qdrant_mode": "local persistent (no server/container)"
+  },
+  "index_version": "1.0.0",
+  "keyword_baseline": {
+    "latency_ms_mean": 2.252,
+    "latency_ms_median": 2.074,
+    "method": "BM25 over the same indexed chunks (k1=1.5, b=0.75), distinct source documents",
+    "mrr_at_5": 0.5667,
+    "queries_with_any_hit_at_5": 32,
+    "recall_at_5": 0.5972,
+    "retrieval_success_at_5": 0.8889
+  },
+  "metadata_filter_check": {
+    "all_results_match_filter": true,
+    "filter": {
+      "document_category": "product_contract"
+    },
+    "result_count": 5,
+    "source_paths": [
+      "contracts/traffic_hourly_v1.schema.json",
+      "contracts/traffic_hourly_v1.schema.json",
+      "contracts/road_image_manifest_v1.schema.json",
+      "contracts/traffic_features_v1.schema.json",
+      "contracts/road_image_manifest_v1.schema.json"
+    ]
+  },
+  "per_query": [
+    {
+      "expected": [
+        "DATA_PRODUCTS.md",
+        "traffic_features_v1.schema.json"
+      ],
+      "id": "Q01",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 0,
+        "latency_ms": 1.417,
+        "matched_ranks": {
+          "DATA_PRODUCTS.md": null,
+          "traffic_features_v1.schema.json": null
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/PROJECT_PLAN.md",
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "README.md",
+          "docs/DATA_TRANSFORMATION_REPORT.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0
+      },
+      "query": "Find data suitable for traffic prediction",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 400.946,
+        "matched_ranks": {
+          "DATA_PRODUCTS.md": 2,
+          "traffic_features_v1.schema.json": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/DATA_PRODUCTS.md",
+          "docs/DATA_PRODUCT_CATALOGUE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.76328,
+          0.75898,
+          0.747315,
+          0.736271,
+          0.735672
+        ]
+      }
+    },
+    {
+      "expected": [
+        "traffic_window_metrics_v1.schema.json",
+        "STREAMING_PROCESSING_REPORT.md",
+        "DATA_CONTRACTS.md"
+      ],
+      "id": "Q02",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 3.387,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "STREAMING_PROCESSING_REPORT.md": 2,
+          "traffic_window_metrics_v1.schema.json": null
+        },
+        "ranked_sources": [
+          "docs/STREAMING_DESIGN.md",
+          "docs/STREAMING_PROCESSING_REPORT.md",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "docs/DATA_PRODUCTS.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Find five-minute streaming traffic metrics",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 0,
+        "latency_ms": 19.888,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "STREAMING_PROCESSING_REPORT.md": null,
+          "traffic_window_metrics_v1.schema.json": null
+        },
+        "ranked_sources": [
+          "outputs/streaming/streaming_evidence.json",
+          "README.md",
+          "docs/PROGRESS.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0,
+        "top_scores": [
+          0.752246,
+          0.748165,
+          0.740596,
+          0.740447,
+          0.738197
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DATA_TRANSFORMATION_REPORT.md",
+        "DATA_CONTRACTS.md",
+        "DATA_PRODUCTS.md"
+      ],
+      "id": "Q03",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 2.576,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "DATA_PRODUCTS.md": 3,
+          "DATA_TRANSFORMATION_REPORT.md": null
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/products/product_catalog.json",
+          "docs/DATA_PRODUCTS.md",
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "contracts/traffic_features_v1.schema.json"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Find datasets with temporal train/test splits",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 0,
+        "latency_ms": 26.998,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "DATA_PRODUCTS.md": null,
+          "DATA_TRANSFORMATION_REPORT.md": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "outputs/products/product_catalog.json",
+          "outputs/benchmarks/benchmark_report.json",
+          "docs/DATA_PRODUCT_CATALOGUE.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0,
+        "top_scores": [
+          0.712341,
+          0.711416,
+          0.709265,
+          0.709183,
+          0.705712
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DATA_QUALITY_REPORT.md",
+        "quality_report.json"
+      ],
+      "id": "Q04",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 3.163,
+        "matched_ranks": {
+          "DATA_QUALITY_REPORT.md": 1,
+          "quality_report.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_QUALITY_REPORT.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "README.md",
+          "docs/IMPLEMENTATION_LOG.md",
+          "docs/REST_API_REFERENCE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Find quality reports containing quarantined TLC rows",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 23.561,
+        "matched_ranks": {
+          "DATA_QUALITY_REPORT.md": null,
+          "quality_report.json": 1
+        },
+        "ranked_sources": [
+          "outputs/reports/quality_report.json",
+          "docs/SEMANTIC_DISCOVERY_REPORT.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.82864,
+          0.803324,
+          0.794083,
+          0.790846,
+          0.776715
+        ]
+      }
+    },
+    {
+      "expected": [
+        "traffic_hourly_v1.schema.json",
+        "DATA_CONTRACTS.md"
+      ],
+      "id": "Q05",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 2.76,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "traffic_hourly_v1.schema.json": 5
+        },
+        "ranked_sources": [
+          "docs/STREAMING_DESIGN.md",
+          "docs/STREAMING_PROCESSING_REPORT.md",
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "contracts/traffic_hourly_v1.schema.json"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.2,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Find the schema for historical traffic observations",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 0,
+        "latency_ms": 19.888,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "traffic_hourly_v1.schema.json": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/DATA_PRODUCTS.md",
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "docs/SUBMISSION_CHECKLIST.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0,
+        "top_scores": [
+          0.778094,
+          0.767845,
+          0.766672,
+          0.763485,
+          0.762906
+        ]
+      }
+    },
+    {
+      "expected": [
+        "GRAPH_ANALYTICS_REPORT.md",
+        "graph_metadata.json",
+        "graph_summary.json"
+      ],
+      "id": "Q06",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 1.815,
+        "matched_ranks": {
+          "GRAPH_ANALYTICS_REPORT.md": 2,
+          "graph_metadata.json": 5,
+          "graph_summary.json": null
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "outputs/extensions/graph/graph_metadata.json"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "PageRank and betweenness centrality on the taxi origin destination graph",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 25.814,
+        "matched_ranks": {
+          "GRAPH_ANALYTICS_REPORT.md": 2,
+          "graph_metadata.json": 3,
+          "graph_summary.json": null
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "outputs/extensions/graph/graph_metadata.json"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.794424,
+          0.780682,
+          0.754873,
+          0.742701,
+          0.742165
+        ]
+      }
+    },
+    {
+      "expected": [
+        "road_image_manifest_v1.schema.json",
+        "DATA_PRODUCT_CATALOGUE.md"
+      ],
+      "id": "Q07",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 0,
+        "latency_ms": 2.245,
+        "matched_ranks": {
+          "DATA_PRODUCT_CATALOGUE.md": null,
+          "road_image_manifest_v1.schema.json": null
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/reports/source_inventory.json",
+          "docs/SPARK_BATCH_PROCESSING.md",
+          "outputs/products/product_catalog.json",
+          "docs/DATA_CONTRACTS.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0
+      },
+      "query": "KITTI road image manifest is metadata only with no images available",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 21.096,
+        "matched_ranks": {
+          "DATA_PRODUCT_CATALOGUE.md": 1,
+          "road_image_manifest_v1.schema.json": 2
+        },
+        "ranked_sources": [
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "contracts/road_image_manifest_v1.schema.json",
+          "outputs/products/product_catalog.json",
+          "docs/SUBMISSION_CHECKLIST.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.834788,
+          0.822877,
+          0.821625,
+          0.814198,
+          0.790618
+        ]
+      }
+    },
+    {
+      "expected": [
+        "PERFORMANCE_REPORT.md",
+        "benchmark_report.json"
+      ],
+      "id": "Q08",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 2.512,
+        "matched_ranks": {
+          "PERFORMANCE_REPORT.md": 1,
+          "benchmark_report.json": null
+        },
+        "ranked_sources": [
+          "docs/PERFORMANCE_REPORT.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/products/product_catalog.json",
+          "docs/ENVIRONMENT_REPORT.md",
+          "docs/ARCHITECTURE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Parquet versus CSV benchmark speedup and file size reduction",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 23.381,
+        "matched_ranks": {
+          "PERFORMANCE_REPORT.md": 1,
+          "benchmark_report.json": null
+        },
+        "ranked_sources": [
+          "docs/PERFORMANCE_REPORT.md",
+          "outputs/benchmarks/performance_runs.csv"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.84272,
+          0.802876,
+          0.802394,
+          0.780173,
+          0.77987
+        ]
+      }
+    },
+    {
+      "expected": [
+        "STREAMING_DESIGN.md",
+        "STREAMING_PROCESSING_REPORT.md",
+        "STREAMING_ARCHITECTURE.md"
+      ],
+      "id": "Q09",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 1.712,
+        "matched_ranks": {
+          "STREAMING_ARCHITECTURE.md": 4,
+          "STREAMING_DESIGN.md": null,
+          "STREAMING_PROCESSING_REPORT.md": null
+        },
+        "ranked_sources": [
+          "docs/STREAMING_RECOVERY_REPORT.md",
+          "docs/PROGRESS.md",
+          "docs/PROJECT_IDENTITY.md",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "docs/DECISIONS.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.25,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Kafka Flink at-least-once processing and deduplication semantics",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 23.683,
+        "matched_ranks": {
+          "STREAMING_ARCHITECTURE.md": 3,
+          "STREAMING_DESIGN.md": null,
+          "STREAMING_PROCESSING_REPORT.md": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/STREAMING_RECOVERY_REPORT.md",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "docs/PROGRESS.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.773471,
+          0.770485,
+          0.754271,
+          0.748746,
+          0.747993
+        ]
+      }
+    },
+    {
+      "expected": [
+        "STREAMING_RECOVERY_REPORT.md",
+        "REPRODUCIBILITY_REPORT.md"
+      ],
+      "id": "Q10",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 2.048,
+        "matched_ranks": {
+          "REPRODUCIBILITY_REPORT.md": null,
+          "STREAMING_RECOVERY_REPORT.md": 1
+        },
+        "ranked_sources": [
+          "docs/STREAMING_RECOVERY_REPORT.md",
+          "docs/EVIDENCE_INDEX.md",
+          "docs/STREAMING_DESIGN.md",
+          "docs/STREAMING_PROCESSING_REPORT.md",
+          "README.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "checkpoint savepoint recovery after Kafka outage duplicate resend",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 28.161,
+        "matched_ranks": {
+          "REPRODUCIBILITY_REPORT.md": null,
+          "STREAMING_RECOVERY_REPORT.md": 1
+        },
+        "ranked_sources": [
+          "docs/STREAMING_RECOVERY_REPORT.md",
+          "docs/ARCHITECTURE.md",
+          "docs/STREAMING_DESIGN.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.820432,
+          0.816085,
+          0.798034,
+          0.795547,
+          0.79176
+        ]
+      }
+    },
+    {
+      "expected": [
+        "ARCHITECTURE.md",
+        "DECISIONS.md"
+      ],
+      "id": "Q11",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 3.578,
+        "matched_ranks": {
+          "ARCHITECTURE.md": null,
+          "DECISIONS.md": 4
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "README.md",
+          "docs/PROGRESS.md",
+          "docs/DECISIONS.md",
+          "docs/IMPLEMENTATION_LOG.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.25,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "HDFS architecture with three DataNodes and replication factor three",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 26.264,
+        "matched_ranks": {
+          "ARCHITECTURE.md": 4,
+          "DECISIONS.md": null
+        },
+        "ranked_sources": [
+          "docs/IMPLEMENTATION_LOG.md",
+          "README.md",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "docs/ARCHITECTURE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.25,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.758037,
+          0.754036,
+          0.753795,
+          0.753358,
+          0.752198
+        ]
+      }
+    },
+    {
+      "expected": [
+        "source_inventory.json",
+        "DATA_TRANSFORMATION_REPORT.md"
+      ],
+      "id": "Q12",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 1.77,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "source_inventory.json": 2
+        },
+        "ranked_sources": [
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "outputs/reports/source_inventory.json",
+          "README.md",
+          "outputs/products/product_catalog.json",
+          "docs/SPARK_BATCH_PROCESSING.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "UCI Metro Interstate traffic volume and weather dataset provenance",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 0,
+        "latency_ms": 24.648,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "source_inventory.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "docs/DATA_CONTRACTS.md",
+          "README.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0,
+        "top_scores": [
+          0.847825,
+          0.831285,
+          0.807259,
+          0.80538,
+          0.802577
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DATA_TRANSFORMATION_REPORT.md",
+        "source_inventory.json"
+      ],
+      "id": "Q13",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.731,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": 2,
+          "source_inventory.json": 3
+        },
+        "ranked_sources": [
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/source_inventory.json",
+          "outputs/products/product_catalog.json",
+          "outputs/extensions/graph/graph_metadata.json"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "NYC TLC yellow taxi trip pickup and dropoff zone identifiers",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 24.336,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": 1,
+          "source_inventory.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/extensions/graph/graph_metadata.json"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.803747,
+          0.801296,
+          0.763258,
+          0.754408,
+          0.749849
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DASHBOARD_GUIDE.md",
+        "README.md"
+      ],
+      "id": "Q14",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.289,
+        "matched_ranks": {
+          "DASHBOARD_GUIDE.md": 1,
+          "README.md": 5
+        },
+        "ranked_sources": [
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md",
+          "docs/REST_API_REFERENCE.md",
+          "docs/ENVIRONMENT_REPORT.md",
+          "README.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "How to start the Streamlit dashboard locally",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 21.528,
+        "matched_ranks": {
+          "DASHBOARD_GUIDE.md": 1,
+          "README.md": null
+        },
+        "ranked_sources": [
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/IMPLEMENTATION_LOG.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.764423,
+          0.746161,
+          0.739797,
+          0.726344,
+          0.718383
+        ]
+      }
+    },
+    {
+      "expected": [
+        "REST_API_REFERENCE.md",
+        "README.md"
+      ],
+      "id": "Q15",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.511,
+        "matched_ranks": {
+          "README.md": 5,
+          "REST_API_REFERENCE.md": 1
+        },
+        "ranked_sources": [
+          "docs/REST_API_REFERENCE.md",
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "README.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "REST API endpoints and OpenAPI Swagger documentation",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 23.464,
+        "matched_ranks": {
+          "README.md": null,
+          "REST_API_REFERENCE.md": 1
+        },
+        "ranked_sources": [
+          "docs/REST_API_REFERENCE.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.788907,
+          0.785176,
+          0.752318,
+          0.726306,
+          0.716228
+        ]
+      }
+    },
+    {
+      "expected": [
+        "SEMANTIC_DISCOVERY_REPORT.md",
+        "EXTENSIONS_OVERVIEW.md"
+      ],
+      "id": "Q16",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 3.02,
+        "matched_ranks": {
+          "EXTENSIONS_OVERVIEW.md": 4,
+          "SEMANTIC_DISCOVERY_REPORT.md": 2
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/SEMANTIC_DISCOVERY_REPORT.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md",
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "semantic data discovery using local embeddings and vector retrieval",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 25.301,
+        "matched_ranks": {
+          "EXTENSIONS_OVERVIEW.md": null,
+          "SEMANTIC_DISCOVERY_REPORT.md": 1
+        },
+        "ranked_sources": [
+          "docs/SEMANTIC_DISCOVERY_REPORT.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.72243,
+          0.70746,
+          0.692178,
+          0.684924,
+          0.684414
+        ]
+      }
+    },
+    {
+      "expected": [
+        "lineage.json",
+        "DATA_TRANSFORMATION_REPORT.md"
+      ],
+      "id": "Q17",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 2.475,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "lineage.json": 2
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/reports/lineage.json",
+          "docs/EXTENSIONS_ARCHITECTURE.md",
+          "outputs/extensions/graph/graph_metadata.json",
+          "docs/GRAPH_ANALYTICS_REPORT.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "data lineage nodes and edges from source to product",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 22.893,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "lineage.json": 1
+        },
+        "ranked_sources": [
+          "outputs/reports/lineage.json",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/DATA_QUALITY_REPORT.md",
+          "docs/EXTENSIONS_OVERVIEW.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.764694,
+          0.741579,
+          0.741299,
+          0.716766,
+          0.716747
+        ]
+      }
+    },
+    {
+      "expected": [
+        "SPARK_BATCH_PROCESSING.md",
+        "q1_hourly_volume_profile.csv",
+        "DATA_TRANSFORMATION_REPORT.md"
+      ],
+      "id": "Q18",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 0,
+        "latency_ms": 1.787,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "SPARK_BATCH_PROCESSING.md": null,
+          "q1_hourly_volume_profile.csv": null
+        },
+        "ranked_sources": [
+          "docs/PROJECT_STRUCTURE.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/TASK_TRACEABILITY.md",
+          "docs/SUBMISSION_CHECKLIST.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0
+      },
+      "query": "Spark SQL analytical queries Q1 through Q5 results",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 24.004,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "SPARK_BATCH_PROCESSING.md": 2,
+          "q1_hourly_volume_profile.csv": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/SPARK_BATCH_PROCESSING.md",
+          "outputs/reports/spark_batch_summary.json"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.772297,
+          0.760281,
+          0.74671,
+          0.745032,
+          0.727002
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DATA_CONTRACTS.md",
+        "DATA_QUALITY_REPORT.md"
+      ],
+      "id": "Q19",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.841,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": 1,
+          "DATA_QUALITY_REPORT.md": 2
+        },
+        "ranked_sources": [
+          "docs/DATA_CONTRACTS.md",
+          "docs/DATA_QUALITY_REPORT.md",
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/quality_report.json",
+          "docs/VISUALISATION_SOURCE_TRACE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "data quality rules for fare amount trip duration and quarantine reasons",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 22.262,
+        "matched_ranks": {
+          "DATA_CONTRACTS.md": null,
+          "DATA_QUALITY_REPORT.md": 3
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/quality_report.json",
+          "docs/DATA_QUALITY_REPORT.md",
+          "README.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.831332,
+          0.812943,
+          0.812058,
+          0.79481,
+          0.787669
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DATA_QUALITY_REPORT.md",
+        "quality_report.json"
+      ],
+      "id": "Q20",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 1.639,
+        "matched_ranks": {
+          "DATA_QUALITY_REPORT.md": 5,
+          "quality_report.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/spark_batch_summary.json",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "docs/ARCHITECTURE.md",
+          "docs/DATA_QUALITY_REPORT.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.2,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "weather hourly reconciliation valid missing and duplicate records",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 18.966,
+        "matched_ranks": {
+          "DATA_QUALITY_REPORT.md": null,
+          "quality_report.json": 2
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/quality_report.json",
+          "outputs/reports/spark_batch_summary.json",
+          "docs/ARCHITECTURE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.793971,
+          0.779936,
+          0.771708,
+          0.769671,
+          0.762575
+        ]
+      }
+    },
+    {
+      "expected": [
+        "product_catalog.json",
+        "DATA_PRODUCTS.md",
+        "DATA_PRODUCT_CATALOGUE.md"
+      ],
+      "id": "Q21",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 2.501,
+        "matched_ranks": {
+          "DATA_PRODUCTS.md": null,
+          "DATA_PRODUCT_CATALOGUE.md": 1,
+          "product_catalog.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "docs/PROGRESS.md",
+          "docs/REST_API_REFERENCE.md",
+          "docs/REPRODUCIBILITY_REPORT.md",
+          "docs/DEPLOYMENT_GUIDE.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "product contract validation row counts and SHA-256 checksums",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 23.43,
+        "matched_ranks": {
+          "DATA_PRODUCTS.md": null,
+          "DATA_PRODUCT_CATALOGUE.md": 1,
+          "product_catalog.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "outputs/products/contract_validation.json",
+          "docs/IMPLEMENTATION_LOG.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.801693,
+          0.783244,
+          0.780382,
+          0.774369,
+          0.772047
+        ]
+      }
+    },
+    {
+      "expected": [
+        "product_catalog.json",
+        "DATA_PRODUCTS.md",
+        "DATA_PRODUCT_CATALOGUE.md"
+      ],
+      "id": "Q22",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 2.1,
+        "matched_ranks": {
+          "DATA_PRODUCTS.md": null,
+          "DATA_PRODUCT_CATALOGUE.md": 5,
+          "product_catalog.json": 4
+        },
+        "ranked_sources": [
+          "docs/STREAMING_ARCHITECTURE.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "README.md",
+          "outputs/products/product_catalog.json",
+          "docs/DATA_PRODUCT_CATALOGUE.md"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 0.25,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "How many rows are in traffic_window_metrics_v1",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 25.955,
+        "matched_ranks": {
+          "DATA_PRODUCTS.md": null,
+          "DATA_PRODUCT_CATALOGUE.md": 3,
+          "product_catalog.json": null
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "contracts/traffic_window_metrics_v1.schema.json",
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "README.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.802932,
+          0.791231,
+          0.784664,
+          0.782472,
+          0.779939
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DEPLOYMENT_GUIDE.md",
+        "DECISIONS.md"
+      ],
+      "id": "Q23",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.548,
+        "matched_ranks": {
+          "DECISIONS.md": 4,
+          "DEPLOYMENT_GUIDE.md": 2
+        },
+        "ranked_sources": [
+          "docs/ARCHITECTURE.md",
+          "docs/DEPLOYMENT_GUIDE.md",
+          "README.md",
+          "docs/DECISIONS.md",
+          "docs/PROJECT_STRUCTURE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Docker Compose sequential profiles for low memory execution",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 22.032,
+        "matched_ranks": {
+          "DECISIONS.md": 3,
+          "DEPLOYMENT_GUIDE.md": 2
+        },
+        "ranked_sources": [
+          "docs/ARCHITECTURE.md",
+          "docs/DEPLOYMENT_GUIDE.md",
+          "docs/DECISIONS.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.791027,
+          0.78256,
+          0.778811,
+          0.759674,
+          0.754412
+        ]
+      }
+    },
+    {
+      "expected": [
+        "EXTENSIONS_OVERVIEW.md",
+        "EXTENSION_EVALUATION_REPORT.md",
+        "EXTENSIONS_ARCHITECTURE.md"
+      ],
+      "id": "Q24",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 3,
+        "latency_ms": 2.027,
+        "matched_ranks": {
+          "EXTENSIONS_ARCHITECTURE.md": 5,
+          "EXTENSIONS_OVERVIEW.md": 4,
+          "EXTENSION_EVALUATION_REPORT.md": 2
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/ARCHITECTURE.md",
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "extension acceptance criteria X01 graph X02 discovery X03 REST API",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 24.558,
+        "matched_ranks": {
+          "EXTENSIONS_ARCHITECTURE.md": null,
+          "EXTENSIONS_OVERVIEW.md": 2,
+          "EXTENSION_EVALUATION_REPORT.md": 1
+        },
+        "ranked_sources": [
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "README.md"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.786919,
+          0.783861,
+          0.779496,
+          0.768788,
+          0.76558
+        ]
+      }
+    },
+    {
+      "expected": [
+        "README.md",
+        "SUBMISSION_CHECKLIST.md",
+        "EVIDENCE_INDEX.md"
+      ],
+      "id": "Q25",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 2.629,
+        "matched_ranks": {
+          "EVIDENCE_INDEX.md": null,
+          "README.md": 1,
+          "SUBMISSION_CHECKLIST.md": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/PROJECT_STRUCTURE.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/IMPLEMENTATION_LOG.md",
+          "docs/SPARK_BATCH_PROCESSING.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "How to run tests and where evidence is stored",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 17.972,
+        "matched_ranks": {
+          "EVIDENCE_INDEX.md": null,
+          "README.md": 4,
+          "SUBMISSION_CHECKLIST.md": null
+        },
+        "ranked_sources": [
+          "docs/PROJECT_PLAN.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/CLEANUP_AUDIT.md",
+          "README.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.25,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.727396,
+          0.726508,
+          0.722299,
+          0.71756,
+          0.717214
+        ]
+      }
+    },
+    {
+      "expected": [
+        "GRAPH_ANALYTICS_REPORT.md",
+        "graph_metadata.json"
+      ],
+      "id": "Q26",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.723,
+        "matched_ranks": {
+          "GRAPH_ANALYTICS_REPORT.md": 1,
+          "graph_metadata.json": 2
+        },
+        "ranked_sources": [
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "outputs/extensions/graph/graph_metadata.json",
+          "outputs/extensions/graph/graph_summary.json",
+          "docs/EXTENSIONS_ARCHITECTURE.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "weighted betweenness distance transformation using inverse log trip count",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 21.815,
+        "matched_ranks": {
+          "GRAPH_ANALYTICS_REPORT.md": 1,
+          "graph_metadata.json": 2
+        },
+        "ranked_sources": [
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "outputs/extensions/graph/graph_metadata.json",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/extensions/graph/graph_summary.json"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.818736,
+          0.801705,
+          0.770258,
+          0.760864,
+          0.739018
+        ]
+      }
+    },
+    {
+      "expected": [
+        "SEMANTIC_DISCOVERY_REPORT.md",
+        "EXTENSION_EVALUATION_REPORT.md"
+      ],
+      "id": "Q27",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.17,
+        "matched_ranks": {
+          "EXTENSION_EVALUATION_REPORT.md": 1,
+          "SEMANTIC_DISCOVERY_REPORT.md": 2
+        },
+        "ranked_sources": [
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/SEMANTIC_DISCOVERY_REPORT.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "README.md",
+          "docs/EXTENSIONS_OVERVIEW.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "semantic retrieval evaluation with Recall@5 and MRR@5",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 25.477,
+        "matched_ranks": {
+          "EXTENSION_EVALUATION_REPORT.md": 2,
+          "SEMANTIC_DISCOVERY_REPORT.md": 1
+        },
+        "ranked_sources": [
+          "docs/SEMANTIC_DISCOVERY_REPORT.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.797904,
+          0.750458,
+          0.729148,
+          0.726179,
+          0.699847
+        ]
+      }
+    },
+    {
+      "expected": [
+        "EVIDENCE_INDEX.md",
+        "DATA_PRODUCT_CATALOGUE.md",
+        "REPRODUCIBILITY_REPORT.md"
+      ],
+      "id": "Q28",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 0,
+        "latency_ms": 3.774,
+        "matched_ranks": {
+          "DATA_PRODUCT_CATALOGUE.md": null,
+          "EVIDENCE_INDEX.md": null,
+          "REPRODUCIBILITY_REPORT.md": null
+        },
+        "ranked_sources": [
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "docs/PROGRESS.md",
+          "README.md",
+          "docs/REST_API_REFERENCE.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md"
+        ],
+        "recall_at_5": 0.0,
+        "reciprocal_rank_at_5": 0.0,
+        "retrieval_success_at_5": 0.0
+      },
+      "query": "protect official product hashes HDFS paths and independent read-back evidence",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 21.726,
+        "matched_ranks": {
+          "DATA_PRODUCT_CATALOGUE.md": 4,
+          "EVIDENCE_INDEX.md": 2,
+          "REPRODUCIBILITY_REPORT.md": null
+        },
+        "ranked_sources": [
+          "docs/PROJECT_STRUCTURE.md",
+          "docs/EVIDENCE_INDEX.md",
+          "docs/TASK_TRACEABILITY.md",
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "docs/ENVIRONMENT_REPORT.md"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.779842,
+          0.779033,
+          0.766801,
+          0.764696,
+          0.760116
+        ]
+      }
+    },
+    {
+      "expected": [
+        "VISUALISATION_SOURCE_TRACE.md",
+        "DASHBOARD_GUIDE.md"
+      ],
+      "id": "Q29",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 2.576,
+        "matched_ranks": {
+          "DASHBOARD_GUIDE.md": 1,
+          "VISUALISATION_SOURCE_TRACE.md": 3
+        },
+        "ranked_sources": [
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/IMPLEMENTATION_LOG.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/PROGRESS.md",
+          "README.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "dashboard visualisation source traceability and data source expander",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 23.817,
+        "matched_ranks": {
+          "DASHBOARD_GUIDE.md": 2,
+          "VISUALISATION_SOURCE_TRACE.md": 3
+        },
+        "ranked_sources": [
+          "docs/TASK_TRACEABILITY.md",
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.766645,
+          0.759085,
+          0.75897,
+          0.748922,
+          0.743164
+        ]
+      }
+    },
+    {
+      "expected": [
+        "REST_API_REFERENCE.md",
+        "README.md"
+      ],
+      "id": "Q30",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 1.43,
+        "matched_ranks": {
+          "README.md": null,
+          "REST_API_REFERENCE.md": 3
+        },
+        "ranked_sources": [
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/ARCHITECTURE.md",
+          "docs/REST_API_REFERENCE.md",
+          "docs/DASHBOARD_GUIDE.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "How to start the REST API with uvicorn on localhost port 8000",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 27.956,
+        "matched_ranks": {
+          "README.md": null,
+          "REST_API_REFERENCE.md": 2
+        },
+        "ranked_sources": [
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/REST_API_REFERENCE.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.736892,
+          0.724302,
+          0.716903,
+          0.708638,
+          0.693641
+        ]
+      }
+    },
+    {
+      "expected": [
+        "GRAPH_ANALYTICS_REPORT.md",
+        "graph_metadata.json"
+      ],
+      "id": "Q31",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 1.479,
+        "matched_ranks": {
+          "GRAPH_ANALYTICS_REPORT.md": 2,
+          "graph_metadata.json": 1
+        },
+        "ranked_sources": [
+          "outputs/extensions/graph/graph_metadata.json",
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "outputs/extensions/graph/graph_summary.json",
+          "docs/EXTENSION_EVALUATION_REPORT.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "community detection on undirected projection of directed taxi graph",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 21.556,
+        "matched_ranks": {
+          "GRAPH_ANALYTICS_REPORT.md": 2,
+          "graph_metadata.json": 3
+        },
+        "ranked_sources": [
+          "docs/VISUALISATION_SOURCE_TRACE.md",
+          "docs/GRAPH_ANALYTICS_REPORT.md",
+          "outputs/extensions/graph/graph_metadata.json",
+          "outputs/extensions/graph/graph_summary.json"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.733547,
+          0.712258,
+          0.710993,
+          0.698536,
+          0.697961
+        ]
+      }
+    },
+    {
+      "expected": [
+        "quality_report.json",
+        "DATA_QUALITY_REPORT.md"
+      ],
+      "id": "Q32",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 1.61,
+        "matched_ranks": {
+          "DATA_QUALITY_REPORT.md": 4,
+          "quality_report.json": null
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "docs/DATA_CONTRACTS.md",
+          "outputs/extensions/graph/graph_metadata.json",
+          "docs/DATA_QUALITY_REPORT.md",
+          "docs/GRAPH_ANALYTICS_REPORT.md"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.25,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "quarantined TLC trips with invalid fare amount and nonpositive duration",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 28.841,
+        "matched_ranks": {
+          "DATA_QUALITY_REPORT.md": 3,
+          "quality_report.json": 2
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/quality_report.json",
+          "docs/DATA_QUALITY_REPORT.md",
+          "README.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.847559,
+          0.78652,
+          0.786435,
+          0.765804,
+          0.752922
+        ]
+      }
+    },
+    {
+      "expected": [
+        "source_inventory.json",
+        "DATA_TRANSFORMATION_REPORT.md"
+      ],
+      "id": "Q33",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 1,
+        "latency_ms": 4.68,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": null,
+          "source_inventory.json": 2
+        },
+        "ranked_sources": [
+          "README.md",
+          "outputs/reports/source_inventory.json",
+          "docs/IMPLEMENTATION_LOG.md",
+          "docs/ARCHITECTURE.md",
+          "outputs/products/product_catalog.json"
+        ],
+        "recall_at_5": 0.5,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Open-Meteo hourly weather archive source ingestion",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 22.993,
+        "matched_ranks": {
+          "DATA_TRANSFORMATION_REPORT.md": 1,
+          "source_inventory.json": 2
+        },
+        "ranked_sources": [
+          "docs/DATA_TRANSFORMATION_REPORT.md",
+          "outputs/reports/source_inventory.json",
+          "docs/DECISIONS.md",
+          "outputs/reports/quality_report.json",
+          "docs/REST_API_REFERENCE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.790061,
+          0.762241,
+          0.748002,
+          0.740844,
+          0.735754
+        ]
+      }
+    },
+    {
+      "expected": [
+        "DASHBOARD_GUIDE.md",
+        "VISUALISATION_SOURCE_TRACE.md",
+        "README.md"
+      ],
+      "id": "Q34",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 2.618,
+        "matched_ranks": {
+          "DASHBOARD_GUIDE.md": 5,
+          "README.md": 1,
+          "VISUALISATION_SOURCE_TRACE.md": null
+        },
+        "ranked_sources": [
+          "README.md",
+          "docs/PROGRESS.md",
+          "docs/IMPLEMENTATION_LOG.md",
+          "docs/SUBMISSION_CHECKLIST.md",
+          "docs/DASHBOARD_GUIDE.md"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "dashboard five pages overview traffic streaming data products quality performance",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 22.193,
+        "matched_ranks": {
+          "DASHBOARD_GUIDE.md": null,
+          "README.md": 1,
+          "VISUALISATION_SOURCE_TRACE.md": null
+        },
+        "ranked_sources": [
+          "README.md"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.825031,
+          0.796048,
+          0.778967,
+          0.766061,
+          0.764992
+        ]
+      }
+    },
+    {
+      "expected": [
+        "EXTENSIONS_ARCHITECTURE.md",
+        "EXTENSIONS_OVERVIEW.md"
+      ],
+      "id": "Q35",
+      "keyword_baseline": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 2.405,
+        "matched_ranks": {
+          "EXTENSIONS_ARCHITECTURE.md": 2,
+          "EXTENSIONS_OVERVIEW.md": 4
+        },
+        "ranked_sources": [
+          "docs/ARCHITECTURE.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "README.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 0.5,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "extension module architecture under src extensions graph discovery and src api",
+      "semantic": {
+        "expected_count": 2,
+        "hits": 2,
+        "latency_ms": 23.858,
+        "matched_ranks": {
+          "EXTENSIONS_ARCHITECTURE.md": 3,
+          "EXTENSIONS_OVERVIEW.md": 1
+        },
+        "ranked_sources": [
+          "docs/EXTENSIONS_OVERVIEW.md",
+          "docs/EXTENSION_EVALUATION_REPORT.md",
+          "docs/EXTENSIONS_ARCHITECTURE.md"
+        ],
+        "recall_at_5": 1.0,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.775695,
+          0.757633,
+          0.746646,
+          0.737666,
+          0.732602
+        ]
+      }
+    },
+    {
+      "expected": [
+        "STREAMING_DESIGN.md",
+        "STREAMING_PROCESSING_REPORT.md",
+        "STREAMING_ARCHITECTURE.md"
+      ],
+      "id": "Q36",
+      "keyword_baseline": {
+        "expected_count": 3,
+        "hits": 1,
+        "latency_ms": 2.543,
+        "matched_ranks": {
+          "STREAMING_ARCHITECTURE.md": 3,
+          "STREAMING_DESIGN.md": null,
+          "STREAMING_PROCESSING_REPORT.md": null
+        },
+        "ranked_sources": [
+          "docs/DATA_PRODUCT_CATALOGUE.md",
+          "docs/ARCHITECTURE.md",
+          "docs/STREAMING_ARCHITECTURE.md",
+          "README.md",
+          "outputs/products/product_catalog.json"
+        ],
+        "recall_at_5": 0.3333333333333333,
+        "reciprocal_rank_at_5": 0.3333333333333333,
+        "retrieval_success_at_5": 1.0
+      },
+      "query": "Flink event-time tumbling windows five minutes late data policy",
+      "semantic": {
+        "expected_count": 3,
+        "hits": 2,
+        "latency_ms": 21.741,
+        "matched_ranks": {
+          "STREAMING_ARCHITECTURE.md": 3,
+          "STREAMING_DESIGN.md": null,
+          "STREAMING_PROCESSING_REPORT.md": 1
+        },
+        "ranked_sources": [
+          "docs/STREAMING_PROCESSING_REPORT.md",
+          "README.md",
+          "docs/STREAMING_ARCHITECTURE.md"
+        ],
+        "recall_at_5": 0.6666666666666666,
+        "reciprocal_rank_at_5": 1.0,
+        "retrieval_success_at_5": 1.0,
+        "top_scores": [
+          0.797967,
+          0.786833,
+          0.77695,
+          0.77138,
+          0.771018
+        ]
+      }
+    }
+  ],
+  "query_count": 36,
+  "semantic": {
+    "latency_ms_mean": 33.972,
+    "latency_ms_median": 23.513,
+    "latency_ms_p95": 28.841,
+    "mrr_at_5": 0.6528,
+    "queries_with_any_hit_at_5": 32,
+    "recall_at_5": 0.5602,
+    "retrieval_success_at_5": 0.8889
+  },
+  "top_k": 5
+}

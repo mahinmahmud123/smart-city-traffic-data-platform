@@ -1,0 +1,20 @@
+﻿== traffic.events ==
+traffic.events:0:0
+traffic.events:1:0
+traffic.events:2:12008
+== traffic.window.metrics ==
+traffic.window.metrics:0:723
+traffic.window.metrics:1:850
+traffic.window.metrics:2:684
+== traffic.events.invalid ==
+traffic.events.invalid:0:0
+traffic.events.invalid:1:0
+traffic.events.invalid:2:0
+== traffic.events.late ==
+traffic.events.late:0:0
+traffic.events.late:1:0
+traffic.events.late:2:0
+== traffic.events.duplicate ==
+traffic.events.duplicate:0:0
+traffic.events.duplicate:1:0
+traffic.events.duplicate:2:0

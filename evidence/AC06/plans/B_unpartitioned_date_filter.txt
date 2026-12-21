@@ -1,0 +1,48 @@
+== Parsed Logical Plan ==
+'Sort ['trips DESC NULLS LAST], true
++- 'Aggregate ['PULocationID], ['PULocationID AS pickup_location_id#1017, 'COUNT(1) AS trips#1018, 'ROUND('AVG('trip_distance), 3) AS avg_distance_miles#1019]
+   +- 'Filter ('pickup_date = 2024-01-02)
+      +- 'UnresolvedRelation [benchmark_trips], [], false
+
+== Analyzed Logical Plan ==
+pickup_location_id: int, trips: bigint, avg_distance_miles: double
+Sort [trips#1018L DESC NULLS LAST], true
++- Aggregate [PULocationID#990], [PULocationID#990 AS pickup_location_id#1017, count(1) AS trips#1018L, round(avg(trip_distance#993), 3) AS avg_distance_miles#1019]
+   +- Filter (pickup_date#997 = 2024-01-02)
+      +- SubqueryAlias benchmark_trips
+         +- View (`benchmark_trips`, [tpep_pickup_datetime#988, tpep_dropoff_datetime#989, PULocationID#990, DOLocationID#991, passenger_count#992L, trip_distance#993, fare_amount#994, total_amount#995, payment_type#996L, pickup_date#997])
+            +- Relation [tpep_pickup_datetime#988,tpep_dropoff_datetime#989,PULocationID#990,DOLocationID#991,passenger_count#992L,trip_distance#993,fare_amount#994,total_amount#995,payment_type#996L,pickup_date#997] parquet
+
+== Optimized Logical Plan ==
+Sort [trips#1018L DESC NULLS LAST], true
++- Aggregate [PULocationID#990], [PULocationID#990 AS pickup_location_id#1017, count(1) AS trips#1018L, round(avg(trip_distance#993), 3) AS avg_distance_miles#1019]
+   +- Project [PULocationID#990, trip_distance#993]
+      +- Filter (isnotnull(pickup_date#997) AND (pickup_date#997 = 2024-01-02))
+         +- Relation [tpep_pickup_datetime#988,tpep_dropoff_datetime#989,PULocationID#990,DOLocationID#991,passenger_count#992L,trip_distance#993,fare_amount#994,total_amount#995,payment_type#996L,pickup_date#997] parquet
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 2
+   +- *(3) Sort [trips#1018L DESC NULLS LAST], true, 0
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 1
+            +- Exchange rangepartitioning(trips#1018L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=645]
+               +- *(2) HashAggregate(keys=[PULocationID#990], functions=[count(1), avg(trip_distance#993)], output=[pickup_location_id#1017, trips#1018L, avg_distance_miles#1019])
+                  +- AQEShuffleRead coalesced
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(PULocationID#990, 8), ENSURE_REQUIREMENTS, [plan_id=612]
+                           +- *(1) HashAggregate(keys=[PULocationID#990], functions=[partial_count(1), partial_avg(trip_distance#993)], output=[PULocationID#990, count#1025L, sum#1026, count#1027L])
+                              +- *(1) Project [PULocationID#990, trip_distance#993]
+                                 +- *(1) Filter (isnotnull(pickup_date#997) AND (pickup_date#997 = 2024-01-02))
+                                    +- *(1) ColumnarToRow
+                                       +- FileScan parquet [PULocationID#990,trip_distance#993,pickup_date#997] Batched: true, DataFilters: [isnotnull(pickup_date#997), (pickup_date#997 = 2024-01-02)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/benchmark/bench-20261216T003223Z/tlc_parquet_unpa..., PartitionFilters: [], PushedFilters: [IsNotNull(pickup_date), EqualTo(pickup_date,2024-01-02)], ReadSchema: struct<PULocationID:int,trip_distance:double,pickup_date:date>
++- == Initial Plan ==
+   Sort [trips#1018L DESC NULLS LAST], true, 0
+   +- Exchange rangepartitioning(trips#1018L DESC NULLS LAST, 8), ENSURE_REQUIREMENTS, [plan_id=584]
+      +- HashAggregate(keys=[PULocationID#990], functions=[count(1), avg(trip_distance#993)], output=[pickup_location_id#1017, trips#1018L, avg_distance_miles#1019])
+         +- Exchange hashpartitioning(PULocationID#990, 8), ENSURE_REQUIREMENTS, [plan_id=581]
+            +- HashAggregate(keys=[PULocationID#990], functions=[partial_count(1), partial_avg(trip_distance#993)], output=[PULocationID#990, count#1025L, sum#1026, count#1027L])
+               +- Project [PULocationID#990, trip_distance#993]
+                  +- Filter (isnotnull(pickup_date#997) AND (pickup_date#997 = 2024-01-02))
+                     +- FileScan parquet [PULocationID#990,trip_distance#993,pickup_date#997] Batched: true, DataFilters: [isnotnull(pickup_date#997), (pickup_date#997 = 2024-01-02)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/benchmark/bench-20261216T003223Z/tlc_parquet_unpa..., PartitionFilters: [], PushedFilters: [IsNotNull(pickup_date), EqualTo(pickup_date,2024-01-02)], ReadSchema: struct<PULocationID:int,trip_distance:double,pickup_date:date>

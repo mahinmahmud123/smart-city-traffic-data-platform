@@ -1,0 +1,13 @@
+KafkaSource(traffic.events, earliest, group sctp-flink-windows, offsets on checkpoint)
+  -> ValidateTrafficEvent (MapFunction)
+       -> invalid side stream -> Kafka sink traffic.events.invalid
+       -> valid
+  -> key_by(event_id) -> DeduplicateByEventId (KeyedProcessFunction, ValueState<Boolean>)
+       -> duplicate stream -> Kafka sink traffic.events.duplicate
+       -> first-seen
+  -> assign event time from event.event_time (ISO-8601 with UTC offset)
+     WatermarkStrategy: bounded out-of-orderness 60 s, source idleness 5 s
+  -> key_by(road_id) -> TumblingEventTimeWindows 5 minutes
+       allowed lateness 120 s; side output late data
+       -> AggregateWindow (ProcessWindowFunction) -> Kafka sink traffic.window.metrics
+       -> expired late stream -> Kafka sink traffic.events.late

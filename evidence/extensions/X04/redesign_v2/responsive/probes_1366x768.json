@@ -1,0 +1,1495 @@
+{
+  "generated_at_utc": "2026-12-20T11:14:35Z",
+  "results": [
+    {
+      "page": "Overview",
+      "slug": "overview",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Overview",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/overview_1366x768.png",
+      "bytes": 535290,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:13:47Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 3994,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "ACCEPTANCE MATRICES",
+            "sw": 287,
+            "cw": 287,
+            "overflow": 0,
+            "rect": {
+              "x": 1045.6,
+              "y": 2696.8,
+              "w": 289,
+              "h": 262,
+              "right": 1334.6,
+              "bottom": 2958.8
+            }
+          },
+          {
+            "label": "INGESTION",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 3413.9,
+              "w": 967.2,
+              "h": 283.1,
+              "right": 1334.6,
+              "bottom": 3697
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3920.8,
+              "w": 961.2,
+              "h": 717.7,
+              "right": 1331.6,
+              "bottom": 4638.5
+            }
+          }
+        ],
+        "plots": [
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 870.5,
+              "w": 610.1,
+              "h": 340,
+              "right": 969.5,
+              "bottom": 1210.5
+            },
+            "sw": 620,
+            "cw": 610
+          }
+        ]
+      }
+    },
+    {
+      "page": "Traffic Analytics",
+      "slug": "traffic_analytics",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Traffic%20Analytics",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/traffic_analytics_1366x768.png",
+      "bytes": 504629,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:13:54Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 3828,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3647.8,
+              "w": 961.2,
+              "h": 97,
+              "right": 1331.6,
+              "bottom": 3744.8
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3753.8,
+              "w": 961.2,
+              "h": 201.9,
+              "right": 1331.6,
+              "bottom": 3955.6
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3755,
+              "w": 961.2,
+              "h": 609.5,
+              "right": 1331.6,
+              "bottom": 4364.5
+            }
+          }
+        ],
+        "plots": [
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 1093.8,
+              "w": 983.2,
+              "h": 370,
+              "right": 1342.6,
+              "bottom": 1463.8
+            },
+            "sw": 993,
+            "cw": 983
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 1591.2,
+              "w": 478.6,
+              "h": 340,
+              "right": 838,
+              "bottom": 1931.2
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 1554.2,
+              "w": 478.6,
+              "h": 340,
+              "right": 1342.6,
+              "bottom": 1894.2
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 2058.6,
+              "w": 478.6,
+              "h": 330,
+              "right": 838,
+              "bottom": 2388.6
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 2058.6,
+              "w": 478.6,
+              "h": 330,
+              "right": 1342.6,
+              "bottom": 2388.6
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 3238.4,
+              "w": 478.6,
+              "h": 330,
+              "right": 838,
+              "bottom": 3568.4
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 3238.4,
+              "w": 478.6,
+              "h": 330,
+              "right": 1342.6,
+              "bottom": 3568.4
+            },
+            "sw": 489,
+            "cw": 479
+          }
+        ]
+      }
+    },
+    {
+      "page": "Streaming Analytics",
+      "slug": "streaming_analytics",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Streaming%20Analytics",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/streaming_analytics_1366x768.png",
+      "bytes": 590288,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:14:03Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 3869,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "SIDE-TOPIC ROUTING",
+            "sw": 466,
+            "cw": 466,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 2988.3,
+              "w": 467.5,
+              "h": 223.9,
+              "right": 834.9,
+              "bottom": 3212.1
+            }
+          },
+          {
+            "label": "RECORDED CHECKS",
+            "sw": 456,
+            "cw": 456,
+            "overflow": 0,
+            "rect": {
+              "x": 876.9,
+              "y": 2947,
+              "w": 457.7,
+              "h": 300,
+              "right": 1334.6,
+              "bottom": 3247
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3795.8,
+              "w": 961.2,
+              "h": 467.4,
+              "right": 1331.6,
+              "bottom": 4263.2
+            }
+          }
+        ],
+        "plots": [
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 1564.5,
+              "w": 983.2,
+              "h": 350,
+              "right": 1342.6,
+              "bottom": 1914.5
+            },
+            "sw": 993,
+            "cw": 983
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 2041.9,
+              "w": 478.6,
+              "h": 335,
+              "right": 838,
+              "bottom": 2376.9
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 2041.9,
+              "w": 478.6,
+              "h": 335,
+              "right": 1342.6,
+              "bottom": 2376.9
+            },
+            "sw": 489,
+            "cw": 479
+          }
+        ]
+      }
+    },
+    {
+      "page": "Data Products",
+      "slug": "data_products",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Data%20Products",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/data_products_1366x768.png",
+      "bytes": 524087,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:14:09Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 3818,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "CONTRACT & INTEGRITY",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 1190.8,
+              "w": 967.2,
+              "h": 229.4,
+              "right": 1334.6,
+              "bottom": 1420.1
+            }
+          },
+          {
+            "label": "SAMPLE \u00b7 8 OF 7,481 ROWS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 2048.3,
+              "w": 967.2,
+              "h": 287.9,
+              "right": 1334.6,
+              "bottom": 2336.3
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 2580.7,
+              "w": 961.2,
+              "h": 306.8,
+              "right": 1331.6,
+              "bottom": 2887.5
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 2920.8,
+              "w": 961.2,
+              "h": 149.4,
+              "right": 1331.6,
+              "bottom": 3070.2
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3103.5,
+              "w": 961.2,
+              "h": 440,
+              "right": 1331.6,
+              "bottom": 3543.6
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3688,
+              "w": 961.2,
+              "h": 157.8,
+              "right": 1331.6,
+              "bottom": 3845.9
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3879.2,
+              "w": 961.2,
+              "h": 265.3,
+              "right": 1331.6,
+              "bottom": 4144.5
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 2655.1,
+              "w": 961.2,
+              "h": 306.8,
+              "right": 1331.6,
+              "bottom": 2961.9
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 2995.2,
+              "w": 961.2,
+              "h": 228.1,
+              "right": 1331.6,
+              "bottom": 3223.3
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3256.6,
+              "w": 961.2,
+              "h": 500.9,
+              "right": 1331.6,
+              "bottom": 3757.5
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3922.6,
+              "w": 961.2,
+              "h": 214.5,
+              "right": 1331.6,
+              "bottom": 4137.1
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 4170.4,
+              "w": 961.2,
+              "h": 431.1,
+              "right": 1331.6,
+              "bottom": 4601.5
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 2729.5,
+              "w": 961.2,
+              "h": 306.8,
+              "right": 1331.6,
+              "bottom": 3036.3
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3069.6,
+              "w": 961.2,
+              "h": 175.7,
+              "right": 1331.6,
+              "bottom": 3245.2
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3278.5,
+              "w": 961.2,
+              "h": 500.9,
+              "right": 1331.6,
+              "bottom": 3779.4
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3944.6,
+              "w": 961.2,
+              "h": 157.8,
+              "right": 1331.6,
+              "bottom": 4102.4
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 4135.7,
+              "w": 961.2,
+              "h": 444.6,
+              "right": 1331.6,
+              "bottom": 4580.3
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 2803.9,
+              "w": 961.2,
+              "h": 306.8,
+              "right": 1331.6,
+              "bottom": 3110.6
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3144,
+              "w": 961.2,
+              "h": 228.1,
+              "right": 1331.6,
+              "bottom": 3372
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3405.4,
+              "w": 961.2,
+              "h": 440,
+              "right": 1331.6,
+              "bottom": 3845.4
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 4028.9,
+              "w": 961.2,
+              "h": 157.8,
+              "right": 1331.6,
+              "bottom": 4186.7
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 4220,
+              "w": 961.2,
+              "h": 355,
+              "right": 1331.6,
+              "bottom": 4575
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3744.5,
+              "w": 961.2,
+              "h": 291.5,
+              "right": 1331.6,
+              "bottom": 4036.1
+            }
+          }
+        ],
+        "plots": []
+      }
+    },
+    {
+      "page": "Quality & Performance",
+      "slug": "quality_performance",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Quality%20%26%20Performance",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/quality_performance_1366x768.png",
+      "bytes": 528011,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:14:16Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 6977,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "VALIDATION RESULTS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 1903.4,
+              "w": 967.2,
+              "h": 470.5,
+              "right": 1334.6,
+              "bottom": 2373.8
+            }
+          },
+          {
+            "label": "PROVENANCE",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 3282.7,
+              "w": 967.2,
+              "h": 284.8,
+              "right": 1334.6,
+              "bottom": 3567.4
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3678.7,
+              "w": 961.2,
+              "h": 428.5,
+              "right": 1331.6,
+              "bottom": 4107.2
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 4116.2,
+              "w": 961.2,
+              "h": 206,
+              "right": 1331.6,
+              "bottom": 4322.2
+            }
+          },
+          {
+            "label": "SQL ANALYSES",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 3881.4,
+              "w": 967.2,
+              "h": 179.1,
+              "right": 1334.6,
+              "bottom": 4060.5
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 6796.1,
+              "w": 961.2,
+              "h": 531.3,
+              "right": 1331.6,
+              "bottom": 7327.4
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 6903.3,
+              "w": 961.2,
+              "h": 436.9,
+              "right": 1331.6,
+              "bottom": 7340.3
+            }
+          }
+        ],
+        "plots": [
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 960.2,
+              "w": 478.6,
+              "h": 310,
+              "right": 838,
+              "bottom": 1270.2
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 960.2,
+              "w": 478.6,
+              "h": 310,
+              "right": 1342.6,
+              "bottom": 1270.2
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 1397.6,
+              "w": 513.3,
+              "h": 320,
+              "right": 872.6,
+              "bottom": 1717.6
+            },
+            "sw": 523,
+            "cw": 513
+          },
+          {
+            "rect": {
+              "x": 898.6,
+              "y": 1397.6,
+              "w": 444,
+              "h": 320,
+              "right": 1342.6,
+              "bottom": 1717.6
+            },
+            "sw": 454,
+            "cw": 444
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 4219.8,
+              "w": 478.6,
+              "h": 310,
+              "right": 838,
+              "bottom": 4529.8
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 4182.8,
+              "w": 478.6,
+              "h": 310,
+              "right": 1342.6,
+              "bottom": 4492.8
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 4620.2,
+              "w": 983.2,
+              "h": 330,
+              "right": 1342.6,
+              "bottom": 4950.2
+            },
+            "sw": 993,
+            "cw": 983
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 5139.1,
+              "w": 478.6,
+              "h": 330,
+              "right": 838,
+              "bottom": 5469.1
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 5176.1,
+              "w": 478.6,
+              "h": 330,
+              "right": 1342.6,
+              "bottom": 5506.1
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 6359.2,
+              "w": 478.6,
+              "h": 345,
+              "right": 838,
+              "bottom": 6704.2
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 6371.7,
+              "w": 478.6,
+              "h": 345,
+              "right": 1342.6,
+              "bottom": 6716.7
+            },
+            "sw": 489,
+            "cw": 479
+          }
+        ]
+      }
+    },
+    {
+      "page": "Mobility Graph Analytics",
+      "slug": "mobility_graph_analytics",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/mobility_graph_analytics_1366x768.png",
+      "bytes": 543890,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:14:22Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 5612,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "PAGERANK RANKING",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 4350,
+              "w": 967.2,
+              "h": 500.9,
+              "right": 1334.6,
+              "bottom": 4850.9
+            }
+          },
+          {
+            "label": "EDGE SAMPLE",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 5013.4,
+              "w": 967.2,
+              "h": 306.8,
+              "right": 1334.6,
+              "bottom": 5320.2
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 6026.4,
+              "w": 961.2,
+              "h": 287.9,
+              "right": 1331.6,
+              "bottom": 6314.4
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 5538.7,
+              "w": 961.2,
+              "h": 262.8,
+              "right": 1331.6,
+              "bottom": 5801.5
+            }
+          }
+        ],
+        "plots": [
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 1350.9,
+              "w": 730,
+              "h": 640,
+              "right": 1089.4,
+              "bottom": 1990.9
+            },
+            "sw": 740,
+            "cw": 730
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 2383.5,
+              "w": 478.6,
+              "h": 350,
+              "right": 838,
+              "bottom": 2733.5
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 2383.5,
+              "w": 478.6,
+              "h": 350,
+              "right": 1342.6,
+              "bottom": 2733.5
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 2911.9,
+              "w": 983.2,
+              "h": 400,
+              "right": 1342.6,
+              "bottom": 3311.9
+            },
+            "sw": 993,
+            "cw": 983
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 3451.9,
+              "w": 478.6,
+              "h": 380,
+              "right": 838,
+              "bottom": 3831.9
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 864,
+              "y": 3451.9,
+              "w": 478.6,
+              "h": 380,
+              "right": 1342.6,
+              "bottom": 3831.9
+            },
+            "sw": 489,
+            "cw": 479
+          },
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 3922.3,
+              "w": 983.2,
+              "h": 330,
+              "right": 1342.6,
+              "bottom": 4252.3
+            },
+            "sw": 993,
+            "cw": 983
+          }
+        ]
+      }
+    },
+    {
+      "page": "Semantic Data Discovery",
+      "slug": "semantic_data_discovery",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/semantic_data_discovery_1366x768.png",
+      "bytes": 523969,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:14:28Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 3429,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "36 QUERIES",
+            "sw": 933,
+            "cw": 933,
+            "overflow": 0,
+            "rect": {
+              "x": 383.4,
+              "y": 3228,
+              "w": 935.2,
+              "h": 1139.8,
+              "right": 1318.6,
+              "bottom": 4367.8
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3248.6,
+              "w": 961.2,
+              "h": 1809,
+              "right": 1331.6,
+              "bottom": 5057.7
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 3355.9,
+              "w": 961.2,
+              "h": 175.7,
+              "right": 1331.6,
+              "bottom": 3531.5
+            }
+          }
+        ],
+        "plots": [
+          {
+            "rect": {
+              "x": 359.4,
+              "y": 2433.3,
+              "w": 983.2,
+              "h": 340,
+              "right": 1342.6,
+              "bottom": 2773.3
+            },
+            "sw": 993,
+            "cw": 983
+          }
+        ]
+      }
+    },
+    {
+      "page": "API Explorer",
+      "slug": "api_explorer",
+      "viewport": "1366x768",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "output": "evidence/extensions/X04/redesign_v2/responsive/api_explorer_1366x768.png",
+      "bytes": 534296,
+      "png_size": [
+        1366,
+        768
+      ],
+      "captured_at_utc": "2026-12-20T11:14:35Z",
+      "probe": {
+        "vw": 1366,
+        "vh": 768,
+        "headerBottom": 60,
+        "topbarRect": {
+          "x": 354.4,
+          "y": 73.6,
+          "w": 993.2,
+          "h": 181.6,
+          "right": 1347.6,
+          "bottom": 255.2
+        },
+        "topbarClear": true,
+        "topbarOverflow": {
+          "sw": 1061,
+          "cw": 991,
+          "maxChildRight": 1347.6,
+          "minChildLeft": 354.4,
+          "maxChildBottom": 255.2,
+          "rectRight": 1347.6,
+          "rectLeft": 354.4
+        },
+        "docOverflowX": 0,
+        "mainOverflowX": 0,
+        "mainScrollH": 4514,
+        "mainClientH": 768,
+        "mainScrollTop": 0,
+        "clipped": [],
+        "offscreen": [],
+        "tables": [
+          {
+            "label": "/HEALTH \u00b7 1 OPERATIONS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 1420.6,
+              "w": 967.2,
+              "h": 71.5,
+              "right": 1334.6,
+              "bottom": 1492
+            }
+          },
+          {
+            "label": "/CATALOGUE \u00b7 1 OPERATIONS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 1592.8,
+              "w": 967.2,
+              "h": 71.5,
+              "right": 1334.6,
+              "bottom": 1664.3
+            }
+          },
+          {
+            "label": "/PRODUCTS \u00b7 3 OPERATIONS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 1765,
+              "w": 967.2,
+              "h": 125.3,
+              "right": 1334.6,
+              "bottom": 1890.3
+            }
+          },
+          {
+            "label": "/ANALYTICS \u00b7 4 OPERATIONS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 1991.1,
+              "w": 967.2,
+              "h": 196.2,
+              "right": 1334.6,
+              "bottom": 2187.3
+            }
+          },
+          {
+            "label": "/GRAPH \u00b7 3 OPERATIONS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 2288,
+              "w": 967.2,
+              "h": 125.3,
+              "right": 1334.6,
+              "bottom": 2413.3
+            }
+          },
+          {
+            "label": "/DISCOVERY \u00b7 1 OPERATIONS",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 2514.1,
+              "w": 967.2,
+              "h": 71.5,
+              "right": 1334.6,
+              "bottom": 2585.5
+            }
+          },
+          {
+            "label": "LIVE RESPONSE",
+            "sw": 965,
+            "cw": 965,
+            "overflow": 0,
+            "rect": {
+              "x": 367.4,
+              "y": 2774.3,
+              "w": 967.2,
+              "h": 166.3,
+              "right": 1334.6,
+              "bottom": 2940.5
+            }
+          },
+          {
+            "label": "",
+            "sw": 959,
+            "cw": 959,
+            "overflow": 0,
+            "rect": {
+              "x": 370.4,
+              "y": 4440.3,
+              "w": 961.2,
+              "h": 160.4,
+              "right": 1331.6,
+              "bottom": 4600.8
+            }
+          }
+        ],
+        "plots": []
+      }
+    }
+  ]
+}

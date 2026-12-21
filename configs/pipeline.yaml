@@ -1,0 +1,127 @@
+project:
+  # Machine identifiers retain their original lowercase values for compatibility
+  # with published metadata and service names; display identity is explicit.
+  name: smart-city-traffic-data-platform
+  display_name: Smart City Traffic Data Platform
+  short_name: sctp
+  brand: SCTP
+  subtitle: A Distributed Big Data Platform for Traffic Analytics and Real-Time Stream Processing.
+  version: "1.0.0"
+  student_id: "231091015"
+  student_id_status: "Verified: submission directory 04-projects/231091015"
+  repository: course-bigdata-analytics
+  submission_directory: 04-projects/231091015
+  description: >-
+    A Distributed Big Data Platform for Traffic Analytics and Real-Time Stream
+    Processing - Big Data Technology and Application final project (T01-T09).
+
+paths:
+  raw: data/raw
+  manifests: data/manifests
+  outputs: outputs
+  reports: outputs/reports
+  benchmarks: outputs/benchmarks
+  products: outputs/products
+  samples: outputs/samples
+  streaming: outputs/streaming
+  evidence: evidence
+  logs: outputs/logs
+
+sources:
+  uci:
+    source_id: uci_metro_traffic
+    official_page: https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume
+    download_url: https://archive.ics.uci.edu/static/public/492/metro+interstate+traffic+volume.zip
+    license: CC BY 4.0
+    citation: "Hogue, J. (2019). Metro Interstate Traffic Volume [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5X60B"
+    road_id: I94-WB
+    road_name: Interstate 94
+    direction: westbound
+    timezone_interpretation: "Source date_time is local CST. This project applies a fixed UTC-06:00 interpretation and keeps the original timestamp."
+  open_meteo:
+    source_id: open_meteo_archive
+    official_page: https://open-meteo.com/en/docs/historical-weather-api
+    endpoint: https://archive-api.open-meteo.com/v1/archive
+    latitude: 44.9778
+    longitude: -93.2650
+    start_date: "2012-10-02"
+    end_date: "2018-09-30"
+    timezone: America/Chicago
+    hourly:
+      - temperature_2m
+      - relative_humidity_2m
+      - precipitation
+      - rain
+      - snowfall
+      - cloud_cover
+      - weather_code
+      - wind_speed_10m
+    license: "Open-Meteo data are provided under the current Open-Meteo terms (non-commercial API use; review before publication)."
+  tlc:
+    source_id: nyc_tlc_trips
+    official_page: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+    download_url: https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet
+    period: "2024-01"
+    dataset: yellow_tripdata
+    business_key:
+      - tpep_pickup_datetime
+      - tpep_dropoff_datetime
+      - PULocationID
+      - DOLocationID
+    license: "NYC TLC Trip Record Data; NYC.gov terms of use. Not created by TLC; no accuracy warranty."
+  kitti:
+    source_id: kitti_object_detection
+    official_page: https://www.cvlibs.net/datasets/kitti/eval_object.php
+    labels_url: https://s3.eu-central-1.amazonaws.com/avg-kitti/data_object_label_2.zip
+    # The official S3 host resets connections from some networks and the KITTI
+    # site releases the same archive only after e-mail registration. This mirror
+    # hosts byte-identical official labels (verified: 7,481 training files).
+    labels_mirror_url: https://hf-mirror.com/datasets/Chaitanya89/KITTI/resolve/main/data_object_label_2.zip
+    devkit_url: https://s3.eu-central-1.amazonaws.com/avg-kitti/devkit_object.zip
+    license: "KITTI benchmarks are for research use. Image download and benchmark submission require registration. Only label metadata is acquired here; image pixels are not redistributed."
+    registration_url: https://www.cvlibs.net/datasets/kitti/user_login.php
+
+spark:
+  app_name: sctp-batch
+  shuffle_partitions: 8
+  driver_memory: 1024m
+  executor_memory: 1200m
+  executor_cores: 2
+  adaptive_enabled: true
+  timezone: UTC
+
+streaming:
+  input_topic: traffic.events
+  output_topic: traffic.window.metrics
+  invalid_topic: traffic.events.invalid
+  late_topic: traffic.events.late
+  duplicate_topic: traffic.events.duplicate
+  replay_limit: 10000
+  tumbling_window_minutes: 5
+  allowed_lateness_seconds: 120
+  out_of_orderness_seconds: 60
+  checkpoint_interval_ms: 10000
+  parallelism: 1
+
+quality:
+  uci:
+    max_traffic_volume: 10000
+    min_temperature_kelvin: 200.0
+    max_temperature_kelvin: 340.0
+  tlc:
+    max_trip_distance_miles: 500.0
+    max_fare_amount_usd: 2000.0
+    min_pickup_date: "2024-01-01"
+    max_pickup_date: "2024-02-01"
+
+performance:
+  subset_start_date: "2024-01-01"
+  subset_end_date: "2024-01-04"
+  repetitions: 3
+
+deployment:
+  compose_project: sctp-student
+  namenode_web: http://localhost:9870
+  spark_web: http://localhost:8080
+  flink_web: http://localhost:8083
+  dashboard_port: 8501

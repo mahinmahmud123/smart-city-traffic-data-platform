@@ -1,0 +1,43 @@
+== Parsed Logical Plan ==
+'Sort ['day_class ASC NULLS FIRST], true
++- 'Aggregate [CASE WHEN 'dayofweek('pickup_date) IN (1,7) THEN weekend ELSE weekday END], [CASE WHEN 'dayofweek('pickup_date) IN (1,7) THEN weekend ELSE weekday END AS day_class#15483, 'COUNT(1) AS trips#15484, 'ROUND('AVG('trip_distance), 3) AS avg_distance_miles#15485]
+   +- 'UnresolvedRelation [tlc_trips], [], false
+
+== Analyzed Logical Plan ==
+day_class: string, trips: bigint, avg_distance_miles: double
+Sort [day_class#15483 ASC NULLS FIRST], true
++- Aggregate [CASE WHEN dayofweek(pickup_date#11421) IN (1,7) THEN weekend ELSE weekday END], [CASE WHEN dayofweek(pickup_date#11421) IN (1,7) THEN weekend ELSE weekday END AS day_class#15483, count(1) AS trips#15484L, round(avg(trip_distance#11411), 3) AS avg_distance_miles#15485]
+   +- SubqueryAlias tlc_trips
+      +- View (`tlc_trips`, [pickup_time#11406, dropoff_time#11407, pickup_location_id#11408, dropoff_location_id#11409, passenger_count#11410, trip_distance#11411, fare_amount#11412, total_amount#11413, payment_type#11414, trip_duration_minutes#11415, pickup_hour#11416, pickup_day_of_week#11417, average_speed_mph#11418, source_id#11419, invalid_reason#11420, pickup_date#11421])
+         +- Relation [pickup_time#11406,dropoff_time#11407,pickup_location_id#11408,dropoff_location_id#11409,passenger_count#11410,trip_distance#11411,fare_amount#11412,total_amount#11413,payment_type#11414,trip_duration_minutes#11415,pickup_hour#11416,pickup_day_of_week#11417,average_speed_mph#11418,source_id#11419,invalid_reason#11420,pickup_date#11421] parquet
+
+== Optimized Logical Plan ==
+Sort [day_class#15483 ASC NULLS FIRST], true
++- Aggregate [_groupingexpression#15488], [_groupingexpression#15488 AS day_class#15483, count(1) AS trips#15484L, round(avg(trip_distance#11411), 3) AS avg_distance_miles#15485]
+   +- Project [trip_distance#11411, CASE WHEN dayofweek(pickup_date#11421) IN (1,7) THEN weekend ELSE weekday END AS _groupingexpression#15488]
+      +- Relation [pickup_time#11406,dropoff_time#11407,pickup_location_id#11408,dropoff_location_id#11409,passenger_count#11410,trip_distance#11411,fare_amount#11412,total_amount#11413,payment_type#11414,trip_duration_minutes#11415,pickup_hour#11416,pickup_day_of_week#11417,average_speed_mph#11418,source_id#11419,invalid_reason#11420,pickup_date#11421] parquet
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=true
++- == Final Plan ==
+   ResultQueryStage 2
+   +- *(3) Sort [day_class#15483 ASC NULLS FIRST], true, 0
+      +- AQEShuffleRead coalesced
+         +- ShuffleQueryStage 1
+            +- Exchange rangepartitioning(day_class#15483 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=5628]
+               +- *(2) HashAggregate(keys=[_groupingexpression#15488], functions=[count(1), avg(trip_distance#11411)], output=[day_class#15483, trips#15484L, avg_distance_miles#15485])
+                  +- AQEShuffleRead coalesced
+                     +- ShuffleQueryStage 0
+                        +- Exchange hashpartitioning(_groupingexpression#15488, 8), ENSURE_REQUIREMENTS, [plan_id=5597]
+                           +- *(1) HashAggregate(keys=[_groupingexpression#15488], functions=[partial_count(1), partial_avg(trip_distance#11411)], output=[_groupingexpression#15488, count#15492L, sum#15493, count#15494L])
+                              +- *(1) Project [trip_distance#11411, CASE WHEN dayofweek(pickup_date#11421) IN (1,7) THEN weekend ELSE weekday END AS _groupingexpression#15488]
+                                 +- *(1) ColumnarToRow
+                                    +- FileScan parquet [trip_distance#11411,pickup_date#11421] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/silver/tlc_trips_clean], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<trip_distance:double>
++- == Initial Plan ==
+   Sort [day_class#15483 ASC NULLS FIRST], true, 0
+   +- Exchange rangepartitioning(day_class#15483 ASC NULLS FIRST, 8), ENSURE_REQUIREMENTS, [plan_id=5573]
+      +- HashAggregate(keys=[_groupingexpression#15488], functions=[count(1), avg(trip_distance#11411)], output=[day_class#15483, trips#15484L, avg_distance_miles#15485])
+         +- Exchange hashpartitioning(_groupingexpression#15488, 8), ENSURE_REQUIREMENTS, [plan_id=5570]
+            +- HashAggregate(keys=[_groupingexpression#15488], functions=[partial_count(1), partial_avg(trip_distance#11411)], output=[_groupingexpression#15488, count#15492L, sum#15493, count#15494L])
+               +- Project [trip_distance#11411, CASE WHEN dayofweek(pickup_date#11421) IN (1,7) THEN weekend ELSE weekday END AS _groupingexpression#15488]
+                  +- FileScan parquet [trip_distance#11411,pickup_date#11421] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://namenode:9000/silver/tlc_trips_clean], PartitionFilters: [], PushedFilters: [], ReadSchema: struct<trip_distance:double>

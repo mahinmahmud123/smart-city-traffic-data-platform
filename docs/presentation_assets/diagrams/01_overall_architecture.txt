@@ -1,0 +1,11 @@
+Windows 11 host (8 GB RAM)
+  Streamlit dashboard on host .venv (~430 MiB private memory) -> reads verified local artifacts only
+  Docker Desktop VM (~3.78 GiB RAM, 8 CPUs)
+    storage profile (always on)
+      NameNode:9870/9000 + DataNode x3, replication=3
+      HDFS: /raw  /silver  /gold  /benchmark
+    batch profile (one at a time, stopped before streaming)
+      Spark master:8080/7077 + one worker (8 shuffle partitions)
+    streaming profile (one at a time, stopped before batch/benchmark)
+      Kafka 4.4.0 (KRaft) + Flink JobManager/TaskManager (UI 18083 -> 8081)
+      checkpoints/savepoints on persistent named volumes

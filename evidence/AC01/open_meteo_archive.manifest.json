@@ -1,0 +1,94 @@
+{
+  "acquisition_pattern": "independent HTTP API request (JSON, reanalysis archive)",
+  "acquisition_start_utc": "2026-12-15T00:38:54.573384Z",
+  "acquisition_status": "success",
+  "coverage": {
+    "first_timestamp_local": "2012-10-02T00:00",
+    "last_timestamp_local": "2018-09-30T23:00",
+    "spatial_resolution_note": "Reanalysis grid point nearest the requested coordinate.",
+    "timezone": "America/Chicago"
+  },
+  "csv_sha256": "a685b120043ffa239a09dd05483ff3c4d159f5aadfbed3f26c5d33ec175741e2",
+  "data_semantics": "Historical reanalysis weather, not a direct observation at the I-94 traffic sensor; no traffic-weather join is published as a factual alignment.",
+  "elevation_m": 253.0,
+  "endpoint": "https://archive-api.open-meteo.com/v1/archive",
+  "files": [
+    {
+      "file_name": "open_meteo_response.json",
+      "file_size_bytes": 2716359,
+      "label": "raw_api_response",
+      "sha256": "593e766db03ceaa2417ffd5008bfd90dc6faf366e740e4589135bd9d38c3fd58"
+    },
+    {
+      "file_name": "open_meteo_hourly.csv",
+      "file_path": "C:/Users/surface/Documents/Default Project/course-bigdata-analytics/04-projects/231091015/data/raw/open_meteo/open_meteo_hourly.csv",
+      "file_size_bytes": 2508082,
+      "label": "normalized_hourly_csv",
+      "profiled_at_utc": "2026-12-15T00:38:54.607433Z",
+      "sha256": "a685b120043ffa239a09dd05483ff3c4d159f5aadfbed3f26c5d33ec175741e2"
+    }
+  ],
+  "generation_time_ms": 136.32667064666748,
+  "hourly_units": {
+    "cloud_cover": "%",
+    "precipitation": "mm",
+    "rain": "mm",
+    "relative_humidity_2m": "%",
+    "snowfall": "cm",
+    "temperature_2m": "°C",
+    "time": "iso8601",
+    "weather_code": "wmo code",
+    "wind_speed_10m": "km/h"
+  },
+  "hourly_variables": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "precipitation",
+    "rain",
+    "snowfall",
+    "cloud_cover",
+    "weather_code",
+    "wind_speed_10m"
+  ],
+  "http_headers": {},
+  "known_limitations": [
+    "Model/grid resolution changes over time and is not a station measurement.",
+    "Requested coordinates are a reference point, not the sensor location.",
+    "API terms must be rechecked before redistribution."
+  ],
+  "latitude_requested": 44.9778,
+  "latitude_returned": 44.956062,
+  "license": "Open-Meteo data are provided under the current Open-Meteo terms (non-commercial API use; review before publication).",
+  "longitude_requested": -93.265,
+  "longitude_returned": -93.20929,
+  "official_page": "https://open-meteo.com/en/docs/historical-weather-api",
+  "profiled_at_utc": "2026-12-15T00:38:54.636810Z",
+  "request_parameters": {
+    "end_date": "2018-09-30",
+    "hourly": "temperature_2m,relative_humidity_2m,precipitation,rain,snowfall,cloud_cover,weather_code,wind_speed_10m",
+    "latitude": 44.9778,
+    "longitude": -93.265,
+    "start_date": "2012-10-02",
+    "timezone": "America/Chicago"
+  },
+  "request_url": "https://archive-api.open-meteo.com/v1/archive?latitude=44.9778&longitude=-93.265&start_date=2012-10-02&end_date=2018-09-30&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Crain%2Csnowfall%2Ccloud_cover%2Cweather_code%2Cwind_speed_10m&timezone=America%2FChicago",
+  "response_sha256": "593e766db03ceaa2417ffd5008bfd90dc6faf366e740e4589135bd9d38c3fd58",
+  "response_status": "reused",
+  "retrieved_at_utc": "2026-12-15T00:38:54.573384Z",
+  "row_count": 52560,
+  "schema": [
+    "time_local",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "precipitation",
+    "rain",
+    "snowfall",
+    "cloud_cover",
+    "weather_code",
+    "wind_speed_10m"
+  ],
+  "source_id": "open_meteo_archive",
+  "source_name": "Open-Meteo Historical Weather API",
+  "timezone_returned": "America/Chicago",
+  "utc_offset_seconds": -21600
+}

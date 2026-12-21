@@ -1,0 +1,8 @@
+﻿[2026-12-21 10:27:27] [INFO] Launcher started (action=app, forceHeavy=False).
+[2026-12-21 10:27:27] [INFO] Project root: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015
+[2026-12-21 10:27:29] [INFO] Host RAM: 7.92 GiB total, 0.9 GiB available; disk C free: 20.2 GiB.
+[2026-12-21 10:27:31] [OK] Docker engine already ready (server 29.9.3).
+[2026-12-21 10:27:49] [OK] HDFS is already healthy (3/3 DataNodes, safemode OFF).
+[2026-12-21 10:27:52] [INFO] Starting REST API via scripts\104_start_api.ps1.
+[2026-12-21 10:29:25] [ERROR] REST API did not become healthy within 90 seconds. See C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\teacher_demo\api_stderr_20261221_102749.log.
+[2026-12-21 10:29:25] [ERROR] Log file: C:\Users\surface\Documents\Default Project\course-bigdata-analytics\04-projects\231091015\evidence\teacher_demo\teacher_demo_20261221_102727.log

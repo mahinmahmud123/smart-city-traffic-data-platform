@@ -1,0 +1,20 @@
+AC08 deployment configuration validation
+Recorded: 2026-12-16T12:47:45.0479910Z
+Command: docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch --profile streaming --profile dashboard config --quiet
+Exit code: 0
+Rendered services command: docker compose -f compose.yaml -f compose.lowmem.yaml --profile batch --profile streaming --profile dashboard config --services
+Rendered services exit code: 0
+Services:
+namenode
+datanode2
+datanode3
+kafka
+flink-jobmanager
+spark-master
+spark-worker1
+dashboard
+datanode1
+flink-taskmanager
+
+Output (quiet config should be empty):
+

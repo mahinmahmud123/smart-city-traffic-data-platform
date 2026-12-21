@@ -1,0 +1,36 @@
+{"timestamp_utc": "2026-12-16T03:52:24.987943Z", "level": "INFO", "logger": "__main__", "message": "starting T07 product publication", "run_id": "publish-20261216T035224Z-6c6802dc", "replace_existing": false}
+{"timestamp_utc": "2026-12-16T03:53:04.339613Z", "level": "INFO", "logger": "__main__", "message": "Existing HDFS product is byte-identical; left untouched (no overwrite).", "run_id": "publish-20261216T035224Z-6c6802dc", "event": "product_publication", "product": "road_image_manifest_v1", "action": "unchanged_existing_identical", "hdfs_path": "/gold/products/road_image_manifest_v1", "incoming_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7", "existing_content_sha256": "793cd6fa8fc32e9fb1c3ed90e9de66afeb9aac21911bef176545494fd63969e7"}
+{"timestamp_utc": "2026-12-16T03:53:04.357134Z", "level": "INFO", "logger": "__main__", "message": "Existing HDFS product is byte-identical; left untouched (no overwrite).", "run_id": "publish-20261216T035224Z-6c6802dc", "event": "product_publication", "product": "traffic_window_metrics_v1", "action": "unchanged_existing_identical", "hdfs_path": "/gold/products/traffic_window_metrics_v1", "incoming_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b", "existing_content_sha256": "c5e8855633dee53fab46d2580338c8371edf1539002eba124af6859a67ede44b"}
+{
+  "additional_datasets": [
+    "tlc_daily_zone_v1"
+  ],
+  "all_passed": true,
+  "products": {
+    "road_image_manifest_v1": {
+      "action": "unchanged_existing_identical",
+      "passed": true,
+      "rows": 7481,
+      "sha256": "ed4631ec820b70294736d2c74712f289b644ca82aacd97b79ea892f1724d2e61"
+    },
+    "traffic_features_v1": {
+      "action": "verified_existing_batch_output_preserved_untouched",
+      "passed": true,
+      "rows": 40565,
+      "sha256": "45bbdf3d0bfdb31289cfbea604b158da7607c930810b172f6f8b04c8cf556e61"
+    },
+    "traffic_hourly_v1": {
+      "action": "verified_existing_batch_output_preserved_untouched",
+      "passed": true,
+      "rows": 40565,
+      "sha256": "e58a06f40dfa87bcb70ec1d66626d94bbeb53f2af609408605262912903f622d"
+    },
+    "traffic_window_metrics_v1": {
+      "action": "unchanged_existing_identical",
+      "passed": true,
+      "rows": 13000,
+      "sha256": "b94a30c8b280b5e2031f88a37b44d4a761d89470e6c85fe7f2aa5810994594bb"
+    }
+  },
+  "run_id": "publish-20261216T035224Z-6c6802dc"
+}

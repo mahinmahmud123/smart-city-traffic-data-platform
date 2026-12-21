@@ -1,0 +1,11 @@
+Idempotent ingestion rerun (run01)
+Recorded: 2026-12-16T12:44:09.8902073Z
+
+Ingestion exit code: 0
+Source bytes changed: NO
+Source reuse confirmed: True
+Manifest hashes changed: YES - expected: manifests are regenerated with fresh retrieval/profiling timestamps; the recorded source hashes inside them are unchanged
+Before/after snapshot comparison exit code: 0
+Read-only publication idempotency check exit code: 0
+Run error: none
+Spark batch writes use mode('overwrite') for Silver/Gold paths; official four products are never overwritten by this workflow.

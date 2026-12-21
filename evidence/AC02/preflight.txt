@@ -1,0 +1,17 @@
+# Storage preflight 2026-12-15T10:39:22.8019621+08:00
+free_disk_gib=
+8.84
+
+## docker ps -a
+
+## docker volume ls
+
+## docker system df
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          9         0         8.769GB   8.299GB (94%)
+Containers      0         0         0B        0B
+Local Volumes   0         0         0B        0B
+Build Cache     49        0         15.08GB   5.295GB
+
+## host memory
+total_gib=7.92 free_gib=0.8

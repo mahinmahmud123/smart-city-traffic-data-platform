@@ -1,0 +1,5 @@
+NAME                       SERVICE     STATUS                    PORTS
+sctp-student-datanode1-1   datanode1   Up 36 minutes             
+sctp-student-datanode2-1   datanode2   Up 36 minutes             
+sctp-student-datanode3-1   datanode3   Up 36 minutes             
+sctp-student-namenode-1    namenode    Up 16 minutes (healthy)   0.0.0.0:9000->9000/tcp, [::]:9000->9000/tcp, 0.0.0.0:9870->9870/tcp, [::]:9870->9870/tcp

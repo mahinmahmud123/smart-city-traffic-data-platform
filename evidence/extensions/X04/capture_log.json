@@ -1,0 +1,45 @@
+{
+  "generated_at_utc": "2026-12-18T01:18:47Z",
+  "captures": [
+    {
+      "file": "page_mobility_graph_analytics.png",
+      "url": "http://127.0.0.1:8501/?page=Mobility%20Graph%20Analytics",
+      "wait_text": "Highest-volume origins and destinations",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 321039,
+      "sha256": "d95705b2dab18564a9bdf7b648f54a9d49ab1d9887c1514464693a4502e36d0f",
+      "captured_at_utc": "2026-12-18T01:17:55Z"
+    },
+    {
+      "file": "page_semantic_discovery.png",
+      "url": "http://127.0.0.1:8501/?page=Semantic%20Data%20Discovery",
+      "wait_text": "Recorded retrieval evaluation",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 276041,
+      "sha256": "420f859f842d9232cf1b05b179ffa82e1f4e6d2a28fe76e5b73cc723a7733622",
+      "captured_at_utc": "2026-12-18T01:17:53Z"
+    },
+    {
+      "file": "page_api_explorer.png",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "Live responses from the local service",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 264991,
+      "sha256": "b6d5908a7a1832d4c4645527cfbbbe5101d94c6f8ed5c7913862c04a550910f5",
+      "captured_at_utc": "2026-12-18T01:17:54Z"
+    },
+    {
+      "file": "page_api_explorer_offline.png",
+      "url": "http://127.0.0.1:8501/?page=API%20Explorer",
+      "wait_text": "REST API offline",
+      "width": 1600,
+      "height": 1250,
+      "bytes": 318559,
+      "sha256": "7a85d6800aadf5300392ea40d73ff930da874a38ff6311d5df48eea46a1115b3",
+      "captured_at_utc": "2026-12-18T01:18:27Z"
+    }
+  ]
+}

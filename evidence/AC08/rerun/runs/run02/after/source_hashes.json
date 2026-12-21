@@ -1,0 +1,37 @@
+[
+  {
+    "path": "data/raw/kitti/data_object_label_2.zip",
+    "sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+    "size_bytes": 5601213
+  },
+  {
+    "path": "data/raw/kitti/road_image_manifest_source.csv",
+    "sha256": "67683db98214ad72c4cc50c1975b1ee277949b2f453ab8f84e99ce3c08ea323b",
+    "size_bytes": 2671242
+  },
+  {
+    "path": "data/raw/open_meteo/open_meteo_hourly.csv",
+    "sha256": "a685b120043ffa239a09dd05483ff3c4d159f5aadfbed3f26c5d33ec175741e2",
+    "size_bytes": 2508082
+  },
+  {
+    "path": "data/raw/open_meteo/open_meteo_response.json",
+    "sha256": "593e766db03ceaa2417ffd5008bfd90dc6faf366e740e4589135bd9d38c3fd58",
+    "size_bytes": 2716359
+  },
+  {
+    "path": "data/raw/tlc/yellow_tripdata_2024-01.parquet",
+    "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+    "size_bytes": 49961641
+  },
+  {
+    "path": "data/raw/uci/Metro_Interstate_Traffic_Volume.csv",
+    "sha256": "749c90d720360a4215bb15345526073c079ba4cc95e3fa558796d083f85fce9e",
+    "size_bytes": 3237208
+  },
+  {
+    "path": "data/raw/uci/metro_interstate_traffic_volume.zip",
+    "sha256": "b99aeabcbd6cc86f642da3a79d90883425798f58abd3b3302da2fa19dda73768",
+    "size_bytes": 405547
+  }
+]

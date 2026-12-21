@@ -1,0 +1,13 @@
+{
+  "business_key": [
+    "tpep_pickup_datetime",
+    "tpep_dropoff_datetime",
+    "PULocationID",
+    "DOLocationID"
+  ],
+  "large_scale_threshold_reached": true,
+  "nyc_tlc_distinct_business_records": 2926120,
+  "nyc_tlc_trips": 2964624,
+  "open_meteo_archive": 52560,
+  "uci_metro_traffic": 48204
+}

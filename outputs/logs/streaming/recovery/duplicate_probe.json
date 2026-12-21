@@ -1,0 +1,14 @@
+{
+  "bootstrap": "localhost:29092",
+  "generated_at_utc": "2026-12-16T02:52:33.340799Z",
+  "topics": {
+    "traffic.events.duplicate": {
+      "partitions": {
+        "0": 2,
+        "1": 0,
+        "2": 0
+      },
+      "total_end_offset": 2
+    }
+  }
+}
